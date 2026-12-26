@@ -10,9 +10,9 @@ import com.wynntils.utils.render.MapRenderer;
 import com.wynntils.utils.type.BoundingBox;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.gui.GuiPipeline;
-import net.minecraft.client.gui.components.PlayerFaceExtractor;
+import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.components.PlayerFaceRenderer;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.phys.Vec3;
 
@@ -28,7 +28,7 @@ public final class MiniMap {
     private MiniMap() {}
 
     /** Zeichnet die Karte; false = Wynntils soll selbst zeichnen. */
-    public static boolean draw(GuiGraphicsExtractor g, float x, float y, float width, float height, float zoomLevel, boolean turn) {
+    public static boolean draw(GuiGraphics g, float x, float y, float width, float height, float zoomLevel, boolean turn) {
         if (!Store.state.miniMap) return false;
         if (McUtils.player() == null) return true;
         Minecraft mc = Minecraft.getInstance();
@@ -77,7 +77,7 @@ public final class MiniMap {
             g.pose().pushMatrix();
             g.pose().translate((float) (p.getX1() - at.x) * zoom, (float) (p.getZ1() - at.z) * zoom);
             g.pose().scale(zoom * (p.getX2() - p.getX1()) / w, zoom * (p.getZ2() - p.getZ1()) / h);
-            g.blit(GuiPipeline.TEXTURED, p.identifier(), 0, 0, 0f, 0f, w, h, w, h);
+            g.blit(RenderPipelines.GUI_TEXTURED, p.identifier(), 0, 0, 0f, 0f, w, h, w, h);
             g.pose().popMatrix();
         }
         g.pose().popMatrix();
@@ -126,7 +126,7 @@ public final class MiniMap {
         }).toList();
     }
 
-    static void friend(GuiGraphicsExtractor g, HadesUser user, int x, int y) {
+    static void friend(GuiGraphics g, HadesUser user, int x, int y) {
         g.fill(x - 4, y - 4, x + 4, y + 4, 0xFF000000);
         g.fill(x - 3, y - 3, x + 3, y + 3, 0xFFFFFFFF);
         g.fill(x - 2, y - 2, x + 2, y + 2, 0xFF000000 | user.getRelationColor().asInt());
@@ -139,26 +139,26 @@ public final class MiniMap {
      * Der Spieler selbst: Kopf des eigenen Skins im goldenen Rahmen, dahinter Pfeilspitze und Lichtkegel in
      * Blickrichtung (angle 0 = nach oben). Der Kopf bleibt immer aufrecht.
      */
-    static void me(GuiGraphicsExtractor g, float cx, float cy, float angle) {
+    static void me(GuiGraphics g, float cx, float cy, float angle) {
         int x = Math.round(cx);
         int y = Math.round(cy);
         g.pose().pushMatrix();
         g.pose().translate(x, y);
         g.pose().rotate(angle);
-        g.blit(GuiPipeline.TEXTURED, CONE, -24, -40, 0f, 0f, 48, 40, 48, 40);
-        g.blit(GuiPipeline.TEXTURED, ARROW, -8, -15, 0f, 0f, 16, 16, 16, 16);
+        g.blit(RenderPipelines.GUI_TEXTURED, CONE, -24, -40, 0f, 0f, 48, 40, 48, 40);
+        g.blit(RenderPipelines.GUI_TEXTURED, ARROW, -8, -15, 0f, 0f, 16, 16, 16, 16);
         g.pose().popMatrix();
         g.fill(x - 6, y - 5, x + 6, y + 5, 0xFF000000);
         g.fill(x - 5, y - 6, x + 5, y + 6, 0xFF000000);
         g.fill(x - 5, y - 5, x + 5, y, 0xFFFFE27A);
         g.fill(x - 5, y, x + 5, y + 5, 0xFFC08A24);
-        PlayerFaceExtractor.extractRenderState(g, McUtils.player().getSkin(), x - 4, y - 4, 8);
+        PlayerFaceRenderer.draw(g, McUtils.player().getSkin(), x - 4, y - 4, 8);
     }
 
     private static final int[][] SIDES = {{0, -1}, {1, 0}, {0, 1}, {-1, 0}};
 
     /** Himmelsrichtungen als kleine Schilder auf dem Rahmen; Norden in Gold. */
-    private static void compass(GuiGraphicsExtractor g, Font font, float cx, float cy, float w, float h, float cos, float sin) {
+    private static void compass(GuiGraphics g, Font font, float cx, float cy, float w, float h, float cos, float sin) {
         String[] names = {"N", Lang.t("E", "O"), "S", "W"};
         for (int i = 3; i >= 0; i--) {
             float dx = SIDES[i][0] * cos - SIDES[i][1] * sin;
@@ -168,12 +168,12 @@ public final class MiniMap {
             int y = Math.round(cy + dy * far);
             g.fill(x - 5, y - 6, x + 5, y + 5, 0xFF000000);
             g.fill(x - 4, y - 5, x + 4, y + 4, i == 0 ? 0xFF6B4A12 : 0xFF2A2531);
-            g.text(font, names[i], x - font.width(names[i]) / 2, y - 4, i == 0 ? 0xFFFFE27A : 0xFFD8D2E0, false);
+            g.drawString(font, names[i], x - font.width(names[i]) / 2, y - 4, i == 0 ? 0xFFFFE27A : 0xFFD8D2E0, false);
         }
     }
 
     /** Quest-Ziel oder Wegpunkt; außerhalb des Ausschnitts am Rand mit Entfernung. */
-    private static void target(GuiGraphicsExtractor g, Font font, Goal s, Vec3 at, float cx, float cy, int l, int t, int r, int b,
+    private static void target(GuiGraphics g, Font font, Goal s, Vec3 at, float cx, float cy, int l, int t, int r, int b,
                                float zoom, float cos, float sin) {
         float dx = (float) (s.x() - at.x) * zoom;
         float dy = (float) (s.z() - at.z) * zoom;
@@ -204,6 +204,6 @@ public final class MiniMap {
         int fx = Math.max(l + 2, Math.min(r - fw - 2, x - fw / 2));
         int fy = y + half + 11 < b ? y + half + 1 : y - half - 10;
         g.fill(fx - 2, fy - 1, fx + fw + 2, fy + 9, 0xC0000000);
-        g.text(font, far, fx, fy, 0xFFFFE27A, false);
+        g.drawString(font, far, fx, fy, 0xFFFFE27A, false);
     }
 }

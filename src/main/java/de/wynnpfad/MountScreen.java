@@ -1,7 +1,7 @@
 package de.wynnpfad;
 
 import com.wynntils.utils.mc.McUtils;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.network.chat.Component;
@@ -57,17 +57,17 @@ public final class MountScreen extends Screen {
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor g) {
+    public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
         // eigener Hintergrund in extractRenderState
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor g) {
-        frame.start(g.mouseX(), g.mouseY());
+    public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+        frame.start(mouseX, mouseY);
         g.fillGradient(0, 0, width, height, 0xF00D0C11, 0xF018151D);
         Ui.panel(g, 0, 0, width, 27);
         Ui.slot(g, 5, 4, 20, 0);
-        g.item(Ui.icon("saddle"), 7, 6);
+        g.renderItem(Ui.icon("saddle"), 7, 6);
         Ui.text(g, font, Lang.t("My mounts", "Meine Reittiere"), 31, 10, Ui.GOLD);
         String back = Lang.t("Back", "Zurück");
         Ui.button(g, font, frame, back, width - 20 - font.width(back), 6, false, this::onClose);
@@ -103,11 +103,11 @@ public final class MountScreen extends Screen {
         frame.noClip();
         g.disableScissor();
         scroll = Math.max(0, Math.min(scroll, end + scroll - bottom + 6));
-        super.extractRenderState(g);
+        super.render(g, mouseX, mouseY, partialTick);
         frame.drawTooltip(g, font);
     }
 
-    private int empty(GuiGraphicsExtractor g, int x, int y, int w) {
+    private int empty(GuiGraphics g, int x, int y, int w) {
         return Ui.paragraph(g, font, Lang.t("No mount seen yet. Take the whistle, flute or ocarina into your inventory "
                         + "or open the Feeder in your Enclosure; WynnPath then reads the values from the tooltip.",
                 "Noch kein Reittier gesehen. Nimm Pfeife, Flöte oder Okarina ins Inventar oder öffne den Feeder im "
@@ -116,7 +116,7 @@ public final class MountScreen extends Screen {
 
     // ------------------------------------------------------------- Liste
 
-    private void drawList(GuiGraphicsExtractor g, int x, int y, int w, int bottom) {
+    private void drawList(GuiGraphics g, int x, int y, int w, int bottom) {
         List<Stable.Own> all = Stable.list(showHidden);
         int hidden = Store.state.mounts.size() - Stable.list(false).size();
         if (hidden > 0 || showHidden) {
@@ -146,7 +146,7 @@ public final class MountScreen extends Screen {
         listScroll = Math.max(0, Math.min(listScroll, cy + listScroll - bottom));
     }
 
-    private void small(GuiGraphicsExtractor g, int x, int y, String sign, int color, String tip, Runnable action) {
+    private void small(GuiGraphics g, int x, int y, String sign, int color, String tip, Runnable action) {
         boolean hover = frame.hover(x, y, 10, 10);
         Ui.text(g, font, sign, x + 1, y + 1, hover ? Ui.TEXT : color);
         if (hover) frame.tooltip(font, List.of(tip));
@@ -158,7 +158,7 @@ public final class MountScreen extends Screen {
 
     // ------------------------------------------------------------- Werte
 
-    private int drawValues(GuiGraphicsExtractor g, int x, int y, int w) {
+    private int drawValues(GuiGraphics g, int x, int y, int w) {
         Stable.Own o = chosen;
         Ui.text(g, font, Ui.cut(font, o.name + " §7" + o.animal() + " · " + o.colors, w), x, y, Ui.GOLD);
         y += 13;
@@ -230,7 +230,7 @@ public final class MountScreen extends Screen {
         return plan;
     }
 
-    private int drawPlan(GuiGraphicsExtractor g, int x, int y, int w) {
+    private int drawPlan(GuiGraphics g, int x, int y, int w) {
         Store.State s = Store.state;
         Stable.Own o = chosen;
         int bx = x + Ui.button(g, font, frame, s.mountGoal == Stable.BREED ? Lang.t("Goal: ready to breed", "Ziel: bereit zur Zucht")
@@ -285,7 +285,7 @@ public final class MountScreen extends Screen {
 
     // ------------------------------------------------------------- Zeitrennen
 
-    private int drawTrials(GuiGraphicsExtractor g, int x, int y, int w) {
+    private int drawTrials(GuiGraphics g, int x, int y, int w) {
         String mount = trialMount != null ? trialMount : chosen == null ? "" : chosen.animal();
         int bx = x;
         for (String m : new String[]{"", "Horse", "Wyvern", "Adasaur"}) {
@@ -354,7 +354,7 @@ public final class MountScreen extends Screen {
 
     // ------------------------------------------------------------- Zucht
 
-    private int drawBreed(GuiGraphicsExtractor g, int x, int y, int w) {
+    private int drawBreed(GuiGraphics g, int x, int y, int w) {
         Stable.Own o = chosen;
         int missing = Stable.BREED_SUM - Stable.sum(o.limit);
         y = Ui.paragraph(g, font, missing <= 0 ? "✔ " + o.name + Lang.t(" is ready to breed.", " ist bereit zur Zucht.")
@@ -400,7 +400,7 @@ public final class MountScreen extends Screen {
 
     // ------------------------------------------------------------- Futter
 
-    private int drawFood(GuiGraphicsExtractor g, int x, int y, int w, int top, int bottom) {
+    private int drawFood(GuiGraphics g, int x, int y, int w, int top, int bottom) {
         Stable.Own o = chosen;
         List<Stable.Food> all = new ArrayList<>(Stable.table().kibble);
         List<Stable.Food> materials = new ArrayList<>(Stable.table().materials);
@@ -432,7 +432,7 @@ public final class MountScreen extends Screen {
 
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean doubled) {
-        return event.isLeftMouse() && frame.press(event.x(), event.y()) || super.mouseClicked(event, doubled);
+        return event.button() == 0 && frame.press(event.x(), event.y()) || super.mouseClicked(event, doubled);
     }
 
     @Override

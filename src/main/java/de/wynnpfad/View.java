@@ -24,8 +24,8 @@ public final class View {
 
     static void register() {
         // Wynntils liest die Tafel aus den Daten des Servers, nicht vom Bild: Funktionen darauf laufen weiter
-        HudElementRegistry.replaceElement(VanillaHudElements.SCOREBOARD, old -> g -> {
-            if (!Store.state.hideBoard || !Game.playing()) old.extractRenderState(g);
+        HudElementRegistry.replaceElement(VanillaHudElements.SCOREBOARD, old -> (g, tickCounter) -> {
+            if (!Store.state.hideBoard || !Game.playing()) old.render(g, tickCounter);
         });
     }
 

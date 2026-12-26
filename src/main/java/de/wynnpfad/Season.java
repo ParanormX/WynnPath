@@ -5,7 +5,7 @@ import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.wynntils.utils.mc.McUtils;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.model.geom.ModelLayers;
 import net.minecraft.client.model.object.banner.BannerFlagModel;
 import net.minecraft.core.registries.Registries;
@@ -68,7 +68,7 @@ public final class Season {
     }
 
     /** Saison-Teil der Gilden-Akte; gibt die Unterkante zurück. */
-    static int draw(GuiGraphicsExtractor g, Font font, JsonObject guild, int x, int y, int w) {
+    static int draw(GuiGraphics g, Font font, JsonObject guild, int x, int y, int w) {
         JsonObject ranks = Lookup.obj(guild, "seasonRanks");
         List<Map.Entry<Integer, JsonObject>> all = new ArrayList<>();
         if (ranks != null) {
@@ -121,7 +121,7 @@ public final class Season {
     private static DyeColor base;
 
     /** Zeichnet das Banner der Gilde (offizielle API); false, wenn es keins gibt. */
-    static boolean banner(GuiGraphicsExtractor g, JsonObject guild, int x, int y, int h) {
+    static boolean banner(GuiGraphics g, JsonObject guild, int x, int y, int h) {
         JsonObject banner = Lookup.obj(guild, "banner");
         if (banner == null || McUtils.mc().level == null) return false;
         try {
@@ -142,7 +142,7 @@ public final class Season {
                 layers = builder.build();
             }
             if (flag == null) flag = new BannerFlagModel(McUtils.mc().getEntityModels().bakeLayer(ModelLayers.STANDING_BANNER_FLAG));
-            g.bannerPattern(flag, base, layers, x, y, x + h / 2, y + h);
+            g.submitBannerPatternRenderState(flag, base, layers, x, y, x + h / 2, y + h);
             return true;
         } catch (RuntimeException e) {
             return false;

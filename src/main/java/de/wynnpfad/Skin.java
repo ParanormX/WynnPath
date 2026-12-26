@@ -9,7 +9,7 @@ import com.wynntils.utils.render.FontRenderer;
 import com.wynntils.utils.render.TextRenderTask;
 import com.wynntils.utils.render.Texture;
 import com.wynntils.utils.render.type.TextShadow;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.ItemStack;
 
@@ -68,7 +68,7 @@ public final class Skin {
     // ------------------------------------------------------------- Zeichen auf den Items
 
     /** Hintergrund eines Items nach Seltenheit: getönte Kachel mit Kante, das Item in der Hand mit goldenen Ecken. */
-    public static boolean back(GuiGraphicsExtractor g, int color, boolean held, int x, int y) {
+    public static boolean back(GuiGraphics g, int color, boolean held, int x, int y) {
         if (!Store.state.ownSkin) return false;
         int alpha = color >>> 24;
         if (alpha == 0) return true;
@@ -91,7 +91,7 @@ public final class Skin {
     }
 
     /** Kurztext auf einem Item (Stufe, Ladungen, Schlüssel …) auf dunklem Schildchen. */
-    public static boolean label(FontRenderer font, GuiGraphicsExtractor g, float x, float y, TextRenderTask task) {
+    public static boolean label(FontRenderer font, GuiGraphics g, float x, float y, TextRenderTask task) {
         if (!Store.state.ownSkin || task == null || task.getText() == null) return false;
         StyledText text = task.getText();
         int width = McUtils.mc().font.width(text.getComponent());
@@ -110,7 +110,7 @@ public final class Skin {
     }
 
     /** Haltbarkeit als fünf Kästchen am unteren Rand; volle Haltbarkeit zeigt nichts. */
-    public static boolean durability(GuiGraphicsExtractor g, ItemStack stack, int x, int y) {
+    public static boolean durability(GuiGraphics g, ItemStack stack, int x, int y) {
         if (!Store.state.ownSkin) return false;
         var item = Models.Item.asWynnItemProperty(stack, DurableItemProperty.class);
         if (item.isEmpty()) return true;

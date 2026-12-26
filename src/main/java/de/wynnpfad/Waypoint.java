@@ -3,7 +3,7 @@ package de.wynnpfad;
 import com.wynntils.utils.colors.CustomColor;
 import com.wynntils.utils.render.RenderUtils;
 import com.wynntils.utils.render.Texture;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.resources.Identifier;
 import org.slf4j.LoggerFactory;
 
@@ -49,7 +49,7 @@ public final class Waypoint {
         return texture == PLACEHOLDER ? SIZE : texture.height();
     }
 
-    public static void draw(GuiGraphicsExtractor g, Texture texture, CustomColor color, float x, float y,
+    public static void draw(GuiGraphics g, Texture texture, CustomColor color, float x, float y,
                             float w, float h) {
         if (texture == PLACEHOLDER) {
             RenderUtils.drawScalingTexturedRect(g, TEXTURE, color, x, y, w, h, SIZE, SIZE);

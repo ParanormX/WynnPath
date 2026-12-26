@@ -4,7 +4,7 @@ import com.wynntils.core.components.Models;
 import com.wynntils.models.profession.type.ProfessionType;
 import com.wynntils.utils.mc.McUtils;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -37,7 +37,7 @@ final class ToolsPage {
     private ToolsPage() {}
 
     /** Zeichnet die Seite und gibt zurück, wie weit sie höchstens scrollen kann. */
-    static int draw(GuiGraphicsExtractor g, Font font, Ui.Frame frame, HubScreen hub, int width, int height,
+    static int draw(GuiGraphics g, Font font, Ui.Frame frame, HubScreen hub, int width, int height,
                     int scroll, Runnable reopen) {
         Ui.panel(g, 6, 38, width - 12, height - 50);
         String[] names = {Lang.t("Raids", "Raids"), Lang.t("Professions", "Berufe"),
@@ -76,7 +76,7 @@ final class ToolsPage {
 
     // ------------------------------------------------------------- Handel
 
-    private static int trades(GuiGraphicsExtractor g, Font font, Ui.Frame frame, int x, int y, int w) {
+    private static int trades(GuiGraphics g, Font font, Ui.Frame frame, int x, int y, int w) {
         var s = Store.state;
         int sold = Trades.open(true);
         int bought = Trades.open(false);
@@ -118,14 +118,14 @@ final class ToolsPage {
         return y + 4;
     }
 
-    private static int tradeLine(GuiGraphicsExtractor g, Font font, String text, int x, int y, int w) {
+    private static int tradeLine(GuiGraphics g, Font font, String text, int x, int y, int w) {
         Ui.text(g, font, Ui.cut(font, text, w), x, y, Ui.TEXT);
         return y + 11;
     }
 
     // ------------------------------------------------------------- Annihilation
 
-    private static int anni(GuiGraphicsExtractor g, Font font, Ui.Frame frame, int x, int y, int w) {
+    private static int anni(GuiGraphics g, Font font, Ui.Frame frame, int x, int y, int w) {
         var s = Store.state;
         long now = System.currentTimeMillis();
         long at = Anni.at(now);
@@ -174,7 +174,7 @@ final class ToolsPage {
     private static int scale;
 
     /** Angriffe, Kriege der letzten sieben Tage, Saison-Rechner und (nach Klick) die Saison der eigenen Gilde. */
-    private static int guild(GuiGraphicsExtractor g, Font font, Ui.Frame frame, int x, int y, int w) {
+    private static int guild(GuiGraphics g, Font font, Ui.Frame frame, int x, int y, int w) {
         var s = Store.state;
         toggle(g, font, frame, Lang.t("Announced attacks on screen", "Angekündigte Angriffe am Bildschirm"), Hud.on("attacks"), x, y, () -> Hud.toggle("attacks"));
         y += 18;
@@ -263,7 +263,7 @@ final class ToolsPage {
     }
 
     /** Neben dem Suchfeld: Zeitraum und Ergebnis, je Klick eins weiter. */
-    private static void raidFilter(GuiGraphicsExtractor g, Font font, Ui.Frame frame, int x, int y) {
+    private static void raidFilter(GuiGraphics g, Font font, Ui.Frame frame, int x, int y) {
         String days = switch (DAYS[raidDays]) {
             case 0 -> Lang.t("All time", "Alle Tage");
             case 1 -> Lang.t("24 hours", "24 Stunden");
@@ -280,7 +280,7 @@ final class ToolsPage {
     }
 
     /** Knopf, der erst beim zweiten Klick wirkt; gibt die Breite zurück. */
-    private static int confirmButton(GuiGraphicsExtractor g, Font font, Ui.Frame frame, String label, Object what, int x,
+    private static int confirmButton(GuiGraphics g, Font font, Ui.Frame frame, String label, Object what, int x,
                                      int y, Runnable action) {
         boolean sure = armed(what);
         return Ui.button(g, font, frame, sure ? Lang.t("Really?", "Wirklich?") : label, x, y, sure, () -> {
@@ -301,7 +301,7 @@ final class ToolsPage {
         return WHEN.format(java.time.Instant.ofEpochMilli(at).atZone(java.time.ZoneId.systemDefault()));
     }
 
-    private static int raids(GuiGraphicsExtractor g, Font font, Ui.Frame frame, int x, int y, int w, int top,
+    private static int raids(GuiGraphics g, Font font, Ui.Frame frame, int x, int y, int w, int top,
                              int bottom) {
         int bx = x + w - font.width(Lang.t("Start again", "Neu beginnen")) - 14;
         Ui.button(g, font, frame, Lang.t("Start again", "Neu beginnen"), bx, y, false, Raids::newSession);
@@ -374,7 +374,7 @@ final class ToolsPage {
     private static String openLoot = "";
 
     /** Beute aus selbst geöffneten Kisten, nach Art; Klick zeigt die einzelnen Dinge. Gilt für den aufgeklappten Raid. */
-    private static int loot(GuiGraphicsExtractor g, Font font, Ui.Frame frame, int x, int y, int w, long since) {
+    private static int loot(GuiGraphics g, Font font, Ui.Frame frame, int x, int y, int w, long since) {
         int chests = Loot.count(Store.state.raidLoot, openRaid, since);
         Ui.text(g, font, Ui.cut(font, Lang.t("Loot from my chests: ", "Beute aus meinen Kisten: ") + chests
                 + (openRaid.isEmpty() ? "" : " §7" + openRaid), w), x, y, Ui.GOLD);
@@ -408,7 +408,7 @@ final class ToolsPage {
     }
 
     /** Räume eines Raids mit Bestzeit und Durchschnitt. */
-    private static int rooms(GuiGraphicsExtractor g, Font font, Ui.Frame frame, String raid, int x, int y, int w) {
+    private static int rooms(GuiGraphics g, Font font, Ui.Frame frame, String raid, int x, int y, int w) {
         List<Raids.Room> rooms = Raids.rooms(raid);
         if (rooms.isEmpty()) {
             y = Ui.paragraph(g, font, Lang.t("Room times are remembered from the next run on.",
@@ -426,7 +426,7 @@ final class ToolsPage {
     }
 
     /** Ein Lauf im Detail: Räume, Mitspieler, löschen. */
-    private static int run(GuiGraphicsExtractor g, Font font, Ui.Frame frame, Raids.Run r, int x, int y, int w) {
+    private static int run(GuiGraphics g, Font font, Ui.Frame frame, Raids.Run r, int x, int y, int w) {
         if (r.rooms == null || r.rooms.isEmpty()) {
             Ui.text(g, font, Lang.t("No room times for this run.", "Keine Raumzeiten zu diesem Lauf."), x, y, Ui.MUTED);
             y += 11;
@@ -449,7 +449,7 @@ final class ToolsPage {
 
     // ------------------------------------------------------------- Berufe
 
-    private static int jobs(GuiGraphicsExtractor g, Font font, Ui.Frame frame, int x, int y, int w) {
+    private static int jobs(GuiGraphics g, Font font, Ui.Frame frame, int x, int y, int w) {
         if (!Game.playing()) {
             return Ui.paragraph(g, font, Lang.t("Join a character first.", "Wähle zuerst einen Charakter."), x, y, w,
                     Ui.MUTED);
@@ -506,7 +506,7 @@ final class ToolsPage {
         reopen.run();
     }
 
-    private static int wants(GuiGraphicsExtractor g, Font font, Ui.Frame frame, int x, int y, int w, Runnable reopen) {
+    private static int wants(GuiGraphics g, Font font, Ui.Frame frame, int x, int y, int w, Runnable reopen) {
         for (String s : Wants.suggest(wantText, 5)) {
             Ui.row(g, x - 4, y, w + 8, 13, Ui.CYAN, false, frame.hover(x - 4, y, w + 8, 13));
             Ui.text(g, font, s, x + 2, y + 3, Ui.CYAN);
@@ -580,7 +580,7 @@ final class ToolsPage {
 
     // ------------------------------------------------------------- HUD
 
-    private static int toggle(GuiGraphicsExtractor g, Font font, Ui.Frame frame, String label, boolean on, int x, int y,
+    private static int toggle(GuiGraphics g, Font font, Ui.Frame frame, String label, boolean on, int x, int y,
                               Runnable flip) {
         int bw = Ui.button(g, font, frame, on ? Lang.t("ON", "AN") : Lang.t("OFF", "AUS"), x, y, on, () -> {
             flip.run();
@@ -590,7 +590,7 @@ final class ToolsPage {
         return x + Math.max(34, bw) + 12 + font.width(label);
     }
 
-    private static void step(GuiGraphicsExtractor g, Font font, Ui.Frame frame, int x, int y, Runnable less, Runnable more) {
+    private static void step(GuiGraphics g, Font font, Ui.Frame frame, int x, int y, Runnable less, Runnable more) {
         x += Ui.button(g, font, frame, "-", x, y, false, () -> {
             less.run();
             Store.changed();
@@ -602,7 +602,7 @@ final class ToolsPage {
     }
 
     /** Knopf, der reihum durch eine Auswahl geht. */
-    private static int cycle(GuiGraphicsExtractor g, Font font, Ui.Frame frame, String label, String[][] names, int at,
+    private static int cycle(GuiGraphics g, Font font, Ui.Frame frame, String label, String[][] names, int at,
                              int x, int y, java.util.function.IntConsumer set) {
         String[] now = names[Math.floorMod(at, names.length)];
         return Ui.button(g, font, frame, label + Lang.t(now[0], now[1]), x, y, false, () -> {
@@ -611,7 +611,7 @@ final class ToolsPage {
         }) + 4;
     }
 
-    private static int hud(GuiGraphicsExtractor g, Font font, Ui.Frame frame, HubScreen hub, int x, int y, int w) {
+    private static int hud(GuiGraphics g, Font font, Ui.Frame frame, HubScreen hub, int x, int y, int w) {
         var s = Store.state;
         Ui.text(g, font, Lang.t("Blocks on screen", "Blöcke am Bildschirm"), x, y + 4, Ui.GOLD);
         String move = Lang.t("Move the blocks", "Blöcke verschieben");
@@ -685,7 +685,7 @@ final class ToolsPage {
 
     // ------------------------------------------------------------- Chat
 
-    private static int chat(GuiGraphicsExtractor g, Font font, Ui.Frame frame, int x, int y, int w, int top,
+    private static int chat(GuiGraphics g, Font font, Ui.Frame frame, int x, int y, int w, int top,
                             int bottom) {
         int bw = Ui.button(g, font, frame, Store.state.chatPrivate ? Lang.t("ON", "AN") : Lang.t("OFF", "AUS"), x, y,
                 Store.state.chatPrivate, () -> {

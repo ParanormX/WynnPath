@@ -1,7 +1,7 @@
 package de.wynnpfad;
 
 import com.google.gson.Gson;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.world.item.ItemStack;
 
 import java.io.InputStream;
@@ -102,20 +102,20 @@ public final class Legacy {
     }
 
     /** Markierung im Platz in gewählter Form und Farbe. */
-    public static void mark(GuiGraphicsExtractor g, ItemStack stack, int x, int y) {
+    public static void mark(GuiGraphics g, ItemStack stack, int x, int y) {
         if (!Store.state.legacyMarks || Store.state.legacyShape == 2) return;
         Kind kind = of(stack);
         if (kind != null) shape(g, x, y, Store.state.legacyShape, Store.state.legacyColor, kind == Kind.REMOVED);
     }
 
     /** Die Hintergrund-Form liegt unter dem Item. */
-    static void back(GuiGraphicsExtractor g, ItemStack stack, int x, int y) {
+    static void back(GuiGraphics g, ItemStack stack, int x, int y) {
         if (!Store.state.legacyMarks || Store.state.legacyShape != 2) return;
         Kind kind = of(stack);
         if (kind != null) shape(g, x, y, 2, Store.state.legacyColor, kind == Kind.REMOVED);
     }
 
-    private static void shape(GuiGraphicsExtractor g, int x, int y, int shape, int choice, boolean removed) {
+    private static void shape(GuiGraphics g, int x, int y, int shape, int choice, boolean removed) {
         if (shape == 2) {
             for (int i = 0; i < 16; i++) g.fill(x, y + i, x + 16, y + i + 1, Ui.alpha(tint(choice, removed, i / 15f), 150));
             return;

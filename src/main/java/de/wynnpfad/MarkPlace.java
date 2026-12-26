@@ -2,7 +2,7 @@ package de.wynnpfad;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import com.wynntils.utils.mc.McUtils;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.KeyEvent;
 import net.minecraft.client.input.MouseButtonEvent;
@@ -61,7 +61,7 @@ public final class MarkPlace extends Screen {
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor g) {
+    public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
         // die Welt bleibt sichtbar
     }
 
@@ -115,8 +115,8 @@ public final class MarkPlace extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor g) {
-        frame.start(g.mouseX(), g.mouseY());
+    public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+        frame.start(mouseX, mouseY);
         Marks.draw(g, font, width, height);
         String[] lines = {pack.name + " · " + at.name + " · " + Marks.place(at),
                 Lang.t("W A S D or arrows: move · E / Q: up and down · Shift: 10 blocks",
@@ -133,12 +133,12 @@ public final class MarkPlace extends Screen {
         int bx = x + 8;
         bx += Ui.button(g, font, frame, Lang.t("Save", "Speichern"), bx, y + 44, true, this::save) + 4;
         Ui.button(g, font, frame, Lang.t("Back", "Zurück"), bx, y + 44, false, this::onClose);
-        super.extractRenderState(g);
+        super.render(g, mouseX, mouseY, partialTick);
     }
 
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean doubled) {
-        return event.isLeftMouse() && frame.press(event.x(), event.y()) || super.mouseClicked(event, doubled);
+        return event.button() == 0 && frame.press(event.x(), event.y()) || super.mouseClicked(event, doubled);
     }
 
     @Override

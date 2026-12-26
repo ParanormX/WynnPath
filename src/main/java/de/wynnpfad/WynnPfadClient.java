@@ -6,7 +6,7 @@ import com.wynntils.screens.maps.AbstractMapScreen;
 import com.wynntils.utils.mc.McUtils;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
-import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
+import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
 import net.fabricmc.fabric.api.client.screen.v1.ScreenEvents;
 import net.fabricmc.fabric.api.client.screen.v1.ScreenKeyboardEvents;
 import net.fabricmc.fabric.api.client.screen.v1.ScreenMouseEvents;
@@ -31,9 +31,9 @@ public final class WynnPfadClient implements ClientModInitializer {
      */
     public static boolean compareHeld() {
         if (compareKey == null) return false;
-        InputConstants.Key key = KeyMappingHelper.getBoundKeyOf(compareKey);
-        if (key == null || key.getType() != InputConstants.Type.KEYBOARD || key.getValue() < 0) return false;
-        return InputConstants.isKeyDown(key.getValue());
+        InputConstants.Key key = KeyBindingHelper.getBoundKeyOf(compareKey);
+        if (key == null || key.getType() != InputConstants.Type.KEYSYM || key.getValue() < 0) return false;
+        return InputConstants.isKeyDown(net.minecraft.client.Minecraft.getInstance().getWindow(), key.getValue());
     }
 
     /** Name der Taste für den Hinweis im Tooltip, z. B. "Left Shift". */
@@ -56,17 +56,17 @@ public final class WynnPfadClient implements ClientModInitializer {
         Ui.colors(Store.state.colorBlind);
         if (Store.state.imported == null) Store.state.imported = new java.util.ArrayList<>();
         for (Data.Build b : Store.state.imported) Data.addBuild(b);
-        openKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.wynnpath.builds",
+        openKey = KeyBindingHelper.registerKeyBinding(new KeyMapping("key.wynnpath.builds",
                 InputConstants.UNKNOWN.getValue(), KeyMapping.Category.MISC));
         // Gedrückt halten: Vergleich mit dem Charakter. Ohne Taste wird er gar nicht erst gerechnet.
-        compareKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.wynnpath.compare",
+        compareKey = KeyBindingHelper.registerKeyBinding(new KeyMapping("key.wynnpath.compare",
                 InputConstants.KEY_LSHIFT, KeyMapping.Category.MISC));
         // Item unter der Maus für den Vergleich merken (bis zu 3 Plätze, siehe Hub „Meine Ausrüstung“)
-        pinKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.wynnpath.pin",
+        pinKey = KeyBindingHelper.registerKeyBinding(new KeyMapping("key.wynnpath.pin",
                 InputConstants.KEY_N, KeyMapping.Category.MISC));
         // Eigene WynnPath-Karte: normal über die Kartentaste von Wynntils (MapKeyMixin), hier eine zusätzliche.
         // Neuer Name statt key.wynnpath.map, damit die alte Belegung J (dort liegt die Gildenkarte) nicht weitergilt.
-        mapKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.wynnpath.mapscreen",
+        mapKey = KeyBindingHelper.registerKeyBinding(new KeyMapping("key.wynnpath.mapscreen",
                 InputConstants.UNKNOWN.getValue(), KeyMapping.Category.MISC));
 
         View.register();
@@ -80,22 +80,21 @@ public final class WynnPfadClient implements ClientModInitializer {
                 ScreenMouseEvents.allowMouseRelease(screen).register((s, event) -> !BankView.release(event));
                 ScreenMouseEvents.allowMouseScroll(screen).register((s, x, y, dx, dy) -> !BankView.wheel(x, y, dy));
                 ScreenKeyboardEvents.allowKeyPress(screen).register((s, event) -> !BankView.key(event));
-                ScreenKeyboardEvents.allowCharType(screen).register((s, event) -> !BankView.type(event));
                 Panel panel = screen instanceof InventoryScreen ? new Panel() : null;
-                ScreenEvents.afterForeground(screen).register((s, g) -> {
+                ScreenEvents.afterRender(screen).register((s, g, mouseX, mouseY, tickDelta) -> {
                     if (panel != null) {
                         int[] corner = corner(s);
-                        panel.draw(g, client.font, s.width, corner[0], corner[1], g.mouseX(), g.mouseY());
+                        panel.draw(g, client.font, s.width, corner[0], corner[1], mouseX, mouseY);
                     }
                     int[] at = corner(s);
-                    Chars.draw(g, client.font, s, at[0], at[1], g.mouseX(), g.mouseY());
-                    WornStrip.draw(g, client.font, at[0], at[1], g.mouseX(), g.mouseY());
-                    Station.draw(g, client.font, s, at[0], at[1], g.mouseX(), g.mouseY());
+                    Chars.draw(g, client.font, s, at[0], at[1], mouseX, mouseY);
+                    WornStrip.draw(g, client.font, at[0], at[1], mouseX, mouseY);
+                    Station.draw(g, client.font, s, at[0], at[1], mouseX, mouseY);
                     Stable.drawFeeder(g, client.font, s, at[0], at[1]);
                     Reveal.draw(g, client.font, s.width, at[0], at[1]);
-                    BankView.draw(g, client.font, s, at[0], at[1]);
+                    BankView.draw(g, client.font, s, at[0], at[1], mouseX, mouseY);
                     BankView.drawMarket(g, client.font, at[0], at[1]);
-                    if (Game.playing()) InfoCard.draw(g, client.font, s.width, s.height, g.mouseX());
+                    if (Game.playing()) InfoCard.draw(g, client.font, s.width, s.height, mouseX);
                     Shot.draw(g, client.font, s.width, s.height);
                 });
                 ScreenKeyboardEvents.afterKeyPress(screen).register((s, event) -> {
@@ -104,16 +103,16 @@ public final class WynnPfadClient implements ClientModInitializer {
                 });
                 if (panel != null) {
                     ScreenMouseEvents.allowMouseClick(screen).register((s, event) ->
-                            !(event.isLeftMouse() && panel.press(event.x(), event.y())));
+                            !(event.button() == 0 && panel.press(event.x(), event.y())));
                 }
             } else if (screen instanceof ChatScreen) {
                 ScreenMouseEvents.allowMouseClick(screen).register((s, event) -> !ChatNames.press(event));
             } else if (screen instanceof AbstractMapScreen map) {
                 MapOverlay overlay = new MapOverlay();
-                ScreenEvents.afterExtract(screen).register((s, g) ->
-                        overlay.draw(g, client.font, map, g.mouseX(), g.mouseY()));
+                ScreenEvents.afterRender(screen).register((s, g, mouseX, mouseY, tickDelta) ->
+                        overlay.draw(g, client.font, map, mouseX, mouseY));
                 ScreenMouseEvents.allowMouseClick(screen).register((s, event) ->
-                        !(event.isLeftMouse() && overlay.press(event.x(), event.y())));
+                        !(event.button() == 0 && overlay.press(event.x(), event.y())));
             }
         });
 
@@ -122,13 +121,13 @@ public final class WynnPfadClient implements ClientModInitializer {
         registerHud();
         net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry.addLast(
                 net.minecraft.resources.Identifier.fromNamespaceAndPath("wynnpath", "bombs"),
-                g -> Bombs.hud(g, net.minecraft.client.Minecraft.getInstance().font, net.minecraft.client.Minecraft.getInstance().getWindow().getGuiScaledWidth(),
+                (g, tickCounter) -> Bombs.hud(g, net.minecraft.client.Minecraft.getInstance().font, net.minecraft.client.Minecraft.getInstance().getWindow().getGuiScaledWidth(),
                         net.minecraft.client.Minecraft.getInstance().getWindow().getGuiScaledHeight()));
     }
 
     private static void registerHud() {
         net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry.addLast(
-                net.minecraft.resources.Identifier.fromNamespaceAndPath("wynnpath", "lines"), g -> {
+                net.minecraft.resources.Identifier.fromNamespaceAndPath("wynnpath", "lines"), (g, tickCounter) -> {
                     var mc = net.minecraft.client.Minecraft.getInstance();
                     Hud.draw(g, mc.font, mc.getWindow().getGuiScaledWidth(), mc.getWindow().getGuiScaledHeight());
                 });
@@ -156,7 +155,7 @@ public final class WynnPfadClient implements ClientModInitializer {
 
     /** Werte-Knopf im Spielerfenster von Wynntils (oben links am Rand): öffnet die WynnPath-Akte statt der Webseite. */
     private static boolean viewer(Screen screen, net.minecraft.client.input.MouseButtonEvent event) {
-        if (!Store.state.viewerRecord || !event.isLeftMouse()
+        if (!Store.state.viewerRecord || event.button() != 0
                 || !(screen instanceof com.wynntils.screens.playerviewer.PlayerViewerScreen)) return false;
         int[] at = corner(screen);
         int x = at[0] - 21;
@@ -176,24 +175,11 @@ public final class WynnPfadClient implements ClientModInitializer {
     }
 
     /** Wo das Inventarfenster wirklich liegt (das Rezeptbuch kann es verschieben). */
-    private static Field leftPos;
-    private static Field topPos;
-
     private static int[] corner(Screen screen) {
-        try {
-            // Einmal suchen, dann merken: das lief vorher bei jedem Bild
-            if (leftPos == null || topPos == null) {
-                Field left = AbstractContainerScreen.class.getDeclaredField("leftPos");
-                Field top = AbstractContainerScreen.class.getDeclaredField("topPos");
-                left.setAccessible(true);
-                top.setAccessible(true);
-                leftPos = left;
-                topPos = top;
-            }
-            return new int[]{leftPos.getInt(screen), topPos.getInt(screen)};
-        } catch (ReflectiveOperationException e) {
-            return new int[]{(screen.width - 176) / 2, (screen.height - 166) / 2};
+        if (screen instanceof de.wynnpfad.mixin.ContainerScreenAccessor container) {
+            return new int[]{container.wynnpfad$leftPos(), container.wynnpfad$topPos()};
         }
+        return new int[]{(screen.width - 176) / 2, (screen.height - 166) / 2};
     }
 
     private void tick() {

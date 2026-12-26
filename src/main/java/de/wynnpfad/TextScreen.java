@@ -1,7 +1,7 @@
 package de.wynnpfad;
 
 import com.wynntils.utils.mc.McUtils;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.network.chat.Component;
@@ -36,14 +36,14 @@ public final class TextScreen extends Screen {
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor g) {
+    public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
         g.fill(0, 0, width, height, 0xA0000000);
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor g) {
-        super.extractRenderState(g);
-        frame.start(g.mouseX(), g.mouseY());
+    public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+        super.render(g, mouseX, mouseY, partialTick);
+        frame.start(mouseX, mouseY);
         int w = Math.min(420, width - 24);
         int x = (width - w) / 2;
         int top = 14;
@@ -78,7 +78,7 @@ public final class TextScreen extends Screen {
 
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean twice) {
-        return event.isLeftMouse() && frame.press(event.x(), event.y()) || super.mouseClicked(event, twice);
+        return event.button() == 0 && frame.press(event.x(), event.y()) || super.mouseClicked(event, twice);
     }
 
     @Override

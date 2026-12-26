@@ -6,7 +6,7 @@ import com.wynntils.models.items.items.game.GearItem;
 import com.wynntils.models.stats.type.StatActualValue;
 import com.wynntils.utils.mc.McUtils;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.world.item.ItemStack;
 
 import java.util.HashSet;
@@ -44,7 +44,7 @@ public final class Reveal {
 
     private Reveal() {}
 
-    static void draw(GuiGraphicsExtractor g, Font font, int screenW, int left, int top) {
+    static void draw(GuiGraphics g, Font font, int screenW, int left, int top) {
         if (!Store.state.reveal && !Store.state.rollTip) return;
         if (!Game.playing() || !(Models.Container.getCurrentContainer() instanceof ItemIdentifierContainer)) return;
         long now = System.currentTimeMillis();
@@ -102,7 +102,7 @@ public final class Reveal {
         return 1 - Math.pow(1 - p, 3);
     }
 
-    private static void bars(GuiGraphicsExtractor g, Font font, int left, int top, long now) {
+    private static void bars(GuiGraphics g, Font font, int left, int top, long now) {
         int count = Math.min(9, score.parts().size());
         int w = Math.max(110, Math.min(170, left - 12));
         int h = 34 + count * 14;

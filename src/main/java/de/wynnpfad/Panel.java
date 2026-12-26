@@ -2,7 +2,7 @@ package de.wynnpfad;
 
 import com.wynntils.utils.mc.McUtils;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -62,7 +62,7 @@ public final class Panel {
     }
 
     /** left/top = linke obere Ecke des Inventarfensters. */
-    public void draw(GuiGraphicsExtractor g, Font font, int screenW, int left, int top, int mouseX, int mouseY) {
+    public void draw(GuiGraphics g, Font font, int screenW, int left, int top, int mouseX, int mouseY) {
         frame.start(mouseX, mouseY);
         if (!Game.playing()) return;
         int w = Math.min(160, left - 12);
@@ -143,7 +143,7 @@ public final class Panel {
         }
         Ui.text(g, font, Lang.t("Target build (your goal):", "Ziel-Build (dein Ziel):"), cx, cy, Ui.MUTED);
         cy += 11;
-        g.item(Ui.icon(build.icon), cx - 1, cy - 2);
+        g.renderItem(Ui.icon(build.icon), cx - 1, cy - 2);
         Ui.text(g, font, Ui.cut(font, build.name(), w - 46), cx + 18, cy + 2, Ui.TEXT);
         if (frame.hover(cx, cy - 2, w - 34, 16)) frame.tooltip(font, List.of("§e" + build.name(), build.how()));
         Ui.button(g, font, frame, "✖", x + w - 23, cy - 2, false, Game::unfollow);

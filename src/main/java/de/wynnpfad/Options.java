@@ -1,7 +1,7 @@
 package de.wynnpfad;
 
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 
 import java.lang.reflect.Field;
 import java.util.ArrayList;
@@ -200,7 +200,7 @@ public final class Options {
     }
 
     /** Zeichnet die Liste ab y und gibt die Höhe zurück. */
-    static int draw(GuiGraphicsExtractor g, Font font, Ui.Frame frame, int x, int y, int w) {
+    static int draw(GuiGraphics g, Font font, Ui.Frame frame, int x, int y, int w) {
         int start = y;
         for (Group group : GROUPS) {
             boolean head = false;

@@ -32,12 +32,12 @@ public final class ChatNames {
 
     /** Wahr = der Klick war ein Name und ist verbraucht. */
     static boolean press(MouseButtonEvent event) {
-        if (!event.isRightMouse() || !Game.playing()) return false;
+        if (event.button() != 1 || !Game.playing()) return false;
         try {
             var mc = McUtils.mc();
             Finder finder = new Finder(mc.font, event.x(), event.y());
-            mc.gui.hud.getChat().captureClickableText(finder, mc.getWindow().getGuiScaledHeight(),
-                    mc.gui.hud.getGuiTicks(), ChatComponent.DisplayMode.FOREGROUND);
+            mc.gui.getChat().captureClickableText(finder, mc.getWindow().getGuiScaledHeight(),
+                    mc.gui.getGuiTicks(), true);
             if (finder.index < 0) return false;
             String whole = Chat.whole(finder.line);
             Sheet build = Sheet.fromCode(whole);

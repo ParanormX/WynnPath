@@ -1,7 +1,7 @@
 package de.wynnpfad;
 
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.world.item.ItemStack;
 
 import java.util.ArrayList;
@@ -66,7 +66,7 @@ public final class InfoCard {
     private static final int[] DEFAULT = {1000, 250, 1};
 
     /** Muster der Karte zum Verschieben; gibt {x, y, Breite, Höhe} zurück. */
-    static int[] sample(GuiGraphicsExtractor g, Font font, int screenW, int screenH) {
+    static int[] sample(GuiGraphics g, Font font, int screenW, int screenH) {
         int w = Math.max(140, Math.min(200, (screenW - 176) / 2 - 8));
         int h = 100;
         int[] at = Hud.place("card", w, h, screenW, screenH, new int[]{onLeft() ? 8 : 992, 300, onLeft() ? 0 : 1});
@@ -96,7 +96,7 @@ public final class InfoCard {
         return Store.state.panelRight || BankView.active();
     }
 
-    public static void draw(GuiGraphicsExtractor g, Font font, int screenW, int screenH, int mouseX) {
+    public static void draw(GuiGraphics g, Font font, int screenW, int screenH, int mouseX) {
         if (!visible() || BankView.hoveringTile()) return;
         int full = Math.max(140, Math.min(200, (screenW - 176) / 2 - 8));
         double p = Math.min(1, (System.currentTimeMillis() - shownSince) / 160.0);
@@ -157,7 +157,7 @@ public final class InfoCard {
 
         int cx = 7;
         int cy = 7;
-        g.item(stack, cx, cy);
+        g.renderItem(stack, cx, cy);
         Data.Item gear = Data.items.get(info.name());
         Ui.text(g, font, Ui.cut(font, info.name(), w - 34), cx + 20, cy + 4,
                 gear == null ? Ui.TEXT : Ui.tierColor(gear.tier));
@@ -205,7 +205,7 @@ public final class InfoCard {
             return wrap ? Ui.split(font, left, w).size() * 10 : 10;
         }
 
-        int draw(GuiGraphicsExtractor g, Font font, int x, int y, int w) {
+        int draw(GuiGraphics g, Font font, int x, int y, int w) {
             if (rule) {
                 Ui.divider(g, x, y + 1, w);
                 return y + 8;

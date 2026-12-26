@@ -415,7 +415,7 @@ public final class Stable {
     private static long feederAt;
 
     /** Neben dem offenen Gehege: was als Nächstes in den Feeder gehört. Nur Text, keine Klicks. */
-    static void drawFeeder(net.minecraft.client.gui.GuiGraphicsExtractor g, net.minecraft.client.gui.Font font,
+    static void drawFeeder(net.minecraft.client.gui.GuiGraphics g, net.minecraft.client.gui.Font font,
                            net.minecraft.client.gui.screens.Screen screen, int left, int top) {
         if (!Store.state.mountTip || !(screen instanceof AbstractContainerScreen<?>) || !Game.playing() || !inFeeder()) return;
         int w = Math.min(left - 14, 190);

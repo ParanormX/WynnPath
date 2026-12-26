@@ -16,7 +16,7 @@ import com.wynntils.utils.render.type.VerticalAlignment;
 import com.wynntils.utils.type.CappedValue;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.util.FormattedCharSequence;
 
 import java.util.ArrayList;
@@ -116,7 +116,7 @@ public final class Plates {
     }
 
     /** Stellt ein Schild der Größe w × h auf und verschiebt die Zeichnung dorthin; danach popMatrix. */
-    private static void open(GuiGraphicsExtractor g, Overlay o, int w, int h, float scale) {
+    private static void open(GuiGraphics g, Overlay o, int w, int h, float scale) {
         float x = across(o.getRenderX(), o.getWidth(), w * scale, o.getRenderHorizontalAlignment(), g.guiWidth());
         float y = down(o.getRenderY(), o.getHeight(), h * scale, o.getRenderVerticalAlignment());
         int[] at = place(o, x, y, Math.round(w * scale), Math.round(h * scale), g.guiWidth(), g.guiHeight());
@@ -125,19 +125,19 @@ public final class Plates {
         g.pose().scale(scale, scale);
     }
 
-    private static void plate(GuiGraphicsExtractor g, int w, int h, int stripe) {
+    private static void plate(GuiGraphics g, int w, int h, int stripe) {
         g.fill(0, 0, w, h, BACK);
         g.fill(0, 0, 2, h, stripe);
     }
 
-    private static void title(GuiGraphicsExtractor g, Font font, String item, String title, int w) {
+    private static void title(GuiGraphics g, Font font, String item, String title, int w) {
         Ui.bigItem(g, Ui.icon(item), 5, 2, 0.625f);
-        g.text(font, title, 18, 3, TITLE, true);
+        g.drawString(font, title, 18, 3, TITLE, true);
         g.fill(5, 13, w - 4, 14, 0x40FFFFFF);
     }
 
     /** Balken in Stufen, wie die Leisten im Spiel. */
-    private static void bar(GuiGraphicsExtractor g, int x, int y, int w, int h, double part, int color) {
+    private static void bar(GuiGraphics g, int x, int y, int w, int h, double part, int color) {
         g.fill(x - 1, y - 1, x + w + 1, y + h + 1, 0xFF000000);
         g.fill(x, y, x + w, y + h, Ui.SLOT);
         int full = (int) Math.round(w * Math.max(0, Math.min(1, part)));
@@ -161,7 +161,7 @@ public final class Plates {
     }
 
     /** Eine Textanzeige: leere Zeilen am Rand fallen weg, ohne Text bleibt der Platz leer. */
-    public static boolean lines(GuiGraphicsExtractor g, Overlay o, StyledText[] lines, float scale, boolean fit, int color) {
+    public static boolean lines(GuiGraphics g, Overlay o, StyledText[] lines, float scale, boolean fit, int color) {
         if (!Store.state.ownHud) return false;
         if (o instanceof LootrunBeaconCountOverlay && Models.Lootrun.getState() != LootrunningState.NOT_RUNNING) {
             beacons(g, o, scale);
@@ -189,7 +189,7 @@ public final class Plates {
         open(g, o, w, h, scale);
         plate(g, w, h, GOLD);
         if (head != null) title(g, font, head[0], head[1], w);
-        for (int i = 0; i < text.length; i++) g.text(font, text[i], 6, top + i * 10, 0xFF000000 | color, true);
+        for (int i = 0; i < text.length; i++) g.drawString(font, text[i], 6, top + i * 10, 0xFF000000 | color, true);
         g.pose().popMatrix();
         return true;
     }
@@ -227,7 +227,7 @@ public final class Plates {
     }
 
     /** Gewählte Leuchtfeuer: Farbfeld, Name, Anzahl; nur Farben, die schon vorkamen. */
-    private static void beacons(GuiGraphicsExtractor g, Overlay o, float scale) {
+    private static void beacons(GuiGraphics g, Overlay o, float scale) {
         Font font = font();
         var model = Models.LootrunBeacon;
         List<LootrunBeaconKind> kinds = new ArrayList<>();
@@ -263,8 +263,8 @@ public final class Plates {
             int y = 16 + i * 10;
             g.fill(6, y, 14, y + 8, 0xFF000000);
             g.fill(7, y + 1, 13, y + 7, Beams.solid(kinds.get(i).getDisplayColor()));
-            g.text(font, name(kinds.get(i)), 17, y, TEXT, true);
-            g.text(font, counts.get(i), 17 + names + 8, y, TITLE, true);
+            g.drawString(font, name(kinds.get(i)), 17, y, TEXT, true);
+            g.drawString(font, counts.get(i), 17 + names + 8, y, TITLE, true);
         }
         g.pose().popMatrix();
     }
@@ -296,7 +296,7 @@ public final class Plates {
     }
 
     /** Gemeldete Bomben: Symbol, Art, Welt (die eigene grün), Restzeit als Text und Balken. */
-    public static boolean bombs(GuiGraphicsExtractor g, Overlay o, float scale, boolean group, BombSortOrder order, int max,
+    public static boolean bombs(GuiGraphics g, Overlay o, float scale, boolean group, BombSortOrder order, int max,
                                 boolean own, Map<BombType, Supplier<Boolean>> shown) {
         if (!Store.state.ownHud) return false;
         long now = System.currentTimeMillis();
@@ -329,9 +329,9 @@ public final class Plates {
             long left = b.getRemainingLong();
             String time = clock(left);
             Ui.bigItem(g, Ui.icon(item(b.bomb())), 5, y, 0.625f);
-            g.text(font, b.bomb().getDisplayName(), 18, y, TEXT, true);
-            g.text(font, b.server(), 18 + names + 8, y, b.server().equals(here) ? 0xFF7BE36B : MUTED, true);
-            g.text(font, time, w - 5 - font.width(time), y, TITLE, true);
+            g.drawString(font, b.bomb().getDisplayName(), 18, y, TEXT, true);
+            g.drawString(font, b.server(), 18 + names + 8, y, b.server().equals(here) ? 0xFF7BE36B : MUTED, true);
+            g.drawString(font, time, w - 5 - font.width(time), y, TITLE, true);
             double part = b.length() <= 0 ? 0 : left / (b.length() * 60_000.0);
             g.fill(18, y + 10, w - 5, y + 11, 0xFF2A2531);
             g.fill(18, y + 10, 18 + (int) ((w - 23) * Math.max(0, Math.min(1, part))), y + 11,
@@ -357,7 +357,7 @@ public final class Plates {
     };
 
     /** Meldungen untereinander, jede auf ihrem Schild; der Streifen steht an der Außenkante. */
-    public static boolean messages(GuiGraphicsExtractor g, float x, float y, List<TextRenderTask> texts, float width,
+    public static boolean messages(GuiGraphics g, float x, float y, List<TextRenderTask> texts, float width,
                                    float height, HorizontalAlignment across, VerticalAlignment down, float scale) {
         if (!Store.state.ownHud) return false;
         Font font = font();
@@ -390,7 +390,7 @@ public final class Plates {
             boolean right = across == HorizontalAlignment.RIGHT;
             g.fill(l, at, l + w, at + h, BACK);
             g.fill(right ? l + w - 2 : l, at, right ? l + w : l + 2, at + h, GOLD);
-            for (int i = 0; i < row.size(); i++) g.text(font, row.get(i), l + (right ? 4 : 6), at + 3 + i * 10, TEXT, true);
+            for (int i = 0; i < row.size(); i++) g.drawString(font, row.get(i), l + (right ? 4 : 6), at + 3 + i * 10, TEXT, true);
             at += h + 2;
         }
         g.pose().popMatrix();
@@ -418,7 +418,7 @@ public final class Plates {
             Map.entry("SUNFLARE", "sunflower"), Map.entry("VANISH", "phantom_membrane"), Map.entry("VIOLENT_VORTEX", "wind_charge"));
 
     /** Item-Platz mit Symbol; die Abdeckung sinkt wie bei Minecraft-Items, darunter die Restzeit. */
-    public static boolean cooldown(GuiGraphicsExtractor g, AbilityCooldown c, float x, float y) {
+    public static boolean cooldown(GuiGraphics g, AbilityCooldown c, float x, float y) {
         if (!Store.state.ownHud) return false;
         float left = Models.Ability.getInterpolatedCooldown(c);
         float part = c.getMaxSeconds() <= 0 ? 0 : Math.max(0, Math.min(1, left / c.getMaxSeconds()));
@@ -432,14 +432,14 @@ public final class Plates {
         if (cover > 0 && cover < 18) g.fill(l + 1, t + 19 - cover, l + 19, t + 20 - cover, GOLD);
         Font font = font();
         String time = left >= 10 ? String.valueOf((int) Math.ceil(left)) : String.format(Locale.ROOT, "%.1f", left);
-        g.text(font, time, l + 10 - font.width(time) / 2, t + 22, left < 3 ? 0xFF7BE36B : TEXT, true);
+        g.drawString(font, time, l + 10 - font.width(time) / 2, t + 22, left < 3 ? 0xFF7BE36B : TEXT, true);
         return true;
     }
 
     // ------------------------------------------------------------- Reittier und Zeitrennen
 
     /** Zwei stehende Balken: Energie (Zucker) und Robustheit (Schild). */
-    public static boolean mount(GuiGraphicsExtractor g, float x, float y) {
+    public static boolean mount(GuiGraphics g, float x, float y) {
         if (!Store.state.ownHud) return false;
         CappedValue energy = Models.Mount.getCurrentMountEnergy().orElse(null);
         CappedValue tough = Models.Mount.getCurrentMountToughness().orElse(null);
@@ -455,7 +455,7 @@ public final class Plates {
     }
 
     /** Stehender Balken mit Kerben; im letzten Viertel rot. */
-    private static void upright(GuiGraphicsExtractor g, int x, int y, CappedValue value, int color) {
+    private static void upright(GuiGraphics g, int x, int y, CappedValue value, int color) {
         double part = value.max() <= 0 ? 0 : Math.max(0, Math.min(1, value.current() / (double) value.max()));
         int full = (int) Math.round(46 * part);
         g.fill(x - 1, y - 1, x + 8, y + 47, 0xFF000000);
@@ -466,7 +466,7 @@ public final class Plates {
     }
 
     /** Laufendes Zeitrennen: Name, Zeit, Punkte mit Balken, Zeit am letzten Punkt. */
-    public static boolean trial(GuiGraphicsExtractor g, Overlay o) {
+    public static boolean trial(GuiGraphics g, Overlay o) {
         if (!Store.state.ownHud) return false;
         var run = Models.TimeTrial.getCurrentTimeTrial();
         if (run == null) return true;
@@ -483,12 +483,12 @@ public final class Plates {
         open(g, o, w, h, 1);
         plate(g, w, h, 0xFF3E6FC4);
         title(g, font, "clock", name, w);
-        g.text(font, time, 6, 17, 0xFFFFFFFF, true);
-        g.text(font, count, w - 5 - font.width(count), 17, TITLE, true);
+        g.drawString(font, time, 6, 17, 0xFFFFFFFF, true);
+        g.drawString(font, count, w - 5 - font.width(count), 17, TITLE, true);
         if (points != null) {
             bar(g, 7, 28, w - 13, 2, points.max() <= 0 ? 0 : points.current() / (double) points.max(), 0xFF5A9BE0);
         }
-        if (!before.isEmpty()) g.text(font, before, 6, 33, MUTED, true);
+        if (!before.isEmpty()) g.drawString(font, before, 6, 33, MUTED, true);
         g.pose().popMatrix();
         return true;
     }

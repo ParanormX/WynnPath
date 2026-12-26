@@ -1,6 +1,6 @@
 package de.wynnpfad;
 
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 
 import java.util.List;
 
@@ -103,7 +103,7 @@ public final class Theme {
      * Schmuck einer Karte. Alles bleibt am Rand oder liegt schwach hinter dem Text, der erst danach
      * gezeichnet wird.
      */
-    public static void decorate(GuiGraphicsExtractor g, int x, int y, int w, int h) {
+    public static void decorate(GuiGraphics g, int x, int y, int w, int h) {
         Look look = current;
         long time = System.currentTimeMillis();
 
@@ -187,7 +187,7 @@ public final class Theme {
             }
             case VOID -> {
                 float pulse = (float) (Math.sin(time / 700.0) + 1) / 2;
-                g.outline(x, y + 2, w, h - 2, alpha(mix(look.accent(), look.accent2(), pulse), 0x90));
+                g.renderOutline(x, y + 2, w, h - 2, alpha(mix(look.accent(), look.accent2(), pulse), 0x90));
                 int stars = Math.min(40, w * h / 900);
                 for (int i = 0; i < stars; i++) {
                     int px = x + 3 + (i * 97 + 13) % Math.max(1, w - 6);
@@ -200,23 +200,23 @@ public final class Theme {
         }
     }
 
-    private static void dot(GuiGraphicsExtractor g, int x, int y, int color) {
+    private static void dot(GuiGraphics g, int x, int y, int color) {
         g.fill(x, y, x + 1, y + 1, color);
     }
 
-    private static void leaf(GuiGraphicsExtractor g, int x, int y, int color) {
+    private static void leaf(GuiGraphics g, int x, int y, int color) {
         g.fill(x, y, x + 1, y + 3, color);
         g.fill(x - 1, y + 1, x + 2, y + 2, color);
     }
 
-    private static void diamond(GuiGraphicsExtractor g, int x, int y, int color) {
+    private static void diamond(GuiGraphics g, int x, int y, int color) {
         g.fill(x, y - 2, x + 1, y + 3, color);
         g.fill(x - 1, y - 1, x + 2, y + 2, color);
         g.fill(x - 2, y, x + 3, y + 1, color);
     }
 
     /** Ein Lichtreflex, der alle paar Sekunden über die Kopfkante läuft. */
-    private static void shimmer(GuiGraphicsExtractor g, int x, int y, int w, long time, int color) {
+    private static void shimmer(GuiGraphics g, int x, int y, int w, long time, int color) {
         int pos = (int) (time / 8 % (w * 3L)) - 12;
         for (int i = 0; i < 12; i++) {
             int px = pos + i;

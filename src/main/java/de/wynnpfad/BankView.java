@@ -4,7 +4,7 @@ import com.mojang.blaze3d.platform.InputConstants;
 import com.wynntils.core.components.Models;
 import com.wynntils.models.containers.containers.personal.PersonalStorageContainer;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.CharacterEvent;
 import net.minecraft.client.input.KeyEvent;
@@ -61,9 +61,9 @@ public final class BankView {
 
     // ------------------------------------------------------------- Zeichnen
 
-    static void draw(GuiGraphicsExtractor g, Font font, Screen screen, int left, int top) {
+    static void draw(GuiGraphics g, Font font, Screen screen, int left, int top, int mouseX, int mouseY) {
         AREAS.clear();
-        FRAME.start(g.mouseX(), g.mouseY());
+        FRAME.start(mouseX, mouseY);
         PersonalStorageContainer storage = Storage.open();
         if (storage == null) {
             focus = 0;
@@ -136,7 +136,7 @@ public final class BankView {
         FRAME.drawTooltip(g, font);
     }
 
-    private static int option(GuiGraphicsExtractor g, Font font, int x, int y, int w, String label, boolean on,
+    private static int option(GuiGraphics g, Font font, int x, int y, int w, String label, boolean on,
                               Runnable flip) {
         Ui.row(g, x, y, w, 13, Ui.EDGE, on, FRAME.hover(x, y, w, 13));
         Ui.text(g, font, Ui.cut(font, (on ? "✔ " : "") + label, w - 10), x + 6, y + 3, on ? Ui.ON_TEXT : Ui.TEXT);
@@ -158,7 +158,7 @@ public final class BankView {
         return seen ? filled > 0 || !hideEmpty : !hideUnseen;
     }
 
-    private static void drawField(GuiGraphicsExtractor g, Font font, int x, int y, int w, boolean on, String text,
+    private static void drawField(GuiGraphics g, Font font, int x, int y, int w, boolean on, String text,
                                   String hint, Runnable click) {
         g.fill(x - 1, y - 1, x + w + 1, y + 16, on ? Ui.ON_EDGE : 0xFF000000);
         g.fill(x, y, x + w, y + 15, Ui.SLOT);
@@ -213,7 +213,7 @@ public final class BankView {
         return n;
     }
 
-    private static void drawPages(GuiGraphicsExtractor g, Font font, PersonalStorageContainer storage,
+    private static void drawPages(GuiGraphics g, Font font, PersonalStorageContainer storage,
                                   List<String> keys, int x, int y, int w, int h) {
         var bounds = storage.getBounds();
         int cols = bounds.endCol() - bounds.startCol() + 1;
@@ -272,7 +272,7 @@ public final class BankView {
         return Math.max(6, Math.min(Store.state.bankCell, ((w + 4) / want - 10) / cols));
     }
 
-    private static void drawTile(GuiGraphicsExtractor g, Font font, String key, int x, int y, int w, int h, int cell,
+    private static void drawTile(GuiGraphics g, Font font, String key, int x, int y, int w, int h, int cell,
                                  boolean open) {
         boolean flash = key.equals(flashKey) && System.currentTimeMillis() - flashAt < 1500;
         int edge = open ? Ui.ON_EDGE : flash ? Ui.GOLD : 0xFF000000;
@@ -324,20 +324,20 @@ public final class BankView {
             g.pose().pushMatrix();
             g.pose().translate(cx, cy);
             g.pose().scale(scale, scale);
-            g.item(stack, 1, 1);
-            g.itemDecorations(font, stack, 1, 1);
+            g.renderItem(stack, 1, 1);
+            g.renderItemDecorations(font, stack, 1, 1);
             g.pose().popMatrix();
             if (hits != null && !hit) g.fill(cx, cy, cx + cell - 1, cy + cell - 1, 0xB0100E13);
-            if (hit) g.outline(cx, cy, cell - 1, cell - 1, Ui.GOLD);
+            if (hit) g.renderOutline(cx, cy, cell - 1, cell - 1, Ui.GOLD);
             if (FRAME.hover(cx, cy, cell, cell)) {
-                g.outline(cx, cy, cell - 1, cell - 1, 0xFFFFFFFF);
+                g.renderOutline(cx, cy, cell - 1, cell - 1, 0xFFFFFFFF);
                 tileHoverAt = System.currentTimeMillis();
                 g.setTooltipForNextFrame(font, stack, FRAME.mouseX, FRAME.mouseY);
             }
         }
     }
 
-    private static void drawRename(GuiGraphicsExtractor g, Font font, int x, int y, int w) {
+    private static void drawRename(GuiGraphics g, Font font, int x, int y, int w) {
         g.fill(x, y, x + w, y + HEAD - 1, Ui.SLOT);
         boolean caret = System.currentTimeMillis() / 500 % 2 == 0;
         String shown = renameText;
@@ -349,7 +349,7 @@ public final class BankView {
         }
     }
 
-    private static void drawSummary(GuiGraphicsExtractor g, Font font, PersonalStorageContainer storage,
+    private static void drawSummary(GuiGraphics g, Font font, PersonalStorageContainer storage,
                                     List<String> keys, int x, int y, int w, int h) {
         int bottom = y + h;
         if (query.isBlank()) {
@@ -414,7 +414,7 @@ public final class BankView {
     }
 
     /** Crafter-Taschen aller gemerkten Seiten dieses Lagers, je Raid und Stufe. */
-    private static int drawBags(GuiGraphicsExtractor g, Font font, List<String> keys, int x, int y, int w, int bottom) {
+    private static int drawBags(GuiGraphics g, Font font, List<String> keys, int x, int y, int w, int bottom) {
         Map<String, Integer> all = new java.util.TreeMap<>();
         for (String key : keys) {
             BankBook.Page page = BankBook.page(key);
@@ -434,7 +434,7 @@ public final class BankView {
     }
 
     /** Einkaufsliste neben der Bank; Klick auf einen Eintrag sucht ihn auf allen Seiten. */
-    private static int drawWants(GuiGraphicsExtractor g, Font font, int x, int y, int w, int bottom) {
+    private static int drawWants(GuiGraphics g, Font font, int x, int y, int w, int bottom) {
         List<Wants.Progress> open = Wants.progress().stream().filter(p -> !p.done()).toList();
         if (open.isEmpty() || y + 23 > bottom) return y;
         Ui.text(g, font, Lang.t("Shopping list", "Einkaufsliste"), x, y, Ui.GOLD);
@@ -462,7 +462,7 @@ public final class BankView {
     }
 
     /** Einkaufsliste links neben dem Handelsmarkt. Nur Anzeige: gesucht und gekauft wird dort von Hand. */
-    static void drawMarket(GuiGraphicsExtractor g, Font font, int left, int top) {
+    static void drawMarket(GuiGraphics g, Font font, int left, int top) {
         if (!Game.playing() || Store.state.wants.isEmpty() || !Models.TradeMarket.inTradeMarket()) return;
         List<String> lines = Wants.hud(12);
         int w = Math.min(left - 14, 170);
@@ -475,10 +475,10 @@ public final class BankView {
     }
 
     /** In der echten, offenen Seite: Treffer golden, der Rest dunkel. */
-    static void mark(GuiGraphicsExtractor g, ItemStack stack, int x, int y) {
+    static void mark(GuiGraphics g, ItemStack stack, int x, int y) {
         if (query.isBlank() || stack.isEmpty() || !active()) return;
         if (BankBook.searchText(Storage.name(stack)).contains(query.trim().toLowerCase(Locale.ROOT))) {
-            g.outline(x - 1, y - 1, 18, 18, Ui.GOLD);
+            g.renderOutline(x - 1, y - 1, 18, 18, Ui.GOLD);
         } else {
             g.fill(x, y, x + 16, y + 16, 0xA0100E13);
         }
@@ -514,8 +514,8 @@ public final class BankView {
         if (focus == 2) commit();
         else focus = 0;
         swallowed = mine;
-        if (mine && event.isLeftMouse()) FRAME.press(event.x(), event.y());
-        if (mine && event.isRightMouse()) query = "";
+        if (mine && event.button() == 0) FRAME.press(event.x(), event.y());
+        if (mine && event.button() == 1) query = "";
         return mine;
     }
 
@@ -553,7 +553,7 @@ public final class BankView {
         return s.isEmpty() ? s : s.substring(0, s.offsetByCodePoints(s.length(), -1));
     }
 
-    static boolean type(CharacterEvent event) {
+    public static boolean type(CharacterEvent event) {
         if (focus == 0 || Storage.open() == null) return false;
         if (event.isAllowedChatCharacter()) {
             if (focus == 1 && query.length() < 40) query += event.codepointAsString();

@@ -1,7 +1,7 @@
 package de.wynnpfad;
 
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -31,7 +31,7 @@ public final class TreeView {
      * Zeichnet den Baum ab x/y (y schon um das Scrollen verschoben); nur was zwischen top und bottom liegt.
      * open = gerade freischaltbar, extra = weitere Tooltip-Zeile je Knoten, click = null zum bloßen Ansehen.
      */
-    static void draw(GuiGraphicsExtractor g, Font font, Ui.Frame frame, int x, int y, int top, int bottom, String cls,
+    static void draw(GuiGraphics g, Font font, Ui.Frame frame, int x, int y, int top, int bottom, String cls,
                      Collection<String> have, Predicate<String> open, java.util.function.Function<String, String> extra,
                      Consumer<String> click) {
         EditorData.ClassTree tree = EditorData.get().trees.get(cls);
@@ -60,7 +60,7 @@ public final class TreeView {
             boolean can = !on && open.test(name);
             node(g, nx, ny, size, COLORS[p[2]], on, can);
             if (frame.hover(nx, ny, size, size)) {
-                g.outline(nx - 1, ny - 1, size + 2, size + 2, 0xFFFFFFFF);
+                g.renderOutline(nx - 1, ny - 1, size + 2, size + 2, 0xFFFFFFFF);
                 List<String> tip = new ArrayList<>();
                 tip.add((on ? "§a✔ " : "§e") + name);
                 tip.add("§f" + tree.text.getOrDefault(name, "").replaceAll("\\s*\\n\\s*", " ").strip());
@@ -73,7 +73,7 @@ public final class TreeView {
     }
 
     /** Ein Knoten wie ein kleiner Block: Kante hell oben, dunkel unten; ohne Freischaltung abgedunkelt. */
-    private static void node(GuiGraphicsExtractor g, int x, int y, int size, int color, boolean on, boolean can) {
+    private static void node(GuiGraphics g, int x, int y, int size, int color, boolean on, boolean can) {
         g.fill(x - 1, y - 1, x + size + 1, y + size + 1, on ? Ui.ON_EDGE : can ? 0xFFECEAF1 : 0xFF000000);
         g.fill(x, y, x + size, y + size, color);
         g.fill(x, y, x + size, y + 2, 0x60FFFFFF);

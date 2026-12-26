@@ -5,7 +5,8 @@ import com.wynntils.core.consumers.overlays.Overlay;
 import com.wynntils.core.persisted.config.Config;
 import com.wynntils.overlays.minimap.MinimapOverlay;
 import de.wynnpfad.MiniMap;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.DeltaTracker;
+import net.minecraft.client.gui.GuiGraphics;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
@@ -28,7 +29,7 @@ public abstract class MiniMapMixin {
     private Config<Boolean> followPlayerRotation;
 
     @Inject(method = "render", at = @At("HEAD"), cancellable = true, require = 0)
-    private void wynnpfad$draw(GuiGraphicsExtractor g, Window window, CallbackInfo info) {
+    private void wynnpfad$draw(GuiGraphics g, DeltaTracker deltaTracker, Window window, CallbackInfo info) {
         Overlay me = (Overlay) (Object) this;
         if (MiniMap.draw(g, me.getRenderX(), me.getRenderY(), me.getWidth(), me.getHeight(), zoomLevel.get(),
                 followPlayerRotation.get())) info.cancel();

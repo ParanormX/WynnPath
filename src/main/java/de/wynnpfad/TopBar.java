@@ -7,7 +7,7 @@ import com.wynntils.models.territories.TerritoryInfo;
 import com.wynntils.utils.mc.McUtils;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
 import net.minecraft.util.FormattedCharSequence;
 
@@ -66,7 +66,7 @@ public final class TopBar {
     }
 
     /** Steinrahmen mit laufendem Kompassband, darunter die Koordinaten. Ziele sind farbige Striche auf dem Band. */
-    public static boolean compass(GuiGraphicsExtractor g, float x, float y, float width, float height) {
+    public static boolean compass(GuiGraphics g, float x, float y, float width, float height) {
         if (!Store.state.ownHud) return false;
         var player = McUtils.player();
         if (player == null) return true;
@@ -92,7 +92,7 @@ public final class TopBar {
             int px = Math.round(mid + d * perDegree);
             if (i % 3 == 0) {
                 String n = names[i / 3];
-                g.text(font, n, px - font.width(n) / 2, bt + 2, i == 12 ? 0xFFFFE27A : i % 6 == 0 ? 0xFFFFFFFF : 0xFF9A93A6, false);
+                g.drawString(font, n, px - font.width(n) / 2, bt + 2, i == 12 ? 0xFFFFE27A : i % 6 == 0 ? 0xFFFFFFFF : 0xFF9A93A6, false);
             } else {
                 g.fill(px, bb - 4, px + 1, bb - 1, 0xFF5B5465);
             }
@@ -123,7 +123,7 @@ public final class TopBar {
     private static List<FormattedCharSequence> task = List.of();
 
     /** Verfolgte Quest: Symbol, Art und Name, darunter die Aufgabe. */
-    public static boolean tracker(GuiGraphicsExtractor g, float x, float y, float width, float height) {
+    public static boolean tracker(GuiGraphics g, float x, float y, float width, float height) {
         if (!Store.state.ownHud) return false;
         if (!Models.Activity.isTracking()) return true;
         Font font = font();
@@ -151,8 +151,8 @@ public final class TopBar {
         g.fill(l, t, l + 2, t + h, icon.color());
         Plates.taken("tracker", l, t, w, h);
         MapScreen.symbol(g, icon, l + 6, t + 3, MapScreen.PIN, 0, false);
-        g.text(font, title, l + 22, t + 3, 0xFFFFE27A, true);
-        for (int i = 0; i < task.size(); i++) g.text(font, task.get(i), l + 22, t + 13 + i * 10, 0xFFE8E4F0, true);
+        g.drawString(font, title, l + 22, t + 3, 0xFFFFE27A, true);
+        for (int i = 0; i < task.size(); i++) g.drawString(font, task.get(i), l + 22, t + 13 + i * 10, 0xFFE8E4F0, true);
         return true;
     }
 
@@ -160,7 +160,7 @@ public final class TopBar {
     private static long areaAt;
 
     /** Name des Gebiets als Steinschild unter der kleinen Karte. */
-    public static boolean area(GuiGraphicsExtractor g, float x, float y, float width, float height) {
+    public static boolean area(GuiGraphics g, float x, float y, float width, float height) {
         if (!Store.state.ownHud) return false;
         if (McUtils.player() == null) return true;
         long now = System.currentTimeMillis();

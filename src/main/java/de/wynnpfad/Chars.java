@@ -4,7 +4,7 @@ import com.wynntils.core.components.Models;
 import com.wynntils.models.containers.containers.CharacterSelectionContainer;
 import com.wynntils.models.items.items.gui.CharacterItem;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.core.component.DataComponents;
@@ -69,7 +69,7 @@ public final class Chars {
                 item.getLevel(), percent, more);
     }
 
-    static void draw(GuiGraphicsExtractor g, Font font, Screen screen, int left, int top, int mx, int my) {
+    static void draw(GuiGraphics g, Font font, Screen screen, int left, int top, int mx, int my) {
         if (!Store.state.charCards || !(screen instanceof AbstractContainerScreen<?> menu)
                 || !(Models.Container.getCurrentContainer() instanceof CharacterSelectionContainer)) return;
         var slots = menu.getMenu().slots;
@@ -101,7 +101,7 @@ public final class Chars {
             boolean here = mx >= x && mx < x + w && my >= y && my < y + h || mx >= sx && mx < sx + 16 && my >= sy && my < sy + 16;
             int color = color(c.cls);
             Ui.row(g, x, y, w, h, color, here, here);
-            g.item(c.stack, x + 6, y + 5);
+            g.renderItem(c.stack, x + 6, y + 5);
             Ui.text(g, font, Ui.cut(font, c.name, w - 32), x + 27, y + 4, here ? Ui.GOLD : Ui.TEXT);
             Ui.text(g, font, Ui.cut(font, c.cls + " §fLv " + c.level + (c.percent >= 0 ? " §7" + c.percent + "%" : ""), w - 32),
                     x + 27, y + 14, color);
@@ -109,7 +109,7 @@ public final class Chars {
             for (int l = 0; l < Math.min(lines, c.more.size()); l++) {
                 Ui.text(g, font, Ui.cut(font, c.more.get(l), w - 12), x + 6, y + 25 + l * 10, Ui.MUTED);
             }
-            if (here) g.outline(sx - 1, sy - 1, 18, 18, color);
+            if (here) g.renderOutline(sx - 1, sy - 1, 18, 18, color);
         }
     }
 }

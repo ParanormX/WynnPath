@@ -5,7 +5,7 @@ import com.wynntils.utils.SystemUtils;
 import com.wynntils.utils.mc.McUtils;
 import net.minecraft.client.Screenshot;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.ItemStack;
 
@@ -50,7 +50,7 @@ final class Shot {
         return step != 0;
     }
 
-    static void draw(GuiGraphicsExtractor g, Font font, int screenW, int screenH) {
+    static void draw(GuiGraphics g, Font font, int screenW, int screenH) {
         if (!busy()) return;
         if (step == 2) {
             step = 0;
@@ -66,12 +66,12 @@ final class Shot {
         g.pose().scale(scale, scale);
         g.nextStratum();
         g.fill(0, 0, w, h, 0xFF14111A);
-        g.outline(0, 0, w, h, Ui.GOLD);
-        g.outline(1, 1, w - 2, h - 2, 0xFF3A3344);
-        g.item(stack, 7, 6);
+        g.renderOutline(0, 0, w, h, Ui.GOLD);
+        g.renderOutline(1, 1, w - 2, h - 2, 0xFF3A3344);
+        g.renderItem(stack, 7, 6);
         int y = 10;
         for (int i = 0; i < lines.size(); i++) {
-            g.text(font, lines.get(i), i == 0 ? 27 : 8, y, 0xFFFFFFFF, true);
+            g.drawString(font, lines.get(i), i == 0 ? 27 : 8, y, 0xFFFFFFFF, true);
             y += i == 0 ? 14 : 10;
         }
         g.pose().popMatrix();
@@ -84,7 +84,7 @@ final class Shot {
     private static void capture() {
         String name = Items.plainName(stack).replaceAll("[^A-Za-z0-9]+", "-");
         try {
-            Screenshot.takeScreenshot(McUtils.mc().gameRenderer.mainRenderTarget(), image -> {
+            Screenshot.takeScreenshot(McUtils.mc().getMainRenderTarget(), image -> {
                 try (NativeImage all = image) {
                     keep(cut(all, cutW, cutH), name);
                 } catch (Exception | java.awt.AWTError e) {

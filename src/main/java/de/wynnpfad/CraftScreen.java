@@ -3,7 +3,7 @@ package de.wynnpfad;
 import com.wynntils.core.components.Models;
 import com.wynntils.models.profession.type.ProfessionType;
 import com.wynntils.utils.mc.McUtils;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.MouseButtonEvent;
@@ -125,13 +125,13 @@ public final class CraftScreen extends Screen {
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor g) {
+    public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
         // eigener Hintergrund in extractRenderState
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor g) {
-        frame.start(g.mouseX(), g.mouseY());
+    public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+        frame.start(mouseX, mouseY);
         g.fillGradient(0, 0, width, height, 0xF00D0C11, 0xF018151D);
         if (result == null) result = Craft.calc(plan);
         drawHead(g);
@@ -151,14 +151,14 @@ public final class CraftScreen extends Screen {
             case MINE -> drawMine(g, rightX(), rightW());
             default -> drawXp(g, rightX(), rightW());
         }
-        super.extractRenderState(g);
+        super.render(g, mouseX, mouseY, partialTick);
         frame.drawTooltip(g, font);
     }
 
-    private void drawHead(GuiGraphicsExtractor g) {
+    private void drawHead(GuiGraphics g) {
         Ui.panel(g, 0, 0, width, 27);
         Ui.slot(g, 5, 4, 20, 0);
-        g.item(Ui.icon("crafting_table"), 7, 6);
+        g.renderItem(Ui.icon("crafting_table"), 7, 6);
         int right = width - 6;
         int limit = 36 + Math.max(70, Math.min(150, width / 4));
         String[] labels = {Lang.t("Back", "Zurück"), Lang.t("Save", "Speichern"), Lang.t("Paste", "Einfügen"),
@@ -209,7 +209,7 @@ public final class CraftScreen extends Screen {
 
     // ------------------------------------------------------------- Rezept (links)
 
-    private void drawRecipe(GuiGraphicsExtractor g, int x, int w) {
+    private void drawRecipe(GuiGraphics g, int x, int w) {
         Craft.Recipe r = plan.recipe();
         int per = Math.max(5, w / 20);
         for (int i = 0; i < Craft.TYPES.length; i++) {
@@ -217,7 +217,7 @@ public final class CraftScreen extends Screen {
             int sx = x + i % per * 20;
             int sy = TOP + 4 + i / per * 20;
             Ui.slot(g, sx, sy, 18, type.equals(plan.type) ? Ui.GOLD : 0);
-            g.item(Ui.slotIcon(type), sx + 1, sy + 1);
+            g.renderItem(Ui.slotIcon(type), sx + 1, sy + 1);
             if (frame.hover(sx, sy, 18, 18)) {
                 frame.tooltip(font, List.of("§e" + Craft.typeName(type), "§7" + job(Craft.recipes().get(type).get(0).skill())));
             }
@@ -320,7 +320,7 @@ public final class CraftScreen extends Screen {
         touch();
     }
 
-    private void material(GuiGraphicsExtractor g, int x, int y, int w, String name, int count, int tier, Runnable next) {
+    private void material(GuiGraphics g, int x, int y, int w, String name, int count, int tier, Runnable next) {
         String stars = "§e" + "★".repeat(tier) + "§8" + "☆".repeat(3 - tier);
         int sw = font.width("★★★");
         boolean hover = frame.hover(x, y, w, 12);
@@ -372,7 +372,7 @@ public final class CraftScreen extends Screen {
 
     // ------------------------------------------------------------- Ergebnis
 
-    private void drawResult(GuiGraphicsExtractor g, int x, int w) {
+    private void drawResult(GuiGraphics g, int x, int w) {
         int top = TOP + 22;
         int end = bottom();
         int y = top - scroll;
@@ -428,7 +428,7 @@ public final class CraftScreen extends Screen {
 
     // ------------------------------------------------------------- Zutaten wählen
 
-    private void drawPick(GuiGraphicsExtractor g, int x, int w) {
+    private void drawPick(GuiGraphics g, int x, int w) {
         Craft.Recipe r = plan.recipe();
         String filter = stars < 0 ? "0-3 ★" : stars == 4 ? Lang.t("Powder", "Pulver") : stars + " ★";
         Ui.button(g, font, frame, Ui.cut(font, filter, 42), x + w - 52, TOP + 21, stars >= 0, () -> {
@@ -470,7 +470,7 @@ public final class CraftScreen extends Screen {
 
     // ------------------------------------------------------------- Eigene Rezepte
 
-    private void drawMine(GuiGraphicsExtractor g, int x, int w) {
+    private void drawMine(GuiGraphics g, int x, int w) {
         int top = TOP + 24;
         List<Craft.Plan> all = Store.state.crafts;
         if (all.isEmpty()) {
@@ -486,7 +486,7 @@ public final class CraftScreen extends Screen {
             int cy = top + (i - scroll / 21) * 21;
             boolean hover = frame.hover(x, cy, w, 20);
             Ui.row(g, x, cy, w, 20, Ui.tierColor("crafted"), p.name.equals(plan.name), hover);
-            g.item(Ui.slotIcon(p.type), x + 4, cy + 2);
+            g.renderItem(Ui.slotIcon(p.type), x + 4, cy + 2);
             Ui.text(g, font, Ui.cut(font, p.name, w - 44), x + 24, cy + 2, Ui.TEXT);
             Ui.text(g, font, Ui.cut(font, p.recipe().label(), w - 44), x + 24, cy + 11, Ui.MUTED);
             boolean over = frame.hover(x + w - 16, cy, 16, 20);
@@ -520,7 +520,7 @@ public final class CraftScreen extends Screen {
 
     // ------------------------------------------------------------- XP-Rechner
 
-    private void drawXp(GuiGraphicsExtractor g, int x, int w) {
+    private void drawXp(GuiGraphics g, int x, int w) {
         ProfessionType job = Jobs.type(plan.recipe().skill());
         int own = Game.playing() ? Math.max(1, Models.Profession.getLevel(job)) : 1;
         int from = Math.max(1, Math.min(Jobs.MAX - 1, fromLevel == 0 ? own : fromLevel));
@@ -620,7 +620,7 @@ public final class CraftScreen extends Screen {
     public boolean mouseClicked(MouseButtonEvent event, boolean doubleClick) {
         if (super.mouseClicked(event, doubleClick)) return true;
         setFocused(null);
-        return event.isLeftMouse() && frame.press(event.x(), event.y());
+        return event.button() == 0 && frame.press(event.x(), event.y());
     }
 
     @Override

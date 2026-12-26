@@ -1,15 +1,16 @@
 package de.wynnpfad;
 
 import com.wynntils.utils.mc.McUtils;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.gui.GuiPipeline;
-import net.minecraft.client.renderer.texture.Base64TextureProvider2d;
+import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.renderer.RenderPipelines;
+import com.mojang.blaze3d.platform.NativeImage;
+import net.minecraft.client.renderer.texture.DynamicTexture;
 import net.minecraft.resources.Identifier;
 
+import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.util.Base64;
 
 /** Eigenes Bild als Hintergrund im Hauptmenü: config/wynnpath/title.png. WynnPath bringt keins mit. Copyright (c) 2026 WynnPath. */
 public final class Title {
@@ -38,7 +39,7 @@ public final class Title {
     }
 
     /** Falsch = kein eigenes Bild, dann zeichnet Minecraft wie immer. */
-    public static boolean draw(GuiGraphicsExtractor g, int screenW, int screenH) {
+    public static boolean draw(GuiGraphics g, int screenW, int screenH) {
         if (!Store.state.titleImage) return false;
         if (!looked) {
             looked = true;
@@ -50,7 +51,7 @@ public final class Title {
         g.pose().pushMatrix();
         g.pose().scale(screenW / p[2], screenH / p[3]);
         g.pose().translate(-p[0], -p[1]);
-        g.blit(GuiPipeline.TEXTURED, ID, 0, 0, 0f, 0f, size[0], size[1], size[0], size[1]);
+        g.blit(RenderPipelines.GUI_TEXTURED, ID, 0, 0, 0f, 0f, size[0], size[1], size[0], size[1]);
         g.pose().popMatrix();
         return true;
     }
@@ -62,7 +63,8 @@ public final class Title {
             byte[] png = Files.readAllBytes(file);
             int[] found = size(png);
             if (found == null) return;
-            McUtils.mc().getTextureManager().registerProvider(ID, new Base64TextureProvider2d(Base64.getEncoder().encodeToString(png)));
+            NativeImage image = NativeImage.read(new ByteArrayInputStream(png));
+            McUtils.mc().getTextureManager().register(ID, new DynamicTexture(() -> "wynnpath_title", image));
             size = found;
         } catch (IOException | RuntimeException e) {
             System.err.println("WynnPath: Hintergrundbild nicht lesbar: " + e);

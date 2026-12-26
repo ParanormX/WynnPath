@@ -4,7 +4,7 @@ import com.wynntils.handlers.chat.event.ChatMessageEvent;
 import com.wynntils.handlers.chat.type.RecipientType;
 import com.wynntils.utils.mc.McUtils;
 import net.fabricmc.fabric.api.client.message.v1.ClientReceiveMessageEvents;
-import net.minecraft.client.multiplayer.chat.GuiMessage;
+import net.minecraft.client.GuiMessage;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.network.chat.Component;
 import net.minecraft.sounds.SoundEvents;
@@ -101,7 +101,7 @@ public final class Chat {
         if (hit == null && !direct || now - lastPing < 1500) return;
         lastPing = now;
         if (hit != null) Notice.sound(Store.state.noticeSound);
-        else McUtils.mc().getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.NOTE_BLOCK_PLING, 1.2f, 0.6f));
+        else McUtils.mc().getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.NOTE_BLOCK_PLING.value(), 1.2f, 0.6f));
     }
 
     /** Stichworte ohne ihren Anzeigetext: aus „raid=Raid geht los“ wird „raid“. */
@@ -155,22 +155,13 @@ public final class Chat {
         return (int) seen[0];
     }
 
-    private static java.lang.reflect.Field shown;
-    private static java.lang.reflect.Method refresh;
     private static final Pattern COUNTED = Pattern.compile(" \\(×\\d+\\)$");
 
     /** Holt die frühere gleiche Zeile nach unten und hängt den Zähler an. Falsch = Zeile nicht gefunden. */
-    @SuppressWarnings("unchecked")
     private static boolean stack(String line, int times) {
         try {
-            var chat = McUtils.mc().gui.hud.getChat();
-            if (shown == null || refresh == null) {
-                shown = net.minecraft.client.gui.components.ChatComponent.class.getDeclaredField("allMessages");
-                refresh = net.minecraft.client.gui.components.ChatComponent.class.getDeclaredMethod("refreshTrimmedMessages");
-                shown.setAccessible(true);
-                refresh.setAccessible(true);
-            }
-            List<GuiMessage> all = (List<GuiMessage>) shown.get(chat);
+            var chat = (de.wynnpfad.mixin.ChatComponentAccessor) McUtils.mc().gui.getChat();
+            List<GuiMessage> all = chat.wynnpfad$allMessages();
             for (int i = 0; i < all.size() && i < 100; i++) {
                 GuiMessage old = all.get(i);
                 String text = clean(old.content().getString()).replaceAll("\\s+", " ");
@@ -179,11 +170,11 @@ public final class Chat {
                 Component base = counted && old.content().getSiblings().size() == 2 ? old.content().getSiblings().get(0) : old.content();
                 Component now = Component.empty().append(base).append(Component.literal(" §7(×" + times + ")"));
                 all.remove(i);
-                all.add(0, new GuiMessage(McUtils.mc().gui.hud.getGuiTicks(), now, old.signature(), old.source(), old.tag()));
-                refresh.invoke(chat);
+                all.add(0, new GuiMessage(McUtils.mc().gui.getGuiTicks(), now, old.signature(), old.tag()));
+                chat.wynnpfad$refreshTrimmedMessages();
                 return true;
             }
-        } catch (ReflectiveOperationException | RuntimeException e) {
+        } catch (RuntimeException e) {
             System.err.println("WynnPath: Chatzeilen nicht stapelbar: " + e);
         }
         return false;

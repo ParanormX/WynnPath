@@ -5,7 +5,7 @@ import com.wynntils.mc.event.ItemTooltipRenderEvent;
 import com.wynntils.mc.event.SlotRenderEvent;
 import com.wynntils.models.trademarket.type.TradeMarketPriceInfo;
 import com.wynntils.utils.mc.McUtils;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.bus.api.EventPriority;
@@ -18,7 +18,7 @@ import java.util.Optional;
 /** Preiszeile und Urteil unter jedem Item, dazu die grün/roten Pfeile auf den Plätzen. */
 public final class Tooltips {
     @SubscribeEvent(priority = EventPriority.LOWEST)
-    public void onTooltip(ItemTooltipRenderEvent event) {
+    public void onTooltip(ItemTooltipRenderEvent.Pre event) {
         ItemStack stack = event.getItemStack();
         if (Shot.busy()) {
             event.setCanceled(true);
@@ -131,14 +131,14 @@ public final class Tooltips {
     }
 
     /** Wo Minecraft den Tooltip hinsetzt (rechts neben die Maus, passt er nicht, links davon). */
-    private static void remember(ItemTooltipRenderEvent event, List<Component> lines) {
+    private static void remember(ItemTooltipRenderEvent.Pre event, List<Component> lines) {
         var font = McUtils.mc().font;
         int width = 0;
         for (Component line : lines) width = Math.max(width, font.width(line));
         // Rahmen und Wynntils' Zierrand: etwas Luft dazu
         width += 12;
         int screenW = McUtils.mc().getWindow().getGuiScaledWidth();
-        int mouseX = event.getGuiGraphics().mouseX();
+        int mouseX = event.getMouseX();
         int x = mouseX + 12;
         if (x + width > screenW) x = Math.max(mouseX - 24 - width, 4);
         InfoCard.tooltip(x - 4, width + 8);
@@ -147,20 +147,20 @@ public final class Tooltips {
     /** Farbige Fläche unter dem Item. */
     @SubscribeEvent(priority = EventPriority.LOWEST)
     public void onSlotBack(SlotRenderEvent.Pre event) {
-        Backs.draw(event.getGuiGraphics(), event.getSlot().getItem(), event.itemX(), event.itemY());
-        Legacy.back(event.getGuiGraphics(), event.getSlot().getItem(), event.itemX(), event.itemY());
+        Backs.draw(event.getGuiGraphics(), event.getSlot().getItem(), event.getSlot().x, event.getSlot().y);
+        Legacy.back(event.getGuiGraphics(), event.getSlot().getItem(), event.getSlot().x, event.getSlot().y);
     }
 
     @SubscribeEvent
     public void onSlot(SlotRenderEvent.Post event) {
-        BankView.mark(event.getGuiGraphics(), event.getSlot().getItem(), event.itemX(), event.itemY());
-        Legacy.mark(event.getGuiGraphics(), event.getSlot().getItem(), event.itemX(), event.itemY());
+        BankView.mark(event.getGuiGraphics(), event.getSlot().getItem(), event.getSlot().x, event.getSlot().y);
+        Legacy.mark(event.getGuiGraphics(), event.getSlot().getItem(), event.getSlot().x, event.getSlot().y);
         if (!Store.state.marks) return;
         Compare.Result result = Compare.forSlot(event.getSlot().getItem());
         if (result == null) return;
-        GuiGraphicsExtractor g = event.getGuiGraphics();
-        int x = event.itemX();
-        int y = event.itemY();
+        GuiGraphics g = event.getGuiGraphics();
+        int x = event.getSlot().x;
+        int y = event.getSlot().y;
         switch (result.verdict()) {
             case UPGRADE -> arrow(g, x, y, Ui.GREEN, true);
             case LATER -> arrow(g, x, y, Ui.YELLOW, true);
@@ -191,20 +191,20 @@ public final class Tooltips {
     }
 
     /** Kleiner Punkt unten links im Platz. */
-    private static void dot(GuiGraphicsExtractor g, int x, int y, int color) {
+    private static void dot(GuiGraphics g, int x, int y, int color) {
         g.fill(x, y, x + 3, y + 3, 0xCC000000);
         g.fill(x + 1, y + 1, x + 2, y + 2, color);
     }
 
     /** Haken oben rechts: deine stärkste Waffe. */
-    private static void tick(GuiGraphicsExtractor g, int x, int y) {
+    private static void tick(GuiGraphics g, int x, int y) {
         int[][] dots = {{9, 2}, {10, 3}, {11, 4}, {12, 3}, {13, 2}, {14, 1}, {15, 0}};
         for (int[] d : dots) g.fill(x + d[0] - 1, y + d[1] - 1, x + d[0] + 2, y + d[1] + 3, 0xCC000000);
         for (int[] d : dots) g.fill(x + d[0], y + d[1], x + d[0] + 1, y + d[1] + 2, Ui.GOLD);
     }
 
     /** Kleiner Pfeil oben rechts im Platz. */
-    private static void arrow(GuiGraphicsExtractor g, int x, int y, int color, boolean up) {
+    private static void arrow(GuiGraphics g, int x, int y, int color, boolean up) {
         for (int i = 0; i < 4; i++) {
             int row = up ? y + i : y + 3 - i;
             g.fill(x + 12 - i - 1, row - 1, x + 13 + i + 1, row + 2, 0xCC000000);

@@ -88,7 +88,7 @@ public final class ChatEdit {
     /** Neue Fassung der Nachricht oder null, wenn nichts zu ändern ist. */
     public static Component change(Component message, boolean links, boolean spoiler, boolean nick) {
         List<Run> runs = new ArrayList<>();
-        message.visitUnbounded((style, text) -> {
+        message.visit((style, text) -> {
             if (!text.isEmpty()) runs.add(new Run(text, style));
             return Optional.empty();
         }, Style.EMPTY);

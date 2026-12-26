@@ -2,7 +2,7 @@ package de.wynnpfad;
 
 import com.wynntils.core.components.Models;
 import com.wynntils.utils.mc.McUtils;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.MouseButtonEvent;
@@ -64,13 +64,13 @@ public final class CollectScreen extends Screen {
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor g) {
+    public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
         // eigener Hintergrund in extractRenderState
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor g) {
-        frame.start(g.mouseX(), g.mouseY());
+    public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+        frame.start(mouseX, mouseY);
         g.fillGradient(0, 0, width, height, 0xF00D0C11, 0xF018151D);
         Ui.panel(g, 0, 0, width, 27);
         Ui.text(g, font, Lang.t("Collection", "Sammlung"), 10, 10, Ui.GOLD);
@@ -99,7 +99,7 @@ public final class CollectScreen extends Screen {
         frame.noClip();
         g.disableScissor();
         scroll = Math.max(0, Math.min(scroll, end + scroll - bottom + 6));
-        super.extractRenderState(g);
+        super.render(g, mouseX, mouseY, partialTick);
         frame.drawTooltip(g, font);
     }
 
@@ -134,7 +134,7 @@ public final class CollectScreen extends Screen {
     }
 
     /** Je Klasse ein Knopf mit Fortschritt; gibt die Unterkante zurück. */
-    private int drawClasses(GuiGraphicsExtractor g, int x, int y, int w) {
+    private int drawClasses(GuiGraphics g, int x, int y, int w) {
         int cw = (w - 16) / 5;
         for (int i = 0; i < CLASSES.length; i++) {
             String c = CLASSES[i];
@@ -185,7 +185,7 @@ public final class CollectScreen extends Screen {
         };
     }
 
-    private int drawAspects(GuiGraphicsExtractor g, int x, int y, int w, int top, int bottom) {
+    private int drawAspects(GuiGraphics g, int x, int y, int w, int top, int bottom) {
         List<EditorData.Aspect> all = new ArrayList<>(EditorData.get().aspects.getOrDefault(cls, List.of()));
         all.sort(Comparator.comparingInt((EditorData.Aspect a) -> -stars(a.name)).thenComparingInt(a -> rank(a.rarity)).thenComparing(a -> a.name));
         if (all.stream().allMatch(a -> tier(a.name) == 0)) {
@@ -248,7 +248,7 @@ public final class CollectScreen extends Screen {
 
     // ------------------------------------------------------------- Tomes
 
-    private int drawTomes(GuiGraphicsExtractor g, int x, int y, int w) {
+    private int drawTomes(GuiGraphics g, int x, int y, int w) {
         Store.Character c = Store.state.characters.get(Game.characterId());
         List<String> worn = c == null || c.tomeNames == null ? List.of() : c.tomeNames;
         String q = query.strip().toLowerCase(Locale.ROOT);
@@ -307,7 +307,7 @@ public final class CollectScreen extends Screen {
     public boolean mouseClicked(MouseButtonEvent event, boolean doubled) {
         if (super.mouseClicked(event, doubled)) return true;
         setFocused(null);
-        return event.isLeftMouse() && frame.press(event.x(), event.y());
+        return event.button() == 0 && frame.press(event.x(), event.y());
     }
 
     @Override

@@ -1,7 +1,7 @@
 package de.wynnpfad;
 
 import com.wynntils.utils.mc.McUtils;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.network.chat.Component;
@@ -33,13 +33,13 @@ public final class TreeScreen extends Screen {
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor g) {
+    public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
         // eigener Hintergrund in extractRenderState
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor g) {
-        frame.start(g.mouseX(), g.mouseY());
+    public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+        frame.start(mouseX, mouseY);
         g.fillGradient(0, 0, width, height, 0xF00D0C11, 0xF018151D);
         Ui.panel(g, 0, 0, width, 27);
         String title = player + " · " + Data.classes.get(cls).name() + " Lv " + level;
@@ -87,13 +87,13 @@ public final class TreeScreen extends Screen {
             frame.noClip();
             scroll = Math.max(0, Math.min(scroll, TreeView.height(cls) - (bottom - top)));
         }
-        super.extractRenderState(g);
+        super.render(g, mouseX, mouseY, partialTick);
         frame.drawTooltip(g, font);
     }
 
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean doubleClick) {
-        if (event.isLeftMouse() && frame.press(event.x(), event.y())) return true;
+        if (event.button() == 0 && frame.press(event.x(), event.y())) return true;
         return super.mouseClicked(event, doubleClick);
     }
 

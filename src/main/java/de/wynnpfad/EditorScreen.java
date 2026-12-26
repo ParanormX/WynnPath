@@ -1,7 +1,7 @@
 package de.wynnpfad;
 
 import com.wynntils.utils.mc.McUtils;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.MouseButtonEvent;
@@ -185,13 +185,13 @@ public final class EditorScreen extends Screen {
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor g) {
+    public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
         // eigener Hintergrund in extractRenderState
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor g) {
-        frame.start(g.mouseX(), g.mouseY());
+    public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+        frame.start(mouseX, mouseY);
         g.fillGradient(0, 0, width, height, 0xF00D0C11, 0xF018151D);
         Sheet s = sheet();
         if (result == null) result = Damage.calc(s, focus);
@@ -210,14 +210,14 @@ public final class EditorScreen extends Screen {
             default -> drawIngredients(g, s, x, w);
         }
         drawResult(g, s, width - sideW() - 6, TOP - 2, sideW());
-        super.extractRenderState(g);
+        super.render(g, mouseX, mouseY, partialTick);
         frame.drawTooltip(g, font);
     }
 
-    private void drawHead(GuiGraphicsExtractor g, Sheet s) {
+    private void drawHead(GuiGraphics g, Sheet s) {
         Ui.panel(g, 0, 0, width, 27);
         Ui.slot(g, 5, 4, 20, 0);
-        g.item(Ui.icon("anvil"), 7, 6);
+        g.renderItem(Ui.icon("anvil"), 7, 6);
         int right = width - 6;
         String[] labels = {Lang.t("Back", "Zurück"), Lang.t("Save to my builds", "Zu meinen Builds"),
                 Lang.t("Paste", "Einfügen"), Lang.t("Copy", "Kopieren"), "Chat"};
@@ -278,7 +278,7 @@ public final class EditorScreen extends Screen {
     }
 
     /** Zwei Zeilen: Arbeitsflächen, dann Seiten mit Level und Klasse. */
-    private void drawTabs(GuiGraphicsExtractor g, Sheet s) {
+    private void drawTabs(GuiGraphics g, Sheet s) {
         List<Sheet> all = Store.state.sheets;
         int x = 6;
         int plus = font.width("+") + 14;
@@ -374,7 +374,7 @@ public final class EditorScreen extends Screen {
 
     // ------------------------------------------------------------- Ausrüstung
 
-    private void drawGear(GuiGraphicsExtractor g, Sheet s, int x, int w) {
+    private void drawGear(GuiGraphics g, Sheet s, int x, int w) {
         int top = TOP + 4;
         int bar = bottom() - 20;
         int cy = top - scroll;
@@ -386,7 +386,7 @@ public final class EditorScreen extends Screen {
             Data.Item item = name == null ? null : Data.item(name);
             boolean hover = frame.hover(x, cy, w, 23);
             Ui.row(g, x, cy, w, 23, item == null ? Ui.EDGE : Ui.tierColor(item.tier), false, hover);
-            g.item(item == null ? Ui.slotIcon(i == 0 ? weaponOf(s.cls) : Optimizer.SLOTS[i]) : Game.gearIcon(name), x + 5, cy + 3);
+            g.renderItem(item == null ? Ui.slotIcon(i == 0 ? weaponOf(s.cls) : Optimizer.SLOTS[i]) : Game.gearIcon(name), x + 5, cy + 3);
             String kind = i == 0 ? Lang.t("Weapon", "Waffe") : Ui.slotName(Optimizer.SLOTS[i]);
             int powderW = item == null ? 0 : item.powder * 13;
             int textW = w - 50 - powderW;
@@ -418,7 +418,7 @@ public final class EditorScreen extends Screen {
                         int[] p = on.get(k);
                         g.fill(px + 1, cy + 6, px + 11, cy + 16, ELEMENT_COLORS[p[0] - 1]);
                         String t = String.valueOf(p[1]);
-                        g.text(font, t, px + 6 - font.width(t) / 2, cy + 7, 0xFF000000, false);
+                        g.drawString(font, t, px + 6 - font.width(t) / 2, cy + 7, 0xFF000000, false);
                     }
                     if (frame.hover(px, cy + 5, 12, 12)) {
                         frame.tooltip(font, List.of(full
@@ -456,7 +456,7 @@ public final class EditorScreen extends Screen {
             Ui.slot(g, bx, bar + 3, 14, on ? 0xFFFFFFFF : 0);
             g.fill(bx + 1, bar + 4, bx + 13, bar + 16, Ui.alpha(ELEMENT_COLORS[e - 1], on ? 0xFF : 0x70));
             String t = LETTERS.substring(e - 1, e);
-            g.text(font, t, bx + 7 - font.width(t) / 2, bar + 6, 0xFF000000, false);
+            g.drawString(font, t, bx + 7 - font.width(t) / 2, bar + 6, 0xFF000000, false);
             if (frame.hover(bx, bar + 3, 14, 14)) frame.tooltip(font, List.of(Ui.elementName(Planner.ELEMENTS[e - 1])));
             frame.click(bx, bar + 3, 14, 14, () -> powderElement = element);
             bx += 16;
@@ -485,7 +485,7 @@ public final class EditorScreen extends Screen {
     // ------------------------------------------------------------- Ability-Baum
 
     /** Reiht Knöpfe auf und bricht um; gibt {x, y} der nächsten freien Stelle zurück. */
-    private int[] flow(GuiGraphicsExtractor g, int[] at, int x, int w, String label, boolean active, Runnable action) {
+    private int[] flow(GuiGraphics g, int[] at, int x, int w, String label, boolean active, Runnable action) {
         int need = font.width(label) + 14;
         if (at[0] > x && at[0] + need > x + w) {
             at[0] = x;
@@ -496,7 +496,7 @@ public final class EditorScreen extends Screen {
         return at;
     }
 
-    private void drawTree(GuiGraphicsExtractor g, Sheet s, int x, int w) {
+    private void drawTree(GuiGraphics g, Sheet s, int x, int w) {
         int[] at = {x, TOP + 4};
         if (s.gear[0] == null) {
             for (String c : List.of("archer", "warrior", "mage", "assassin", "shaman")) {
@@ -574,7 +574,7 @@ public final class EditorScreen extends Screen {
 
     // ------------------------------------------------------------- Skillpunkte
 
-    private void drawPoints(GuiGraphicsExtractor g, Sheet s, int x, int w) {
+    private void drawPoints(GuiGraphics g, Sheet s, int x, int w) {
         int cy = TOP + 6;
         int used = Arrays.stream(result.assigned()).sum();
         Ui.text(g, font, used + " / " + result.budget() + Lang.t(" points", " Punkte"), x, cy + 4,
@@ -625,7 +625,7 @@ public final class EditorScreen extends Screen {
 
     // ------------------------------------------------------------- Tomes und Aspekte
 
-    private void drawBooks(GuiGraphicsExtractor g, Sheet s, int x, int w) {
+    private void drawBooks(GuiGraphics g, Sheet s, int x, int w) {
         int top = TOP + 4;
         int bottom = bottom();
         int cy = top - scroll;
@@ -734,7 +734,7 @@ public final class EditorScreen extends Screen {
 
     // ------------------------------------------------------------- Boosts
 
-    private void drawBoosts(GuiGraphicsExtractor g, Sheet s, int x, int w) {
+    private void drawBoosts(GuiGraphics g, Sheet s, int x, int w) {
         int top = TOP + 4;
         int bottom = bottom();
         int cy = top - scroll;
@@ -781,7 +781,7 @@ public final class EditorScreen extends Screen {
         return all[(Arrays.asList(all).indexOf(now) + 1) % all.length];
     }
 
-    private void drawItems(GuiGraphicsExtractor g, Sheet s, int x, int w) {
+    private void drawItems(GuiGraphics g, Sheet s, int x, int w) {
         int[] at = {x, TOP + 22};
         if (pick < 0) {
             flow(g, at, x, w, slotFilter.isEmpty() ? Lang.t("All types", "Alle Arten") : slotFilter.equals("weapon")
@@ -832,7 +832,7 @@ public final class EditorScreen extends Screen {
     }
 
     /** Trefferzahl und Suchhilfe; gibt das y der ersten Listenzeile zurück. */
-    private int listHead(GuiGraphicsExtractor g, int x, int w, int y, int count) {
+    private int listHead(GuiGraphics g, int x, int w, int y, int count) {
         String text = count + Lang.t(" found", " gefunden") + (pick >= 0 ? Lang.t(" · for: ", " · für: ")
                 + (pick == 0 ? Lang.t("Weapon", "Waffe") : Ui.slotName(Optimizer.SLOTS[pick])) : "");
         Ui.text(g, font, Ui.cut(font, text, w - 20), x, y, Ui.MUTED);
@@ -866,7 +866,7 @@ public final class EditorScreen extends Screen {
         else say(Lang.t("Added: ", "Eingesetzt: ") + item.name);
     }
 
-    private void drawIngredients(GuiGraphicsExtractor g, Sheet s, int x, int w) {
+    private void drawIngredients(GuiGraphics g, Sheet s, int x, int w) {
         int[] at = {x, TOP + 22};
         flow(g, at, x, w, jobFilter.isEmpty() ? Lang.t("All professions", "Alle Berufe")
                 : Character.toUpperCase(jobFilter.charAt(0)) + jobFilter.substring(1), !jobFilter.isEmpty(), () -> {
@@ -904,7 +904,7 @@ public final class EditorScreen extends Screen {
 
     // ------------------------------------------------------------- Ergebnis
 
-    private void drawResult(GuiGraphicsExtractor g, Sheet s, int x, int y, int w) {
+    private void drawResult(GuiGraphics g, Sheet s, int x, int y, int w) {
         int h = bottom() - y + 4;
         Ui.panel(g, x, y, w, h);
         int cx = x + 6;
@@ -960,7 +960,7 @@ public final class EditorScreen extends Screen {
         sideScroll = Math.max(0, Math.min(sideScroll, cy + sideScroll - bottom + 2));
     }
 
-    private int pair(GuiGraphicsExtractor g, String label, String value, int x, int y, int w, int color) {
+    private int pair(GuiGraphics g, String label, String value, int x, int y, int w, int color) {
         Ui.text(g, font, Ui.cut(font, label, w - font.width(value) - 6), x, y, Ui.MUTED);
         Ui.text(g, font, value, x + w - font.width(value), y, color);
         return y + 11;
@@ -995,7 +995,7 @@ public final class EditorScreen extends Screen {
     public boolean mouseClicked(MouseButtonEvent event, boolean doubleClick) {
         if (super.mouseClicked(event, doubleClick)) return true;
         setFocused(null);
-        return event.isLeftMouse() && frame.press(event.x(), event.y());
+        return event.button() == 0 && frame.press(event.x(), event.y());
     }
 
     @Override

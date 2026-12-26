@@ -9,7 +9,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 /** Zeigt auf Wunsch das eigene Namensschild in der Außenansicht. */
-@Mixin(value = AvatarRenderer.class, remap = false)
+@Mixin(AvatarRenderer.class)
 public abstract class OwnNameMixin {
     @Inject(method = "shouldShowName(Lnet/minecraft/world/entity/Avatar;D)Z", at = @At("RETURN"), cancellable = true, require = 0)
     private void wynnpfad$name(Avatar avatar, double distance, CallbackInfoReturnable<Boolean> info) {

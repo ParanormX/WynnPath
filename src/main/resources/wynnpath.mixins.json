@@ -2,7 +2,7 @@
   "required": false,
   "minVersion": "0.8",
   "package": "de.wynnpfad.mixin",
-  "compatibilityLevel": "JAVA_25",
-  "client": ["AreaMixin", "AttackTimerMixin", "BeamMixin", "BombBellMixin", "CompassMixin", "CooldownMixin", "DurabilityMixin", "GuildKeyMixin", "IconPoiMixin", "ItemBackMixin", "ItemLabelMixin", "JournalMixin", "MapKeyMixin", "MapOpenMixin", "MessagesMixin", "MiniMapMixin", "MountMixin", "NameTagMixin", "OwnNameMixin", "SkinMixin", "TextPlateMixin", "TimeMixin", "TitleMixin", "TrackerMixin", "TrialMixin", "WaypointPoiMixin", "WorldMarkerMixin", "WorldSignMixin"],
+  "compatibilityLevel": "JAVA_21",
+  "client": ["AreaMixin", "AttackTimerMixin", "BankCharMixin", "BeamMixin", "BombBellMixin", "ChatComponentAccessor", "CompassMixin", "ContainerScreenAccessor", "CooldownMixin", "DurabilityMixin", "GuildKeyMixin", "IconPoiMixin", "ItemBackMixin", "ItemLabelMixin", "JournalMixin", "MapKeyMixin", "MapOpenMixin", "MessagesMixin", "MiniMapMixin", "MountMixin", "NameTagMixin", "OwnNameMixin", "SkinMixin", "TextPlateMixin", "TimeMixin", "TitleMixin", "TrackerMixin", "TrialMixin", "WaypointPoiMixin", "WorldMarkerMixin", "WorldSignMixin"],
   "injectors": {"defaultRequire": 0}
 }

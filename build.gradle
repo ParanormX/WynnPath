@@ -1,5 +1,5 @@
 plugins {
-    id 'net.fabricmc.fabric-loom' version "${loom_version}"
+    id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
 }
 
 version = project.mod_version
@@ -25,11 +25,12 @@ repositories {
 
 dependencies {
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
 
-    implementation "net.fabricmc:fabric-loader:${project.loader_version}"
-    implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
-    // Wynntils 5.0.0-beta.5 (Fabric, Minecraft 26.4.x) via Modrinth Maven
-    implementation "maven.modrinth:dU5Gb9Ab:${project.wynntils_modrinth_version}"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+    // Wynntils 4.2.23 (Fabric, Minecraft 1.21.11) via Modrinth Maven
+    modImplementation "maven.modrinth:dU5Gb9Ab:${project.wynntils_modrinth_version}"
 }
 
 processResources {
@@ -41,15 +42,14 @@ processResources {
 }
 
 tasks.withType(JavaCompile).configureEach {
-    it.options.release = 25
+    it.options.release = 21
     it.options.encoding = 'UTF-8'
-    it.options.compilerArgs += ['-Xlint:deprecation', '-proc:none']
+    it.options.compilerArgs += ['-Xlint:deprecation']
 }
 
 java {
-    toolchain {
-        languageVersion = JavaLanguageVersion.of(25)
-    }
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
 }
 
 jar {

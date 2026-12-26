@@ -1,7 +1,7 @@
 package de.wynnpfad;
 
-import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.gui.GuiPipeline;
+import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.resources.Identifier;
 
 import java.util.HashMap;
@@ -28,13 +28,13 @@ final class MapIcons {
     }
 
     /** Freies Item mit feiner dunkler Kontur, damit es auf jedem Untergrund lesbar ist; Kantenlänge 16 mal scale. */
-    static void draw(GuiGraphicsExtractor g, String image, float x, float y, float scale) {
+    static void draw(GuiGraphics g, String image, float x, float y, float scale) {
         Identifier id = TEXTURES.computeIfAbsent(image, k -> Identifier.parse(path(k)));
         g.pose().pushMatrix();
         g.pose().translate(x, y);
         g.pose().scale(scale, scale);
-        for (int[] d : EDGES) g.blit(GuiPipeline.TEXTURED, id, d[0], d[1], 0f, 0f, 16, 16, 16, 16, 0xFF000000);
-        g.blit(GuiPipeline.TEXTURED, id, 0, 0, 0f, 0f, 16, 16, 16, 16);
+        for (int[] d : EDGES) g.blit(RenderPipelines.GUI_TEXTURED, id, d[0], d[1], 0f, 0f, 16, 16, 16, 16, 0xFF000000);
+        g.blit(RenderPipelines.GUI_TEXTURED, id, 0, 0, 0f, 0f, 16, 16, 16, 16);
         g.pose().popMatrix();
     }
 

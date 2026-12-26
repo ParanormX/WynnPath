@@ -2,7 +2,7 @@ package de.wynnpfad;
 
 import com.wynntils.core.components.Models;
 import com.wynntils.models.items.items.game.MountItem;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.world.item.ItemStack;
 
 import java.util.HashMap;
@@ -40,7 +40,7 @@ public final class Backs {
     }
 
     /** Vor dem Item gezeichnet, damit es darauf liegt. */
-    static void draw(GuiGraphicsExtractor g, ItemStack stack, int x, int y) {
+    static void draw(GuiGraphics g, ItemStack stack, int x, int y) {
         if (stack == null || stack.isEmpty()) return;
         if (Store.state.mountBack) {
             var mount = Models.Item.asWynnItem(stack, MountItem.class);
@@ -59,7 +59,7 @@ public final class Backs {
         shape(g, x, y, Ui.alpha(Weigh.color(score.total()), alpha), Store.state.rateBack);
     }
 
-    static void shape(GuiGraphicsExtractor g, int x, int y, int color, int shape) {
+    static void shape(GuiGraphics g, int x, int y, int color, int shape) {
         switch (shape) {
             case 1 -> g.fill(x, y, x + 16, y + 16, color);
             case 2 -> {

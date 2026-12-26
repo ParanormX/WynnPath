@@ -1,7 +1,7 @@
 package de.wynnpfad;
 
 import com.wynntils.utils.mc.McUtils;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.screens.ConfirmLinkScreen;
 import net.minecraft.client.gui.screens.Screen;
@@ -328,7 +328,7 @@ public final class HubScreen extends Screen {
     private long offAskedAt;
 
     /** Die zwei Reiter der Optionen und bei der Liste die Knöpfe daneben. */
-    private void drawSettingsTabs(GuiGraphicsExtractor g) {
+    private void drawSettingsTabs(GuiGraphics g) {
         int bx = 24;
         bx += Ui.button(g, font, frame, Lang.t("All options", "Alle Optionen"), bx, 45, setList, () -> settingsPage(true)) + 4;
         Ui.button(g, font, frame, Lang.t("Prices, design, chat words", "Preise, Design, Chat-Wörter"), bx, 45, !setList,
@@ -369,8 +369,8 @@ public final class HubScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor g) {
-        frame.start(g.mouseX(), g.mouseY());
+    public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+        frame.start(mouseX, mouseY);
         // Kino: Bild dunkelt ab, die Karten schieben sich herein
         double t = Math.min(1, (System.currentTimeMillis() - opened) / 320.0);
         double ease = 1 - Math.pow(1 - t, 3);
@@ -410,12 +410,12 @@ public final class HubScreen extends Screen {
             g.pose().popMatrix();
         }
         g.pose().popMatrix();
-        super.extractRenderState(g);
+        super.render(g, mouseX, mouseY, partialTick);
         frame.drawTooltip(g, font);
     }
 
     /** Dunkler Lack mit Vignette und langsam treibendem Goldstaub (wenige Rechtecke, kostet fast nichts). */
-    private void backdrop(GuiGraphicsExtractor g, int alpha) {
+    private void backdrop(GuiGraphics g, int alpha) {
         g.fillGradient(0, 0, width, height, alpha << 24 | 0x0D0C11, alpha << 24 | 0x18151D);
         int edge = alpha * 2 / 3;
         g.fillGradient(0, height - 60, width, height, 0, edge << 24);
@@ -431,14 +431,14 @@ public final class HubScreen extends Screen {
     }
 
     /** Kopfleiste: Zeichen, Charakter mit XP-Balken, Sprachen. */
-    private void drawHeader(GuiGraphicsExtractor g) {
+    private void drawHeader(GuiGraphics g) {
         Ui.panel(g, 0, 0, width, 30);
         Ui.slot(g, 5, 5, 20, 0);
-        g.item(Ui.icon("compass"), 7, 7);
+        g.renderItem(Ui.icon("compass"), 7, 7);
         int x = 30;
         if (width >= 470) {
             Ui.big(g, font, "WynnPath", x, 6, 1.5f, Ui.GOLD);
-            g.text(font, Lang.t("pathfinder for Wynncraft", "Wegweiser für Wynncraft"), x + 1, 19,
+            g.drawString(font, Lang.t("pathfinder for Wynncraft", "Wegweiser für Wynncraft"), x + 1, 19,
                     Ui.alpha(Ui.MUTED, 0xFF), false);
             x += (int) (font.width("WynnPath") * 1.5f) + 18;
         }
@@ -492,12 +492,12 @@ public final class HubScreen extends Screen {
     }
 
     /** Bomben-Uhr im Kopf: laufende Bomben deiner Welt mit Restzeit (nur aus deinem eigenen Chat). */
-    private void drawBombs(GuiGraphicsExtractor g, int from, int to) {
+    private void drawBombs(GuiGraphics g, int from, int to) {
         long now = System.currentTimeMillis();
         List<Bombs.Bomb> list = Bombs.active(now);
         if (to - from < 70) return;
         Ui.slot(g, from, 5, 20, list.isEmpty() ? 0 : Ui.BAR);
-        g.item(Ui.icon("tnt"), from + 2, 7);
+        g.renderItem(Ui.icon("tnt"), from + 2, 7);
         int tx = from + 24;
         if (list.isEmpty()) {
             Ui.text(g, font, Ui.cut(font, Lang.t("No bomb on your world", "Keine Bombe auf deiner Welt"), to - tx),
@@ -531,7 +531,7 @@ public final class HubScreen extends Screen {
     private static final String[] SIDE_ICONS = {"diamond_sword", "iron_chestplate", "iron_pickaxe", "comparator",
             "chest", "writable_book", "compass", "filled_map", "crafting_table"};
 
-    private void drawSide(GuiGraphicsExtractor g) {
+    private void drawSide(GuiGraphics g) {
         int w = sideFor(width);
         Ui.panel(g, 0, 32, w - 2, height - 38);
         String[] names = {"Builds", Lang.t("My Gear", "Ausrüstung"), Lang.t("Farming", "Farmen"),
@@ -548,7 +548,7 @@ public final class HubScreen extends Screen {
             if (on || hover) g.fill(3, y - 1, w - 5, y + 21, on ? Ui.ON_FACE : 0xFF2A2531);
             if (on) g.fill(3, y - 1, 5, y + 21, Ui.ON_EDGE);
             Ui.slot(g, 6, y, 20, on ? Ui.ON_EDGE : 0);
-            g.item(Ui.icon(SIDE_ICONS[n]), 8, y + 2);
+            g.renderItem(Ui.icon(SIDE_ICONS[n]), 8, y + 2);
             if (w > 40) Ui.text(g, font, Ui.cut(font, names[n], w - 38), 31, y + 6, on ? Ui.ON_TEXT : Ui.TEXT);
             else if (hover) frame.tooltip(font, List.of(names[n]));
             frame.click(3, y - 1, w - 8, 22, () -> go(n));
@@ -613,7 +613,7 @@ public final class HubScreen extends Screen {
     }
 
     /** Klassen-Kacheln mit eigenem Icon; Klick zeigt die Klassen-Seite. */
-    private void drawClasses(GuiGraphicsExtractor g, int y) {
+    private void drawClasses(GuiGraphics g, int y) {
         int size = Math.min(22, (leftW - 20) / 5 - 2);
         int x = 10;
         for (int i = 0; i < CLASSES.length; i++) {
@@ -623,7 +623,7 @@ public final class HubScreen extends Screen {
             boolean hover = frame.hover(x, y, size, size);
             g.fillGradient(x, y, x + size, y + size, active ? Ui.alpha(color, 0x70) : hover ? Ui.alpha(color, 0x38)
                     : 0x30000000, active ? Ui.alpha(color, 0x18) : 0x50000000);
-            g.outline(x, y, size, size, active ? color : hover ? Ui.alpha(color, 0xC0) : Ui.alpha(color, 0x50));
+            g.renderOutline(x, y, size, size, active ? color : hover ? Ui.alpha(color, 0xC0) : Ui.alpha(color, 0x50));
             if (active) g.fill(x + 2, y + size - 2, x + size - 2, y + size - 1, color);
             int off = (size - 16) / 2;
             Ui.sprite(g, Ui.texture("class_" + id), x + off, y + off, 16, 1f);
@@ -661,7 +661,7 @@ public final class HubScreen extends Screen {
     }
 
     /** Rollen-Leiste: Alle, dann jede Rolle mit eigenem Icon. Rollen ohne Build der Klasse sind blass. */
-    private void drawRoles(GuiGraphicsExtractor g, int y) {
+    private void drawRoles(GuiGraphics g, int y) {
         Data.Role[] roles = Data.Role.values();
         int cell = Math.min(13, (leftW - 14) / (roles.length + 1));
         int x = 10;
@@ -671,7 +671,7 @@ public final class HubScreen extends Screen {
             boolean hover = frame.hover(x, y, cell, 13);
             int count = r == null ? 1 : roleCounts()[r.ordinal()];
             g.fill(x, y, x + cell - 1, y + 13, active ? Ui.ACTIVE : hover ? Ui.ROW_HOVER : Ui.ROW);
-            if (active) g.outline(x, y, cell - 1, 13, Ui.GOLD);
+            if (active) g.renderOutline(x, y, cell - 1, 13, Ui.GOLD);
             if (r == null) {
                 Ui.text(g, font, "∗", x + (cell - 1 - font.width("∗")) / 2, y + 3, active ? Ui.GOLD : Ui.TEXT);
             } else {
@@ -693,7 +693,7 @@ public final class HubScreen extends Screen {
         }
     }
 
-    private void drawBuilds(GuiGraphicsExtractor g) {
+    private void drawBuilds(GuiGraphics g) {
         Ui.panel(g, 6, 38, leftW - 6, height - 50);
         drawClasses(g, 44);
         Ui.button(g, font, frame, "◀", 10, 69, false, () -> setTag(tag - 1));
@@ -721,7 +721,7 @@ public final class HubScreen extends Screen {
             int y = y0 + (i - listScroll) * 20;
             boolean active = !classView && current != null && b.id.equals(current.id);
             Ui.row(g, 10, y, leftW - 14, 19, tagColor(b.tag), active, frame.hover(10, y, leftW - 14, 19));
-            g.item(Ui.icon(b.icon), 14, y + 1);
+            g.renderItem(Ui.icon(b.icon), 14, y + 1);
             String name = (followed != null && b.id.equals(followed.id) ? "★ " : "") + b.name();
             Ui.text(g, font, Ui.cut(font, name, leftW - 58), 34, y + 6, Ui.TEXT);
             Ui.sprite(g, Ui.texture("role_" + b.role.id), leftW - 17, y + 5, 9, 1f);
@@ -745,7 +745,7 @@ public final class HubScreen extends Screen {
 
     // ------------------------------------------------------------- Klassen-Seite
 
-    private void drawClassPage(GuiGraphicsExtractor g, int x, int y, int w) {
+    private void drawClassPage(GuiGraphics g, int x, int y, int w) {
         int h = height - 12 - y;
         Ui.panel(g, x, y, w, h);
         Data.ClassInfo info = Data.classes.get(cls);
@@ -759,7 +759,7 @@ public final class HubScreen extends Screen {
         int cy = top + 4 - scroll;
 
         g.fillGradient(cx - 2, cy - 2, cx + 38, cy + 38, Ui.alpha(color, 0x50), Ui.alpha(color, 0x10));
-        g.outline(cx - 2, cy - 2, 40, 40, Ui.alpha(color, 0xC0));
+        g.renderOutline(cx - 2, cy - 2, 40, 40, Ui.alpha(color, 0xC0));
         Ui.sprite(g, Ui.texture("class_" + cls), cx + 2, cy + 2, 16, 2f);
         Ui.big(g, font, Ui.cut(font, info.name(), (int) ((cw - 48) / 1.4f)), cx + 46, cy + 1, 1.4f, color);
         int px = cx + 46;
@@ -802,7 +802,7 @@ public final class HubScreen extends Screen {
             int sx = wide ? cx + cw - labelW - 40 : cx + 7;
             int sy = wide ? ty : ty + text.size() * 10 + 2;
             for (var line : text) {
-                g.text(font, line, cx + 7, ty, Ui.TEXT, true);
+                g.drawString(font, line, cx + 7, ty, Ui.TEXT, true);
                 ty += 10;
             }
             for (int i = 0; i < 5; i++) {
@@ -841,7 +841,7 @@ public final class HubScreen extends Screen {
             }
             boolean hover = frame.hover(rx, cy, bw, 14) && frame.mouseY >= top && frame.mouseY < bottom;
             g.fill(rx, cy, rx + bw, cy + 14, n == 0 ? 0x20FFFFFF : hover ? Ui.ROW_HOVER : Ui.ROW);
-            g.outline(rx, cy, bw, 14, n == 0 ? 0x30FFFFFF : Ui.alpha(Ui.GOLD, hover ? 0xC0 : 0x50));
+            g.renderOutline(rx, cy, bw, 14, n == 0 ? 0x30FFFFFF : Ui.alpha(Ui.GOLD, hover ? 0xC0 : 0x50));
             Ui.sprite(g, Ui.texture("role_" + r.id), rx + 3, cy + 2, 9, 1f);
             Ui.text(g, font, label, rx + 14, cy + 3, n == 0 ? Ui.MUTED : Ui.TEXT);
             if (hover) {
@@ -877,7 +877,7 @@ public final class HubScreen extends Screen {
     private String renaming;
 
     /** Knopf zum freien Build-Editor; gibt seine linke Kante zurück. */
-    private int drawEditorButton(GuiGraphicsExtractor g, int right, int y) {
+    private int drawEditorButton(GuiGraphics g, int right, int y) {
         String text = Lang.t("Editor", "Editor");
         int bx = right - font.width(text) - 14;
         Ui.button(g, font, frame, text, bx, y, false, () -> McUtils.setScreen(new EditorScreen(this)));
@@ -891,7 +891,7 @@ public final class HubScreen extends Screen {
         return bx;
     }
 
-    private void drawImportButton(GuiGraphicsExtractor g, int right, int y) {
+    private void drawImportButton(GuiGraphics g, int right, int y) {
         String text = "+ " + Lang.t("Paste build", "Build einfügen");
         int bx = right - font.width(text) - 14;
         Ui.button(g, font, frame, text, bx, y, false, () -> {
@@ -937,7 +937,7 @@ public final class HubScreen extends Screen {
         selected = null;
     }
 
-    private void drawBuild(GuiGraphicsExtractor g, Data.Build build, int x, int y, int w) {
+    private void drawBuild(GuiGraphics g, Data.Build build, int x, int y, int w) {
         int h = height - 12 - y;
         Ui.panel(g, x, y, w, h);
         int cx = x + 8;
@@ -1074,7 +1074,7 @@ public final class HubScreen extends Screen {
                 "Du folgst jetzt §e" + build.name() + "§f. Öffne dein Inventar, dort steht, was als Nächstes kommt."));
     }
 
-    private int drawGear(GuiGraphicsExtractor g, Data.Build build, int x, int y, int w, int top, int bottom) {
+    private int drawGear(GuiGraphics g, Data.Build build, int x, int y, int w, int top, int bottom) {
         String[] gear = build.gear[band][luxury ? 1 : 0];
         List<String> worn = new ArrayList<>(memo("worn", 1000, () -> Game.playing() ? Game.wornGear() : List.<String>of()));
         int cy = y;
@@ -1084,7 +1084,7 @@ public final class HubScreen extends Screen {
             boolean has = worn.remove(name);
             boolean hover = frame.hover(x, cy, w, 21) && frame.mouseY >= top && frame.mouseY < bottom;
             Ui.row(g, x, cy, w, 20, Ui.tierColor(item.tier), false, hover);
-            g.item(Game.gearIcon(name), x + 5, cy + 2);
+            g.renderItem(Game.gearIcon(name), x + 5, cy + 2);
             Ui.text(g, font, Ui.cut(font, name, w - 150), x + 26, cy + 2, Ui.tierColor(item.tier));
             Ui.text(g, font, Ui.slotName(item.slot), x + 26, cy + 11, Ui.MUTED);
             String price = Store.state.prices.containsKey(name)
@@ -1106,7 +1106,7 @@ public final class HubScreen extends Screen {
         return cy + 16 - y;
     }
 
-    private int drawHow(GuiGraphicsExtractor g, Data.Build build, int x, int y, int w) {
+    private int drawHow(GuiGraphics g, Data.Build build, int x, int y, int w) {
         int cy = Ui.paragraph(g, font, build.how(), x, y, w, Ui.TEXT) + 6;
         if (build.source != null) {
             cy = Ui.paragraph(g, font, Lang.t("Source: ", "Quelle: ") + build.source, x, cy, w, Ui.CYAN) + 6;
@@ -1124,7 +1124,7 @@ public final class HubScreen extends Screen {
         return cy + 12 - y;
     }
 
-    private int drawPoints(GuiGraphicsExtractor g, Data.Build build, int x, int y, int w) {
+    private int drawPoints(GuiGraphics g, Data.Build build, int x, int y, int w) {
         int level = Game.playing() && Planner.bandIndex(Game.level()) == band ? Game.level() : Data.bands[band][1];
         List<String> gear = new ArrayList<>();
         for (String name : build.gear[band][luxury ? 1 : 0]) {
@@ -1165,7 +1165,7 @@ public final class HubScreen extends Screen {
         return cy + 4 - y;
     }
 
-    private int drawPath(GuiGraphicsExtractor g, Data.Build build, int x, int y, int w, int top, int bottom) {
+    private int drawPath(GuiGraphics g, Data.Build build, int x, int y, int w, int top, int bottom) {
         // Eigener Stand zählt nur, wenn man gerade die passende Klasse spielt
         boolean mine = Game.playing() && build.cls.equals(Game.cls());
         List<String> unlocked = mine ? memo("unlocked", 1000, Game::unlockedAbilities) : List.of();
@@ -1247,7 +1247,7 @@ public final class HubScreen extends Screen {
         return cy - y;
     }
 
-    private int abilityRow(GuiGraphicsExtractor g, Data.Build build, String name, String mark, String level, int color,
+    private int abilityRow(GuiGraphics g, Data.Build build, String name, String mark, String level, int color,
                            int x, int cy, int w, int top, int bottom) {
         if (frame.hover(x, cy, w, 11) && frame.mouseY >= top && frame.mouseY < bottom) {
             g.fill(x, cy - 1, x + w, cy + 10, Ui.ROW_HOVER);
@@ -1260,7 +1260,7 @@ public final class HubScreen extends Screen {
 
     // ------------------------------------------------------------- Meine Ausrüstung
 
-    private void drawMatch(GuiGraphicsExtractor g) {
+    private void drawMatch(GuiGraphics g) {
         Ui.panel(g, 6, 38, width - 12, height - 50);
         int x = 14;
         int w = width - 28;
@@ -1351,7 +1351,7 @@ public final class HubScreen extends Screen {
     /** Karte "Für deinen Baum": erkannter Build und auf Klick die beste Ausrüstung je Stufe. */
     // ------------------------------------------------------------- Start: das Wichtigste auf einen Blick
 
-    private void drawStart(GuiGraphicsExtractor g) {
+    private void drawStart(GuiGraphics g) {
         int x = 6;
         int w = width - 12;
         if (!Game.playing()) {
@@ -1398,7 +1398,7 @@ public final class HubScreen extends Screen {
     }
 
     /** Karte „Dein nächster Schritt“: gefolgter Build, seine Teile als Plätze, fehlende rot umrandet. */
-    private void drawNextStep(GuiGraphicsExtractor g, int x, int y, int w, int h) {
+    private void drawNextStep(GuiGraphics g, int x, int y, int w, int h) {
         Ui.panel(g, x, y, w, h);
         Ui.text(g, font, Lang.t("Your next step", "Dein nächster Schritt"), x + 8, y + 7, Ui.MUTED);
         Data.Build build = Game.followed();
@@ -1425,7 +1425,7 @@ public final class HubScreen extends Screen {
             if (!have) missing++;
             int sx = x + 8 + i * (size + 2);
             Ui.slot(g, sx, y + 32, size, have ? 0 : Ui.RED);
-            g.item(Game.gearIcon(name), sx + 2, y + 34);
+            g.renderItem(Game.gearIcon(name), sx + 2, y + 34);
             if (frame.hover(sx, y + 32, size, size)) frame.tooltip(font, Ui.itemInfo(name));
         }
         Ui.text(g, font, Ui.cut(font, missing == 0 ? Lang.t("You have every part for this level.",
@@ -1438,7 +1438,7 @@ public final class HubScreen extends Screen {
     }
 
     /** Karte „Farm-Tipp“: nächster Grind-Ort, der zum Level passt; ein Klick setzt ihn als Ziel. */
-    private void drawFarmTip(GuiGraphicsExtractor g, int x, int y, int w, int h) {
+    private void drawFarmTip(GuiGraphics g, int x, int y, int w, int h) {
         Ui.panel(g, x, y, w, h);
         Ui.text(g, font, Lang.t("Farm tip for you", "Farm-Tipp für dich"), x + 8, y + 7, Ui.MUTED);
         int level = Game.level();
@@ -1480,7 +1480,7 @@ public final class HubScreen extends Screen {
     }
 
     /** Karte „Vergleich“: die gemerkten Items mit den ersten Zeilen der Tabelle. */
-    private void drawPinCard(GuiGraphicsExtractor g, int x, int y, int w, int h) {
+    private void drawPinCard(GuiGraphics g, int x, int y, int w, int h) {
         Ui.panel(g, x, y, w, h);
         String key = WynnPfadClient.pinKeyName();
         Ui.text(g, font, Lang.t("Compare", "Vergleich") + " (" + key + ")", x + 8, y + 7, Ui.MUTED);
@@ -1514,22 +1514,22 @@ public final class HubScreen extends Screen {
     }
 
     /** Kleine Karte mit Item-Platz, Überschrift und einem Wert; ein Klick öffnet die passende Seite. */
-    private void drawMini(GuiGraphicsExtractor g, int x, int y, int w, int h, String icon, String title, String value,
+    private void drawMini(GuiGraphics g, int x, int y, int w, int h, String icon, String title, String value,
                           int color, Runnable action) {
         Ui.panel(g, x, y, w, h);
         boolean hover = frame.hover(x, y, w, h);
-        if (hover) g.outline(x, y, w, h, 0xFFE6E0F0);
+        if (hover) g.renderOutline(x, y, w, h, 0xFFE6E0F0);
         int size = Math.min(20, h - 6);
         int sy = y + (h - size) / 2;
         Ui.slot(g, x + 5, sy, size, 0);
-        g.item(Ui.icon(icon), x + 5 + (size - 16) / 2, sy + (size - 16) / 2);
+        g.renderItem(Ui.icon(icon), x + 5 + (size - 16) / 2, sy + (size - 16) / 2);
         Ui.text(g, font, Ui.cut(font, title, w - size - 16), x + size + 10, y + h / 2 - 9, Ui.MUTED);
         Ui.text(g, font, Ui.cut(font, value, w - size - 16), x + size + 10, y + h / 2 + 1, color);
         frame.click(x, y, w, h, action);
     }
 
     /** Vergleichsplätze: bis zu 3 gemerkte Items nebeneinander, bester Wert je Zeile grün. */
-    private int drawPins(GuiGraphicsExtractor g, int x, int y, int w) {
+    private int drawPins(GuiGraphics g, int x, int y, int w) {
         List<String> pins = Pins.names();
         String key = WynnPfadClient.pinKeyName();
         if (pins.isEmpty()) {
@@ -1578,7 +1578,7 @@ public final class HubScreen extends Screen {
         return y + h + 6;
     }
 
-    private int drawOptimizer(GuiGraphicsExtractor g, int x, int cy, int w, int top, int bottom, List<String> unlocked,
+    private int drawOptimizer(GuiGraphics g, int x, int cy, int w, int top, int bottom, List<String> unlocked,
                               int level) {
         Judge.Spell spell = matchSpell;
         Optimizer.Plan plan = Optimizer.last();
@@ -1690,7 +1690,7 @@ public final class HubScreen extends Screen {
         return out;
     }
 
-    private void drawFarming(GuiGraphicsExtractor g) {
+    private void drawFarming(GuiGraphics g) {
         Ui.panel(g, 6, 38, leftW - 6, height - 50);
         Ui.button(g, font, frame, "◀", 10, 48, false, () -> setKind(kind - 1));
         Ui.button(g, font, frame, "▶", leftW - 21, 48, false, () -> setKind(kind + 1));
@@ -1777,7 +1777,7 @@ public final class HubScreen extends Screen {
     }
 
     /** Futter-Erinnerung fürs Reittier: links die Wiki-Tabelle, rechts Rechner und Erinnerung. */
-    private void drawMount(GuiGraphicsExtractor g) {
+    private void drawMount(GuiGraphics g) {
         Store.State st = Store.state;
         int y0 = 70;
         Ui.text(g, font, Lang.t("Avg limit", "Ø-Limit"), 14, y0, Ui.MUTED);
@@ -1917,7 +1917,7 @@ public final class HubScreen extends Screen {
 
     // ------------------------------------------------------------- Lager (Lagerbuch + Haltbarkeit)
 
-    private void drawStorage(GuiGraphicsExtractor g) {
+    private void drawStorage(GuiGraphics g) {
         Ui.panel(g, 6, 38, leftW - 6, height - 50);
         Ui.text(g, font, Lang.t("Storage book", "Lagerbuch"), 12, 48, Ui.GOLD);
         Ui.text(g, font, Lang.t("Pages remembered: ", "Gemerkte Seiten: ") + Storage.pages(), 12, 86, Ui.MUTED);
@@ -2000,7 +2000,7 @@ public final class HubScreen extends Screen {
         });
     }
 
-    private void toggleAt(GuiGraphicsExtractor g, int x, int y, String label, boolean value, Runnable action) {
+    private void toggleAt(GuiGraphics g, int x, int y, String label, boolean value, Runnable action) {
         int w = Ui.button(g, font, frame, value ? Lang.t("ON", "AN") : Lang.t("OFF", "AUS"), x, y, value, () -> {
             action.run();
             Store.changed();
@@ -2010,7 +2010,7 @@ public final class HubScreen extends Screen {
 
     // ------------------------------------------------------------- Akten (offizielle Wynncraft-API)
 
-    private void drawLookup(GuiGraphicsExtractor g) {
+    private void drawLookup(GuiGraphics g) {
         scroll = Math.max(0, scroll);
         Ui.panel(g, 6, 38, leftW - 6, height - 50);
         int bx = 10;
@@ -2089,7 +2089,7 @@ public final class HubScreen extends Screen {
     }
 
     /** Linke Spalte im Bestenlisten-Modus: Auswahl der Liste. */
-    private void drawBoardList(GuiGraphicsExtractor g) {
+    private void drawBoardList(GuiGraphics g) {
         int y0 = 66;
         int rows = Math.max(1, (height - 16 - y0) / 14);
         listScroll = Math.max(0, Math.min(listScroll, BOARDS.length - rows));
@@ -2108,7 +2108,7 @@ public final class HubScreen extends Screen {
     }
 
     /** Rechte Seite: die ersten 50 Plätze der gewählten Liste. Klick auf einen Namen öffnet seine Akte. */
-    private void drawBoard(GuiGraphicsExtractor g, int cx, int cy, int cw) {
+    private void drawBoard(GuiGraphics g, int cx, int cy, int cw) {
         boolean seasons = BOARDS[board][0].equals("guildSeason");
         boolean guilds = BOARDS[board][0].startsWith("guild") || BOARDS[board][0].endsWith("SrGuilds");
         Lookup.Result types = seasons ? Lookup.get(Lookup.Kind.BOARD_TYPES, "types") : null;
@@ -2190,7 +2190,7 @@ public final class HubScreen extends Screen {
     }
 
     /** Aufklappbare Überschrift; wahr = offen. */
-    private boolean section(GuiGraphicsExtractor g, String key, String title, String value, int x, int y, int w) {
+    private boolean section(GuiGraphics g, String key, String title, String value, int x, int y, int w) {
         boolean open = SECTIONS.contains(key);
         Ui.row(g, x, y, w, 13, Ui.GOLD, false, frame.hover(x, y, w, 13));
         Ui.text(g, font, (open ? "▾ " : "▸ ") + title, x + 5, y + 3, Ui.GOLD);
@@ -2202,7 +2202,7 @@ public final class HubScreen extends Screen {
     }
 
     /** Namen mit Zahl in zwei Spalten, lange Namen gekürzt. */
-    private int counts(GuiGraphicsExtractor g, List<Map.Entry<String, Long>> list, int x, int y, int w) {
+    private int counts(GuiGraphics g, List<Map.Entry<String, Long>> list, int x, int y, int w) {
         int col = w / 2;
         for (int i = 0; i < list.size(); i++) {
             String n = Lookup.count(list.get(i).getValue());
@@ -2215,7 +2215,7 @@ public final class HubScreen extends Screen {
     }
 
     /** Dungeons einzeln: normale, darunter die verdorbenen mit eigener Summe. */
-    private int dungeons(GuiGraphicsExtractor g, com.google.gson.JsonObject dungeons, int x, int y, int w) {
+    private int dungeons(GuiGraphics g, com.google.gson.JsonObject dungeons, int x, int y, int w) {
         y = counts(g, Lookup.list(dungeons, false), x, y, w);
         List<Map.Entry<String, Long>> dark = Lookup.list(dungeons, true);
         if (dark.isEmpty()) return y;
@@ -2227,7 +2227,7 @@ public final class HubScreen extends Screen {
     }
 
     /** Knopf zur offiziellen Statistik-Seite; Minecraft fragt vor dem Öffnen nach. */
-    private void webButton(GuiGraphicsExtractor g, String kind, String name, int right, int y) {
+    private void webButton(GuiGraphics g, String kind, String name, int right, int y) {
         String label = Lang.t("In browser", "Im Browser");
         Ui.button(g, font, frame, label, right - font.width(label) - 14, y, false, () -> ConfirmLinkScreen.confirmLinkNow(this,
                 URI.create("https://wynncraft.com/stats/" + kind + "/" + java.net.URLEncoder.encode(name,
@@ -2239,7 +2239,7 @@ public final class HubScreen extends Screen {
     }
 
     /** Kopf-Zeile „Wert: Zahl“ in zwei Spalten. */
-    private int stats(GuiGraphicsExtractor g, int x, int y, int w, String[][] rows) {
+    private int stats(GuiGraphics g, int x, int y, int w, String[][] rows) {
         int col = w / 2;
         for (int i = 0; i < rows.length; i++) {
             int rx = x + (i % 2) * col;
@@ -2250,7 +2250,7 @@ public final class HubScreen extends Screen {
         return y + (rows.length + 1) / 2 * 12;
     }
 
-    private boolean status(GuiGraphicsExtractor g, Lookup.Result r, int x, int y, int w) {
+    private boolean status(GuiGraphics g, Lookup.Result r, int x, int y, int w) {
         if (r == null || r.loading()) {
             Ui.text(g, font, Lang.t("Loading...", "Lädt..."), x, y, Ui.MUTED);
             return false;
@@ -2267,7 +2267,7 @@ public final class HubScreen extends Screen {
      * Figur von vorn aus dem Skin, 32×64. Nur bei Spielern, deren Skin das Spiel gerade ohnehin geladen hat (man selbst
      * und Spieler auf derselben Welt); für andere fragt WynnPath keinen Skin-Dienst ab.
      */
-    private boolean drawFigure(GuiGraphicsExtractor g, String name, int x, int y) {
+    private boolean drawFigure(GuiGraphics g, String name, int x, int y) {
         var online = McUtils.mc().getConnection();
         if (online == null) return false;
         var info = online.getPlayerInfoIgnoreCase(name);
@@ -2280,14 +2280,14 @@ public final class HubScreen extends Screen {
                 {12, 8, arm, 12, 36, 52, 52, 52}, {4, 20, 4, 12, 4, 20, 4, 36}, {8, 20, 4, 12, 20, 52, 4, 52}};
         for (int layer = 0; layer < 2; layer++) {
             for (int[] p : parts) {
-                g.blit(net.minecraft.client.gui.GuiPipeline.TEXTURED, id, x + p[0] * 2, y + p[1] * 2, p[4 + layer * 2], p[5 + layer * 2],
+                g.blit(net.minecraft.client.renderer.RenderPipelines.GUI_TEXTURED, id, x + p[0] * 2, y + p[1] * 2, p[4 + layer * 2], p[5 + layer * 2],
                         p[2] * 2, p[3] * 2, p[2], p[3], 64, 64);
             }
         }
         return true;
     }
 
-    private int drawPlayer(GuiGraphicsExtractor g, int cx, int cy, int cw) {
+    private int drawPlayer(GuiGraphics g, int cx, int cy, int cw) {
         Lookup.Result r = shown(Lookup.Kind.PLAYER);
         if (!status(g, r, cx, cy, cw)) return cy + 12;
         com.google.gson.JsonObject p = r.data();
@@ -2409,7 +2409,7 @@ public final class HubScreen extends Screen {
     }
 
     /** Plätze in den Bestenlisten, der beste zuerst, mit Veränderung zum letzten Stand. */
-    private int places(GuiGraphicsExtractor g, com.google.gson.JsonObject now, com.google.gson.JsonObject before, int x, int y,
+    private int places(GuiGraphics g, com.google.gson.JsonObject now, com.google.gson.JsonObject before, int x, int y,
                        int w) {
         List<String> types = new ArrayList<>(now.keySet());
         types.sort(Comparator.comparingLong(t -> Lookup.num(now, t)));
@@ -2427,7 +2427,7 @@ public final class HubScreen extends Screen {
     }
 
     /** Ein Charakter im Detail: Berufe, Skillpunkte, Dungeons, Raids, Quests (offizielle API). */
-    private int drawCharacter(GuiGraphicsExtractor g, int cx, int cy, int cw, Lookup.Result r) {
+    private int drawCharacter(GuiGraphics g, int cx, int cy, int cw, Lookup.Result r) {
         if (!status(g, r, cx, cy, cw)) return cy + 12;
         com.google.gson.JsonObject c = r.data();
         // Die API nennt verborgene Werte in removedStat; was trotzdem kommt, wird gezeigt
@@ -2512,7 +2512,7 @@ public final class HubScreen extends Screen {
         return cy;
     }
 
-    private int names(GuiGraphicsExtractor g, java.util.Collection<String> names, int x, int y, int w) {
+    private int names(GuiGraphics g, java.util.Collection<String> names, int x, int y, int w) {
         int col = w / 2;
         int i = 0;
         for (String n : names) {
@@ -2533,7 +2533,7 @@ public final class HubScreen extends Screen {
     }
 
     /** Zeichnet die Gilden-Akte und gibt zurück, wo sie unten endet. */
-    private int drawGuild(GuiGraphicsExtractor g, int cx, int cy, int cw) {
+    private int drawGuild(GuiGraphics g, int cx, int cy, int cw) {
         Lookup.Result r = shown(lookupShown.length() <= 4 ? Lookup.Kind.GUILD_PREFIX : Lookup.Kind.GUILD);
         if (!status(g, r, cx, cy, cw)) return cy + 12;
         com.google.gson.JsonObject guild = r.data();
@@ -2616,7 +2616,7 @@ public final class HubScreen extends Screen {
     }
 
     /** Alle Mitglieder in einer Liste: nach Beitrag, Gilden-Raids oder Welt (nur wer online ist). */
-    private int members(GuiGraphicsExtractor g, com.google.gson.JsonObject members, int cx, int cy, int cw) {
+    private int members(GuiGraphics g, com.google.gson.JsonObject members, int cx, int cy, int cw) {
         record Member(String name, com.google.gson.JsonObject info) {}
         List<Member> all = new ArrayList<>();
         if (members != null) {
@@ -2659,7 +2659,7 @@ public final class HubScreen extends Screen {
         return cy + 12;
     }
 
-    private void toggle(GuiGraphicsExtractor g, int y, String label, boolean value, Runnable action) {
+    private void toggle(GuiGraphics g, int y, String label, boolean value, Runnable action) {
         Ui.button(g, font, frame, value ? Lang.t("ON", "AN") : Lang.t("OFF", "AUS"), 24, y, value, () -> {
             action.run();
             Store.changed();
@@ -2678,7 +2678,7 @@ public final class HubScreen extends Screen {
         Store.changed();
     }
 
-    private void drawSettings(GuiGraphicsExtractor g) {
+    private void drawSettings(GuiGraphics g) {
         if (setList) {
             Ui.panel(g, 6, 38, width - 12, height - 50);
             drawSettingsTabs(g);
@@ -2776,7 +2776,7 @@ public final class HubScreen extends Screen {
 
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean doubleClick) {
-        if (event.isLeftMouse() && frame.press(event.x(), event.y())) return true;
+        if (event.button() == 0 && frame.press(event.x(), event.y())) return true;
         return super.mouseClicked(event, doubleClick);
     }
 
