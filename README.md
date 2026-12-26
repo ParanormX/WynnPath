@@ -34,7 +34,7 @@ WynnPath itself sends requests to two services only: the official Wynncraft API,
 own. Your key and your settings stay in `config/wynnpath.json` on your computer. There is no tracking.
 
 ## Installing
-There is no ready-made download yet, please build the mod yourself (see below).
+**[Download the latest version](https://github.com/ParanormX/WynnPath/releases/latest)**, or build it yourself (see below).
 
 1. Install Fabric Loader for Minecraft 26.4.
 2. Put Fabric API, Wynntils and `wynnpath-<version>.jar` into the `mods` folder. Keep only **one** WynnPath version there.
@@ -80,5 +80,6 @@ Damage numbers and "better or worse" are estimates; major IDs and aspects are no
 approximate. Some boss altars have no documented height, the tooltip says so.
 
 ## License and credits
-Copyright (c) 2026 WynnPath. All rights reserved, see [LICENSE](LICENSE). Item and map data: official Wynncraft API;
+Copyright (c) 2026 WynnPath. Code and our own files: [MIT License](LICENSE), you may use, change and share them.
+The license does not cover names, items and texts that belong to Wynncraft or Mojang. Item and map data: official Wynncraft API;
 place names, coordinates and levels partly from the [Wynncraft Wiki](https://wynncraft.wiki.gg). WynnPath is an unofficial mod, not affiliated with Wynncraft, Mojang or Microsoft.

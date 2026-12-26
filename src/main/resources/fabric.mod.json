@@ -4,9 +4,9 @@
   "version": "0.30.0",
   "icon": "assets/wynnpath/icon.png",
   "name": "WynnPath",
-  "description": "Your path through Wynncraft: builds per class and level, gear comparison with your character, prices of items you look at, farm spots, boss altars, mount feeding and more. Copyright (c) 2026 WynnPath. All rights reserved.",
+  "description": "Your path through Wynncraft: builds per class and level, gear comparison with your character, prices of items you look at, farm spots, boss altars, mount feeding and more. Copyright (c) 2026 WynnPath, MIT License.",
   "authors": ["WynnPath"],
-  "license": "All-Rights-Reserved",
+  "license": "MIT",
   "environment": "client",
   "provides": ["wynnpfad"],
   "entrypoints": {
