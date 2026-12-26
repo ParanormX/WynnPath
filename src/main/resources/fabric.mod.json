@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "wynnpath",
+  "version": "0.30.0",
+  "icon": "assets/wynnpath/icon.png",
+  "name": "WynnPath",
+  "description": "Your path through Wynncraft: builds per class and level, gear comparison with your character, prices of items you look at, farm spots, boss altars, mount feeding and more. Copyright (c) 2026 WynnPath. All rights reserved.",
+  "authors": ["WynnPath"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "provides": ["wynnpfad"],
+  "entrypoints": {
+    "client": ["de.wynnpfad.WynnPfadClient"]
+  },
+  "mixins": ["wynnpath.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*",
+    "wynntils": "*"
+  }
+}

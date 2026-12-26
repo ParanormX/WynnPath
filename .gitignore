@@ -1,0 +1,4 @@
+alte-versionen/
+*.jar
+__pycache__/
+build-cache/

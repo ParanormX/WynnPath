@@ -1,0 +1,265 @@
+{
+ "source": "api.wynncraft.com/v3/classes, abgerufen 2026-12-21",
+ "classes": [
+  {
+   "id": "archer",
+   "name": "Archer (Hunter)",
+   "nameDe": "Bogenschütze (Jäger)",
+   "lore": "Precision is the key to victory. The archer sits comfortably at range to decimate their enemies with powerful projectiles. Evading and dodging enemies attacks is crucial to the playstyle of this class. Archers dish out huge amounts of damage, but aren't so adept at defending themselves.",
+   "loreDe": "Präzision ist der Schlüssel zum Sieg. Der Bogenschütze bleibt auf Abstand und vernichtet seine Gegner mit starken Geschossen. Ausweichen ist das Wichtigste an dieser Klasse. Bogenschützen teilen riesigen Schaden aus, können sich aber schlecht verteidigen.",
+   "difficulty": 1,
+   "max": 3,
+   "weapon": "bow",
+   "weaponDe": "Bogen",
+   "archetypes": [
+    {
+     "key": "boltslinger",
+     "name": "Boltslinger",
+     "difficulty": 1,
+     "damage": 3,
+     "defence": 1,
+     "range": 2,
+     "speed": 3,
+     "short": "Close range burst damage",
+     "shortDe": "Burst-Schaden auf kurze Distanz",
+     "desc": "Boltslingers deal massive amounts of hits and excel at close range. (Speed, Damage Burst)",
+     "descDe": "Boltslinger treffen extrem oft und glänzen auf kurze Distanz. (Tempo, Schadensschübe)"
+    },
+    {
+     "key": "sniper",
+     "name": "Sharpshooter",
+     "difficulty": 2,
+     "damage": 3,
+     "defence": 1,
+     "range": 3,
+     "speed": 2,
+     "short": "Aimed power shots",
+     "shortDe": "Gezielte, harte Schüsse",
+     "desc": "Sharpshooters excel at aiming and can deal brutal hits. (Range, Power Shots)",
+     "descDe": "Sharpshooter zielen genau und landen brutale Treffer. (Reichweite, Power-Schüsse)"
+    },
+    {
+     "key": "trapper",
+     "name": "Trapper",
+     "difficulty": 2,
+     "damage": 2,
+     "defence": 2,
+     "range": 2,
+     "speed": 2,
+     "short": "Mass damage with traps and beasts",
+     "shortDe": "Flächenschaden mit Fallen und Tieren",
+     "desc": "Trappers can trap enemies and use beasts. (Delayed Damage, CC)",
+     "descDe": "Trapper fangen Gegner in Fallen und setzen Tiere ein. (Verzögerter Schaden, Kontrolle)"
+    }
+   ]
+  },
+  {
+   "id": "warrior",
+   "name": "Warrior (Knight)",
+   "nameDe": "Krieger (Ritter)",
+   "lore": "A good defense is a good offense. Warriors are one of the strongest classes in the game, they can take huge punishment from their enemies and walk away without a scratch. Their multiple crowd control abilities and natural defense makes warriors a formidable foe.",
+   "loreDe": "Gute Verteidigung ist der beste Angriff. Krieger gehören zu den stärksten Klassen: sie stecken gewaltige Treffer ein und gehen ohne Kratzer davon. Viel Massenkontrolle und natürliche Verteidigung machen sie zu gefährlichen Gegnern.",
+   "difficulty": 2,
+   "max": 3,
+   "weapon": "spear",
+   "weaponDe": "Speer",
+   "archetypes": [
+    {
+     "key": "berserker",
+     "name": "Fallen",
+     "difficulty": 2,
+     "damage": 3,
+     "defence": 2,
+     "range": 2,
+     "speed": 2,
+     "short": "Overwhelming brute force",
+     "shortDe": "Überwältigende rohe Kraft",
+     "desc": "Fallens can deal massive damage and become stronger when attacked. (Damage, High Risks)",
+     "descDe": "Fallen teilen riesigen Schaden aus und werden stärker, wenn sie getroffen werden. (Schaden, hohes Risiko)"
+    },
+    {
+     "key": "monk",
+     "name": "Battle Monk",
+     "difficulty": 1,
+     "damage": 2,
+     "defence": 2,
+     "range": 2,
+     "speed": 3,
+     "short": "Swift combos",
+     "shortDe": "Schnelle Kombos",
+     "desc": "Battle Monks are swift holy warriors who excel at close combat. (Combos, Knockback)",
+     "descDe": "Battle Monks sind schnelle heilige Krieger und stark im Nahkampf. (Kombos, Rückstoß)"
+    },
+    {
+     "key": "tank",
+     "name": "Paladin",
+     "difficulty": 2,
+     "damage": 2,
+     "defence": 3,
+     "range": 2,
+     "speed": 1,
+     "short": "Steadfast holy protector",
+     "shortDe": "Standhafter heiliger Beschützer",
+     "desc": "Paladins can endure huge hits and support allies. (Resistance, Buffs)",
+     "descDe": "Paladine halten riesige Treffer aus und unterstützen Verbündete. (Widerstand, Buffs)"
+    }
+   ]
+  },
+  {
+   "id": "mage",
+   "name": "Mage (Dark Wizard)",
+   "nameDe": "Magier (Dunkler Zauberer)",
+   "lore": "Knowledge is power. Mages are naturally talented in the mystical arts, not only can they produce powerful incantations to destroy enemies, they can also heal allies and protect their friends. Although alone mages are not the most powerful, they are a valuable asset to any team.",
+   "loreDe": "Wissen ist Macht. Magier beherrschen die mystischen Künste: sie zerstören Gegner mit starken Zaubern, heilen Verbündete und beschützen ihre Freunde. Allein sind sie nicht die Stärksten, im Team aber sehr wertvoll.",
+   "difficulty": 1,
+   "max": 3,
+   "weapon": "wand",
+   "weaponDe": "Zauberstab",
+   "archetypes": [
+    {
+     "key": "blitz",
+     "name": "Riftwalker",
+     "difficulty": 1,
+     "damage": 3,
+     "defence": 1,
+     "range": 2,
+     "speed": 3,
+     "short": "Bend reality and ramp up",
+     "shortDe": "Realität biegen, langsam stärker werden",
+     "desc": "Riftwalkers bend time and space, becoming stronger as fights drag on. (Mobility, Stack Damage)",
+     "descDe": "Riftwalker biegen Zeit und Raum und werden stärker, je länger der Kampf dauert. (Beweglichkeit, Stapel-Schaden)"
+    },
+    {
+     "key": "priest",
+     "name": "Light Bender",
+     "difficulty": 2,
+     "damage": 2,
+     "defence": 2,
+     "range": 3,
+     "speed": 2,
+     "short": "Grow from healing",
+     "shortDe": "Wächst durch Heilen",
+     "desc": "Light Benders support allies and become stronger as they heal. (Support, Buffs)",
+     "descDe": "Light Bender unterstützen Verbündete und werden beim Heilen stärker. (Support, Buffs)"
+    },
+    {
+     "key": "arcane",
+     "name": "Arcanist",
+     "difficulty": 3,
+     "damage": 3,
+     "defence": 1,
+     "range": 3,
+     "speed": 2,
+     "short": "Uncontrollable chaotic power",
+     "shortDe": "Unkontrollierbare chaotische Macht",
+     "desc": "Arcanists cause destructive damage and chaos. (Burst Damage, Mana)",
+     "descDe": "Arcanisten richten zerstörerischen Schaden und Chaos an. (Burst-Schaden, Mana)"
+    }
+   ]
+  },
+  {
+   "id": "assassin",
+   "name": "Assassin (Ninja)",
+   "nameDe": "Assassine (Ninja)",
+   "lore": "The unseen is the deadliest foe. The assassin uses their various stealth spells to swiftly and seamlessly vanquish their opponents. From the shadows they are able to strike multiple times before their enemy knows what hit them. In a duel with an Assassin, one should watch their back.... And their front.",
+   "loreDe": "Der unsichtbare Feind ist der tödlichste. Der Assassine besiegt Gegner schnell mit Tarnzaubern und schlägt aus dem Schatten mehrmals zu, bevor das Ziel es merkt. Im Duell mit einem Assassinen sollte man auf seinen Rücken achten. Und auf seine Vorderseite.",
+   "difficulty": 2,
+   "max": 3,
+   "weapon": "dagger",
+   "weaponDe": "Dolch",
+   "archetypes": [
+    {
+     "key": "shadestepper",
+     "name": "Shadestepper",
+     "difficulty": 2,
+     "damage": 3,
+     "defence": 2,
+     "range": 1,
+     "speed": 3,
+     "short": "Hide and one-shot",
+     "shortDe": "Verstecken und mit einem Schlag töten",
+     "desc": "Shadesteppers hide themselves and deal devastating damage at the right time. (Glass Cannon, Burst Damage)",
+     "descDe": "Shadestepper verstecken sich und schlagen im richtigen Moment vernichtend zu. (Glaskanone, Burst-Schaden)"
+    },
+    {
+     "key": "trickster",
+     "name": "Trickster",
+     "difficulty": 2,
+     "damage": 2,
+     "defence": 2,
+     "range": 3,
+     "speed": 2,
+     "short": "Confuse with clones",
+     "shortDe": "Verwirren mit Klonen",
+     "desc": "Tricksters summon clones and confuse enemies with various tricks. (CC, Tricks)",
+     "descDe": "Trickster beschwören Klone und verwirren Gegner mit Tricks. (Kontrolle, Tricks)"
+    },
+    {
+     "key": "acrobat",
+     "name": "Acrobat",
+     "difficulty": 3,
+     "damage": 2,
+     "defence": 2,
+     "range": 2,
+     "speed": 3,
+     "short": "Agile combo-heavy fighter",
+     "shortDe": "Wendiger Kombo-Kämpfer",
+     "desc": "Acrobats are agile and combo-heavy fighters. (Combos, Speed)",
+     "descDe": "Acrobats sind wendige Kämpfer mit vielen Kombos. (Kombos, Tempo)"
+    }
+   ]
+  },
+  {
+   "id": "shaman",
+   "name": "Shaman (Skyseer)",
+   "nameDe": "Schamane (Himmelsseher)",
+   "lore": "The Shaman benefits from powerful buffs, displacement, and crowd-control abilities at the cost of low defences. Using spell combinations, they can aggressively engage large amounts of enemies or simply sit back and support their team.",
+   "loreDe": "Der Schamane hat starke Buffs, Verschiebung und Massenkontrolle, dafür wenig Verteidigung. Mit Zauber-Kombinationen stürzt er sich in große Gruppen oder unterstützt sein Team von hinten.",
+   "difficulty": 3,
+   "max": 3,
+   "weapon": "relik",
+   "weaponDe": "Relik",
+   "archetypes": [
+    {
+     "key": "summoner",
+     "name": "Summoner",
+     "difficulty": 1,
+     "damage": 3,
+     "defence": 2,
+     "range": 2,
+     "speed": 2,
+     "short": "Create and order minions",
+     "shortDe": "Diener erschaffen und befehlen",
+     "desc": "Summoners use totems and summons to overwhelm enemies. (Summons, Damage)",
+     "descDe": "Summoner überrennen Gegner mit Totems und Beschwörungen. (Beschwörungen, Schaden)"
+    },
+    {
+     "key": "ritualist",
+     "name": "Ritualist",
+     "difficulty": 2,
+     "damage": 3,
+     "defence": 2,
+     "range": 1,
+     "speed": 3,
+     "short": "Versatile masked dancer",
+     "shortDe": "Vielseitiger Maskentänzer",
+     "desc": "Ritualists create miracles through hymns and dances, and can change state on the fly with masks. (Buffs, Versatility)",
+     "descDe": "Ritualisten wirken Wunder durch Hymnen und Tänze und wechseln mit Masken jederzeit den Zustand. (Buffs, Vielseitigkeit)"
+    },
+    {
+     "key": "bloodmagik",
+     "name": "Acolyte",
+     "difficulty": 3,
+     "damage": 3,
+     "defence": 1,
+     "range": 2,
+     "speed": 3,
+     "short": "Sacrifice blood for power and heals",
+     "shortDe": "Blut opfern für Macht und Heilung",
+     "desc": "Acolytes use their own health to support others and deal damage. (Support, Damage)",
+     "descDe": "Acolytes nutzen ihr eigenes Leben, um andere zu stützen und Schaden zu machen. (Support, Schaden)"
+    }
+   ]
+  }
+ ]
+}

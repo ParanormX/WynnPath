@@ -1,0 +1,492 @@
+[
+ {
+  "name": "Nivla Woods",
+  "x": -350,
+  "y": 65,
+  "z": -1400,
+  "min": 1,
+  "max": 10,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Black Road",
+  "x": 610,
+  "y": 62,
+  "z": -1550,
+  "min": 11,
+  "max": 15,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Detlas Savannah Transition",
+  "x": 616,
+  "y": 62,
+  "z": -1545,
+  "min": 10,
+  "max": 20,
+  "year": 2020,
+  "source": "https://forums.wynncraft.com/threads/grinding-guide-level-1-105.263608/"
+ },
+ {
+  "name": "Windmill Ruins",
+  "x": 460,
+  "y": 75,
+  "z": -1840,
+  "min": 16,
+  "max": 20,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Pigmen's Ravine",
+  "x": -880,
+  "y": 71,
+  "z": -1380,
+  "min": 16,
+  "max": 20,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Nemract Spiders",
+  "x": -40,
+  "y": 70,
+  "z": -1991,
+  "min": 15,
+  "max": 29,
+  "year": 2026,
+  "source": "https://www.mmodude.com/leveling-guides/wynncraft-leveling-guide/"
+ },
+ {
+  "name": "Ancient Nemract",
+  "x": 200,
+  "y": 46,
+  "z": -1950,
+  "min": 21,
+  "max": 25,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Mt. Wynn Spider Pit",
+  "x": -20,
+  "y": 61,
+  "z": -1950,
+  "min": 21,
+  "max": 25,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Savannah West Lower",
+  "x": 646,
+  "y": 73,
+  "z": -1728,
+  "min": 20,
+  "max": 30,
+  "year": 2020,
+  "source": "https://forums.wynncraft.com/threads/grinding-guide-level-1-105.263608/"
+ },
+ {
+  "name": "Saint's Row Graveyard",
+  "x": 290,
+  "y": 42,
+  "z": -2070,
+  "min": 26,
+  "max": 30,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Llevigar Spiders",
+  "x": -2150,
+  "y": 70,
+  "z": -4718,
+  "min": 29,
+  "max": 45,
+  "year": 2026,
+  "source": "https://www.mmodude.com/leveling-guides/wynncraft-leveling-guide/"
+ },
+ {
+  "name": "Savannah East Lower",
+  "x": 852,
+  "y": 71,
+  "z": -1746,
+  "min": 30,
+  "max": 45,
+  "year": 2020,
+  "source": "https://forums.wynncraft.com/threads/grinding-guide-level-1-105.263608/"
+ },
+ {
+  "name": "Desert West Upper",
+  "x": 930,
+  "y": 72,
+  "z": -2256,
+  "min": 30,
+  "max": 45,
+  "year": 2020,
+  "source": "https://forums.wynncraft.com/threads/grinding-guide-level-1-105.263608/"
+ },
+ {
+  "name": "Betrayer Altar",
+  "x": 1330,
+  "y": 70,
+  "z": -2040,
+  "min": 30,
+  "max": 45,
+  "year": 2025,
+  "source": "https://www.wynnvets.org/docs/guides/xp-grinding/"
+ },
+ {
+  "name": "Time Valley",
+  "x": -600,
+  "y": 105,
+  "z": -1200,
+  "min": 31,
+  "max": 35,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Wolf Den",
+  "x": 175,
+  "y": 70,
+  "z": -720,
+  "min": 33,
+  "max": 43,
+  "year": 2025,
+  "source": "https://www.wynnvets.org/docs/guides/xp-grinding/"
+ },
+ {
+  "name": "Abandoned Passage",
+  "x": 890,
+  "y": 25,
+  "z": -1250,
+  "min": 36,
+  "max": 40,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Desert Altar",
+  "x": 1300,
+  "y": 77,
+  "z": -2000,
+  "min": 36,
+  "max": 40,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Iron Golem Cave",
+  "x": -120,
+  "y": 70,
+  "z": -300,
+  "min": 40,
+  "max": 50,
+  "year": 2025,
+  "source": "https://www.wynnvets.org/docs/guides/xp-grinding/"
+ },
+ {
+  "name": "Ice Wraith Cave",
+  "x": -350,
+  "y": 20,
+  "z": -280,
+  "min": 46,
+  "max": 50,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Herb Cave",
+  "x": -505,
+  "y": 70,
+  "z": -821,
+  "min": 45,
+  "max": 65,
+  "year": 2026,
+  "source": "https://www.mmodude.com/leveling-guides/wynncraft-leveling-guide/"
+ },
+ {
+  "name": "Olux Sinkhole",
+  "x": -1500,
+  "y": 70,
+  "z": -5250,
+  "min": 45,
+  "max": 58,
+  "year": 2025,
+  "source": "https://www.wynnvets.org/docs/guides/xp-grinding/"
+ },
+ {
+  "name": "Olux Swamp Nagas",
+  "x": -1540,
+  "y": 70,
+  "z": -5415,
+  "min": 48,
+  "max": 58,
+  "year": 2025,
+  "source": "https://www.wynnvets.org/docs/guides/xp-grinding/"
+ },
+ {
+  "name": "Ember Cave",
+  "x": -510,
+  "y": 62,
+  "z": -840,
+  "min": 51,
+  "max": 55,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Pyrocobalt Cave",
+  "x": -850,
+  "y": 53,
+  "z": -3630,
+  "min": 56,
+  "max": 60,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Idol Cave",
+  "x": -700,
+  "y": 25,
+  "z": -300,
+  "min": 61,
+  "max": 65,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Dullahan's Castle",
+  "x": -1100,
+  "y": 98,
+  "z": -5610,
+  "min": 61,
+  "max": 65,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Teak Cave",
+  "x": -840,
+  "y": 67,
+  "z": -250,
+  "min": 66,
+  "max": 70,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Temple of the Legends",
+  "x": -700,
+  "y": 72,
+  "z": -1050,
+  "min": 66,
+  "max": 70,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Flesh Cave",
+  "x": -1003,
+  "y": 70,
+  "z": -5547,
+  "min": 65,
+  "max": 85,
+  "year": 2026,
+  "source": "https://www.mmodude.com/leveling-guides/wynncraft-leveling-guide/"
+ },
+ {
+  "name": "Defiled Cave",
+  "x": -580,
+  "y": 28,
+  "z": -580,
+  "min": 71,
+  "max": 75,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Myconid Cave",
+  "x": -720,
+  "y": 10,
+  "z": -4640,
+  "min": 71,
+  "max": 75,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Living Scrap Waterfall",
+  "x": -100,
+  "y": 36,
+  "z": -4590,
+  "min": 76,
+  "max": 80,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Aldorei North Exit",
+  "x": -125,
+  "y": 38,
+  "z": -4585,
+  "min": 75,
+  "max": 89,
+  "year": 2020,
+  "source": "https://forums.wynncraft.com/threads/grinding-guide-level-1-105.263608/"
+ },
+ {
+  "name": "Qira Spider Nest",
+  "x": 236,
+  "y": 125,
+  "z": 5425,
+  "min": 75,
+  "max": 85,
+  "year": 2025,
+  "source": "https://www.wynnvets.org/docs/guides/xp-grinding/"
+ },
+ {
+  "name": "Evergreen Cave",
+  "x": 50,
+  "y": 46,
+  "z": -4750,
+  "min": 81,
+  "max": 85,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Bandit's Base",
+  "x": 230,
+  "y": 79,
+  "z": -5040,
+  "min": 86,
+  "max": 90,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Element Temple",
+  "x": -830,
+  "y": 96,
+  "z": -5920,
+  "min": 86,
+  "max": 90,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Angel Island",
+  "x": 1144,
+  "y": 70,
+  "z": -4373,
+  "min": 85,
+  "max": 103,
+  "year": 2026,
+  "source": "https://www.mmodude.com/leveling-guides/wynncraft-leveling-guide/"
+ },
+ {
+  "name": "Basalt Cave",
+  "x": 1500,
+  "y": 74,
+  "z": -5560,
+  "min": 91,
+  "max": 95,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Freezing Heights",
+  "x": 1500,
+  "y": 60,
+  "z": -5430,
+  "min": 91,
+  "max": 95,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Demon Cave",
+  "x": 1400,
+  "y": 23,
+  "z": -5060,
+  "min": 96,
+  "max": 100,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Mirror Cave",
+  "x": 1310,
+  "y": 100,
+  "z": -4300,
+  "min": 101,
+  "max": 106,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Dragonling Nest",
+  "x": 950,
+  "y": 61,
+  "z": -5000,
+  "min": 101,
+  "max": 106,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Corkus Scrapyard",
+  "x": -1440,
+  "y": 72,
+  "z": -2520,
+  "min": 101,
+  "max": 106,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Frozen Fort",
+  "x": 1540,
+  "y": 186,
+  "z": -4560,
+  "min": 101,
+  "max": 106,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Witness Church",
+  "x": 1030,
+  "y": 112,
+  "z": -390,
+  "min": 101,
+  "max": 106,
+  "year": 2025,
+  "source": "https://forums.wynncraft.com/threads/list-of-grinding-spots-level-1-106.255238/"
+ },
+ {
+  "name": "Glow Bulb Cave",
+  "x": 1296,
+  "y": 141,
+  "z": -1085,
+  "min": 107,
+  "max": 109,
+  "year": 2020,
+  "source": "https://forums.wynncraft.com/threads/grinding-guide-level-1-105.263608/"
+ },
+ {
+  "name": "Bat (Fox) Cave",
+  "x": -1710,
+  "y": 70,
+  "z": -990,
+  "min": 104,
+  "max": 120,
+  "year": 2025,
+  "source": "https://www.wynnvets.org/docs/guides/xp-grinding/"
+ }
+]

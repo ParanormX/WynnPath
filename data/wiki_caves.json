@@ -1,0 +1,2800 @@
+{
+ "source": "https://wynncraft.wiki.gg/wiki/Caves und Einzelseiten (Stand 2026-12-08)",
+ "rows": [
+  {
+   "name": "Grook's Nest",
+   "at": [
+    -1300,
+    50,
+    -1569
+   ],
+   "grind": false,
+   "level": 1,
+   "length": "short",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Pigman Barbeque",
+   "at": [
+    -622,
+    70,
+    -1572
+   ],
+   "grind": false,
+   "level": 1,
+   "length": "short",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Ancestor Grotto",
+   "at": [
+    -628,
+    49,
+    -1953
+   ],
+   "grind": false,
+   "level": 2,
+   "length": "short",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Spider Mother Grove",
+   "at": [
+    -312,
+    78,
+    -1553
+   ],
+   "grind": false,
+   "level": 4,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Tidepool Terrace",
+   "at": [
+    -512,
+    36,
+    -2015
+   ],
+   "grind": false,
+   "level": 4,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Fungas Log",
+   "at": [
+    -147,
+    78,
+    -1682
+   ],
+   "grind": false,
+   "level": 5,
+   "length": "short",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Derelict Mine",
+   "at": [
+    -627,
+    73,
+    -1760
+   ],
+   "grind": false,
+   "level": 6,
+   "length": "short",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Crypt Excavation",
+   "at": [
+    -32,
+    70,
+    -1432
+   ],
+   "grind": false,
+   "level": 6,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Crab Fighters",
+   "at": [
+    -799,
+    40,
+    -1965
+   ],
+   "grind": false,
+   "level": 6,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Roots of Infestation",
+   "at": [
+    -209,
+    71,
+    -1570
+   ],
+   "grind": false,
+   "level": 7,
+   "length": "short",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Old Growth Rot",
+   "at": [
+    -265,
+    74,
+    -1529
+   ],
+   "grind": false,
+   "level": 7,
+   "length": "short",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Fire & Water",
+   "at": [
+    -524,
+    63,
+    -1711
+   ],
+   "grind": false,
+   "level": 7,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Hex Keep Gateway",
+   "at": [
+    -288,
+    69,
+    -1639
+   ],
+   "grind": false,
+   "level": 7,
+   "length": "medium",
+   "difficulty": "hard",
+   "more": [
+    288,
+    69,
+    -1639
+   ]
+  },
+  {
+   "name": "Corrupted Passageway",
+   "at": [
+    -497,
+    69,
+    -1630
+   ],
+   "grind": false,
+   "level": 9,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Detlas Salt Mine",
+   "at": [
+    21,
+    64,
+    -1767
+   ],
+   "grind": false,
+   "level": 10,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Raging Tower",
+   "at": [
+    144,
+    71,
+    -1680
+   ],
+   "grind": false,
+   "level": 10,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Winery Infestation",
+   "at": [
+    282,
+    71,
+    -1392
+   ],
+   "grind": false,
+   "level": 11,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Hill Hovel",
+   "at": [
+    241,
+    71,
+    -1559
+   ],
+   "grind": false,
+   "level": 11,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Spore Spiral",
+   "at": [
+    672,
+    72,
+    -1616
+   ],
+   "grind": false,
+   "level": 12,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Mossy Grotto",
+   "at": [
+    -449,
+    67,
+    -1394
+   ],
+   "grind": false,
+   "level": 16,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Willow Crypt",
+   "at": [
+    591,
+    81,
+    -1866
+   ],
+   "grind": false,
+   "level": 16,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Cave Springs",
+   "at": [
+    310,
+    59,
+    -1851
+   ],
+   "grind": false,
+   "level": 17,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Pirate Hold",
+   "at": [
+    489,
+    39,
+    -2067
+   ],
+   "grind": false,
+   "level": 18,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Sunken Ship",
+   "at": [
+    215,
+    34,
+    -2410
+   ],
+   "grind": false,
+   "level": 18,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Captain's Quarters",
+   "at": [
+    561,
+    38,
+    -2085
+   ],
+   "grind": false,
+   "level": 19,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Lovers' Cavern",
+   "at": [
+    394,
+    44,
+    -1990
+   ],
+   "grind": false,
+   "level": 20,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Muddy Cavern",
+   "at": [
+    108,
+    50,
+    -1924
+   ],
+   "grind": false,
+   "level": 20,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Lower Abandoned Mines",
+   "at": [
+    769,
+    27,
+    -1280
+   ],
+   "grind": false,
+   "level": 22,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Corrupt Time Warp",
+   "at": [
+    -332,
+    68,
+    -1301
+   ],
+   "grind": false,
+   "level": 22,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "The Sacrificial Altar",
+   "at": [
+    -298,
+    38,
+    -969
+   ],
+   "grind": false,
+   "level": 22,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Vortex Complex",
+   "at": [
+    -182,
+    71,
+    -1210
+   ],
+   "grind": false,
+   "level": 22,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Boar Burrow",
+   "at": [
+    -227,
+    56,
+    -2097
+   ],
+   "grind": false,
+   "level": 23,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Lake Pit",
+   "at": [
+    477,
+    68,
+    -1226
+   ],
+   "grind": false,
+   "level": 24,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Termite Mounds",
+   "at": [
+    727,
+    76,
+    -1707
+   ],
+   "grind": false,
+   "level": 24,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Dead Man's Dugout",
+   "at": [
+    853,
+    37,
+    -2448
+   ],
+   "grind": false,
+   "level": 25,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Time Valley Aquifer",
+   "at": [
+    -337,
+    74,
+    -1167
+   ],
+   "grind": false,
+   "level": 26,
+   "length": "medium",
+   "difficulty": "easy",
+   "more": [
+    -377,
+    74,
+    -1167
+   ]
+  },
+  {
+   "name": "The Alcazar",
+   "at": [
+    -499,
+    76,
+    -1024
+   ],
+   "grind": false,
+   "level": 27,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Lush Grotto",
+   "at": [
+    719,
+    36,
+    -2853
+   ],
+   "grind": false,
+   "level": 28,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Corruption Mines",
+   "at": [
+    170,
+    70,
+    -1187
+   ],
+   "grind": false,
+   "level": 28,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Treasure Tomb",
+   "at": [
+    1030,
+    68,
+    -2169
+   ],
+   "grind": false,
+   "level": 30,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Troll Tower",
+   "at": [
+    1106,
+    85,
+    -2870
+   ],
+   "grind": false,
+   "level": 30,
+   "length": "long",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Dust Bowl",
+   "at": [
+    1003,
+    73,
+    -1704
+   ],
+   "grind": false,
+   "level": 30,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Crystal Caverns",
+   "at": [
+    1120,
+    75,
+    -2177
+   ],
+   "grind": false,
+   "level": 30,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Lion's Lair",
+   "at": [
+    768,
+    93,
+    -2211
+   ],
+   "grind": false,
+   "level": 30,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Blazing Oasis",
+   "at": [
+    924,
+    75,
+    -1348
+   ],
+   "grind": false,
+   "level": 30,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Wave Cult Temple",
+   "at": [
+    -251,
+    36,
+    -2725
+   ],
+   "grind": false,
+   "level": 32,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Fallen Passage",
+   "at": [
+    1301,
+    86,
+    -2144
+   ],
+   "grind": false,
+   "level": 32,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Quicksand Carvers' Den",
+   "at": [
+    974,
+    64,
+    -2109
+   ],
+   "grind": false,
+   "level": 34,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Shadow Spears Refuge",
+   "at": [
+    1339,
+    33,
+    -1552
+   ],
+   "grind": false,
+   "level": 35,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Emerald Knives Hideout",
+   "at": [
+    1338,
+    79,
+    -1705
+   ],
+   "grind": false,
+   "level": 35,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Sundial Sanctum",
+   "at": [
+    1062,
+    73,
+    -1726
+   ],
+   "grind": false,
+   "level": 35,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Half Moon Island",
+   "at": [
+    1085,
+    37,
+    -2566
+   ],
+   "grind": false,
+   "level": 37,
+   "length": "long",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Gator Range",
+   "at": [
+    1306,
+    31,
+    -1452
+   ],
+   "grind": false,
+   "level": 37,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Gold Rush",
+   "at": [
+    924,
+    75,
+    -1348
+   ],
+   "grind": false,
+   "level": 38,
+   "length": "medium",
+   "difficulty": "easy",
+   "more": [
+    1440,
+    33,
+    -1369
+   ]
+  },
+  {
+   "name": "Crystalline Polynya",
+   "at": [
+    1203,
+    36,
+    -2937
+   ],
+   "grind": false,
+   "level": 39,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Ice Doors",
+   "at": [
+    -118,
+    70,
+    -923
+   ],
+   "grind": false,
+   "level": 41,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Wolf Den",
+   "at": [
+    175,
+    72,
+    -715
+   ],
+   "grind": false,
+   "level": 43,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Raiders' Hideout",
+   "at": [
+    -252,
+    34,
+    -291
+   ],
+   "grind": false,
+   "level": 44,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Holehold Orc Camp",
+   "at": [
+    -1767,
+    48,
+    -4778
+   ],
+   "grind": false,
+   "level": 45,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Shineridge Orc Camp",
+   "at": [
+    -1621,
+    47,
+    -4664
+   ],
+   "grind": false,
+   "level": 45,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Submerged Coal Mine",
+   "at": [
+    -120,
+    30,
+    -294
+   ],
+   "grind": false,
+   "level": 45,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Raging Survivor",
+   "at": [
+    -287,
+    26,
+    -555
+   ],
+   "grind": false,
+   "level": 45,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Headless Hollow",
+   "at": [
+    -22,
+    76,
+    -297
+   ],
+   "grind": false,
+   "level": 45,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Sol Hive",
+   "at": [
+    -2203,
+    93,
+    -4929
+   ],
+   "grind": false,
+   "level": 46,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Breaking Ice",
+   "at": [
+    -134,
+    73,
+    -797
+   ],
+   "grind": false,
+   "level": 46,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Secret Mine",
+   "at": [
+    -1490,
+    48,
+    -4990
+   ],
+   "grind": false,
+   "level": 46,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Swamp Hill",
+   "at": [
+    -2059,
+    58,
+    -5241
+   ],
+   "grind": false,
+   "level": 50,
+   "length": "short",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Toads in a Hole",
+   "at": [
+    -1756,
+    57,
+    -5133
+   ],
+   "grind": false,
+   "level": 50,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Trunk Garrison",
+   "at": [
+    -560,
+    79,
+    -959
+   ],
+   "grind": false,
+   "level": 51,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Maddening Mud",
+   "at": [
+    -1544,
+    48,
+    -5337
+   ],
+   "grind": false,
+   "level": 53,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Carnadile Den",
+   "at": [
+    -725,
+    46,
+    -798
+   ],
+   "grind": false,
+   "level": 53,
+   "length": "medium",
+   "difficulty": "medium",
+   "more": [
+    -725,
+    64,
+    -731
+   ]
+  },
+  {
+   "name": "Thunder Grub Nest",
+   "at": [
+    -618,
+    62,
+    -728
+   ],
+   "grind": false,
+   "level": 53,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Jungle Horrors",
+   "at": [
+    -609,
+    108,
+    -579
+   ],
+   "grind": false,
+   "level": 54,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Rotten Altar",
+   "at": [
+    -570,
+    68,
+    -612
+   ],
+   "grind": false,
+   "level": 54,
+   "length": "medium",
+   "difficulty": "medium",
+   "more": [
+    -570,
+    68,
+    -512
+   ]
+  },
+  {
+   "name": "Lily Pad Parkour",
+   "at": [
+    -1834,
+    57,
+    -5172
+   ],
+   "grind": false,
+   "level": 55,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Sink Hole",
+   "at": [
+    -1512,
+    50,
+    -5246
+   ],
+   "grind": false,
+   "level": 55,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Skien's Prison Block",
+   "at": [
+    405,
+    9,
+    -3468
+   ],
+   "grind": false,
+   "level": 55,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Sewer Herps",
+   "at": [
+    -1983,
+    65,
+    -5234
+   ],
+   "grind": false,
+   "level": 57,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Fire Swamp",
+   "at": [
+    -2098,
+    59,
+    -6117
+   ],
+   "grind": false,
+   "level": 57,
+   "length": "long",
+   "difficulty": "hard",
+   "more": [
+    -2098,
+    60,
+    -5117
+   ]
+  },
+  {
+   "name": "Volcanus Pit",
+   "at": [
+    -830,
+    40,
+    -3794
+   ],
+   "grind": false,
+   "level": 58,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Naga Dugout",
+   "at": [
+    -2025,
+    59,
+    -5081
+   ],
+   "grind": false,
+   "level": 58,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Subterranean Mire",
+   "at": [
+    -809,
+    23,
+    -448
+   ],
+   "grind": false,
+   "level": 60,
+   "length": "short",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Jade Well",
+   "at": [
+    -799,
+    43,
+    -608
+   ],
+   "grind": false,
+   "level": 60,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Bird Sanctuary",
+   "at": [
+    -928,
+    30,
+    -610
+   ],
+   "grind": false,
+   "level": 60,
+   "length": "medium",
+   "difficulty": "hard",
+   "more": [
+    -928,
+    30,
+    -410
+   ]
+  },
+  {
+   "name": "Cultists Passage",
+   "at": [
+    -1261,
+    45,
+    -4460
+   ],
+   "grind": false,
+   "level": 63,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Fortress Catacombs",
+   "at": [
+    -1336,
+    45,
+    -5079
+   ],
+   "grind": false,
+   "level": 64,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Jungle Fetish Camp",
+   "at": [
+    -698,
+    33,
+    -607
+   ],
+   "grind": false,
+   "level": 64,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Dullahan Gardens",
+   "at": [
+    -1132,
+    82,
+    -5684
+   ],
+   "grind": false,
+   "level": 65,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Elemental Hollow",
+   "at": [
+    -1110,
+    47,
+    -5290
+   ],
+   "grind": false,
+   "level": 66,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Jungle Labyrinth",
+   "at": [
+    -667,
+    59,
+    -926
+   ],
+   "grind": false,
+   "level": 66,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Earth Eaters",
+   "at": [
+    -1388,
+    45,
+    -4981
+   ],
+   "grind": false,
+   "level": 68,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Temple Entrance",
+   "at": [
+    -675,
+    32,
+    -306
+   ],
+   "grind": false,
+   "level": 68,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Nymph Towers",
+   "at": [
+    -1052,
+    46,
+    -4768
+   ],
+   "grind": false,
+   "level": 69,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "The Heartwood",
+   "at": [
+    -625,
+    66,
+    -289
+   ],
+   "grind": false,
+   "level": 69,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Recluse Nest",
+   "at": [
+    -755,
+    46,
+    -4830
+   ],
+   "grind": false,
+   "level": 70,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Shroom Sleeper Dugout",
+   "at": [
+    -551,
+    45,
+    -4689
+   ],
+   "grind": false,
+   "level": 71,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Fallen Salient",
+   "at": [
+    -956,
+    43,
+    -525
+   ],
+   "grind": false,
+   "level": 71,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Bovine Bedrock",
+   "at": [
+    -608,
+    48,
+    -4904
+   ],
+   "grind": false,
+   "level": 71,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Basalt Basin",
+   "at": [
+    -557,
+    31,
+    -460
+   ],
+   "grind": false,
+   "level": 72,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Ledant Hill",
+   "at": [
+    -1222,
+    78,
+    -4856
+   ],
+   "grind": false,
+   "level": 72,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Mesquis Tower",
+   "at": [
+    -785,
+    58,
+    -5036
+   ],
+   "grind": false,
+   "level": 72,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Kander Crypt",
+   "at": [
+    -406,
+    47,
+    -5444
+   ],
+   "grind": false,
+   "level": 72,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Weird Wilds",
+   "at": [
+    -967,
+    65,
+    -4353
+   ],
+   "grind": false,
+   "level": 72,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Mystifying Stump",
+   "at": [
+    -754,
+    53,
+    -5299
+   ],
+   "grind": false,
+   "level": 72,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Flesh Mesh",
+   "at": [
+    -751,
+    38,
+    -5503
+   ],
+   "grind": false,
+   "level": 72,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Raiders' Rockhill",
+   "at": [
+    -111,
+    37,
+    -4621
+   ],
+   "grind": false,
+   "level": 73,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Visceral Remnant",
+   "at": [
+    -997,
+    45,
+    -5559
+   ],
+   "grind": false,
+   "level": 74,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Shock Shrine",
+   "at": [
+    -647,
+    50,
+    -4419
+   ],
+   "grind": false,
+   "level": 75,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Bandit Groundbreaking",
+   "at": [
+    -287,
+    45,
+    -5552
+   ],
+   "grind": false,
+   "level": 75,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Root Slingers' Rut",
+   "at": [
+    -177,
+    34,
+    -4864
+   ],
+   "grind": false,
+   "level": 75,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Weirding Ring",
+   "at": [
+    -498,
+    41,
+    -5293
+   ],
+   "grind": false,
+   "level": 75,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Tree of Light",
+   "at": [
+    -893,
+    54,
+    -6217
+   ],
+   "grind": false,
+   "level": 77,
+   "length": "long",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Burning Bog",
+   "at": [
+    -411,
+    37,
+    -5205
+   ],
+   "grind": false,
+   "level": 79,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Troll Burrows",
+   "at": [
+    858,
+    80,
+    -5198
+   ],
+   "grind": false,
+   "level": 80,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Drone's Retreat",
+   "at": [
+    234,
+    183,
+    -5422
+   ],
+   "grind": false,
+   "level": 80,
+   "length": "medium",
+   "difficulty": "medium",
+   "more": [
+    234,
+    123,
+    -5244
+   ]
+  },
+  {
+   "name": "Gorgon Gorge",
+   "at": [
+    715,
+    47,
+    -5495
+   ],
+   "grind": false,
+   "level": 80,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Voltaic Crag",
+   "at": [
+    630,
+    44,
+    -4945
+   ],
+   "grind": false,
+   "level": 81,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Cave of the Seasons",
+   "at": [
+    -864,
+    51,
+    -6131
+   ],
+   "grind": false,
+   "level": 82,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Cyclonic Spirit Trap",
+   "at": [
+    600,
+    38,
+    -5266
+   ],
+   "grind": false,
+   "level": 83,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Deserter's Camp",
+   "at": [
+    499,
+    79,
+    -5299
+   ],
+   "grind": false,
+   "level": 85,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Seismic Bore Hole",
+   "at": [
+    635,
+    54,
+    -4716
+   ],
+   "grind": false,
+   "level": 85,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Guardians Cove",
+   "at": [
+    129,
+    45,
+    -5565
+   ],
+   "grind": false,
+   "level": 85,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Rocky Peril",
+   "at": [
+    330,
+    67,
+    -4916
+   ],
+   "grind": false,
+   "level": 85,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Watery Waterfall",
+   "at": [
+    536,
+    30,
+    -5363
+   ],
+   "grind": false,
+   "level": 85,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Broodmother's Bestiary",
+   "at": [
+    645,
+    91,
+    -5328
+   ],
+   "grind": false,
+   "level": 85,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Demolition Derby",
+   "at": [
+    590,
+    29,
+    -4625
+   ],
+   "grind": false,
+   "level": 85,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Blaze Springs",
+   "at": [
+    830,
+    45,
+    -5350
+   ],
+   "grind": false,
+   "level": 85,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Abyssal Shine",
+   "at": [
+    605,
+    27,
+    -5072
+   ],
+   "grind": false,
+   "level": 87,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Burning Delve",
+   "at": [
+    346,
+    34,
+    -4606
+   ],
+   "grind": false,
+   "level": 87,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Cyclopes' Shrine",
+   "at": [
+    51,
+    46,
+    -4456
+   ],
+   "grind": false,
+   "level": 88,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Runaway Fleris Cranny",
+   "at": [
+    323,
+    68,
+    -4633
+   ],
+   "grind": false,
+   "level": 88,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Plasmatic Gouge",
+   "at": [
+    411,
+    40,
+    -5166
+   ],
+   "grind": false,
+   "level": 89,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Chiseler's Cavern",
+   "at": [
+    622,
+    31,
+    -4695
+   ],
+   "grind": false,
+   "level": 89,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Nest & Bones",
+   "at": [
+    1467,
+    46,
+    -5559
+   ],
+   "grind": false,
+   "level": 90,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "The Warehouse",
+   "at": [
+    -1847,
+    41,
+    -2641
+   ],
+   "grind": false,
+   "level": 90,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Corkus Quarry",
+   "at": [
+    -1365,
+    93,
+    -2736
+   ],
+   "grind": false,
+   "level": 90,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Pirate Sloop",
+   "at": [
+    -1341,
+    35,
+    -2229
+   ],
+   "grind": false,
+   "level": 90,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Pirate Lattice",
+   "at": [
+    -1394,
+    66,
+    -2393
+   ],
+   "grind": false,
+   "level": 90,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Builder-Bot Central",
+   "at": [
+    -1674,
+    52,
+    -3060
+   ],
+   "grind": false,
+   "level": 90,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Junk Pit",
+   "at": [
+    -1782,
+    64,
+    -2569
+   ],
+   "grind": false,
+   "level": 90,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Geodesic",
+   "at": [
+    -1369,
+    121,
+    -3060
+   ],
+   "grind": false,
+   "level": 90,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Shadow Altar",
+   "at": [
+    1271,
+    95,
+    -5427
+   ],
+   "grind": false,
+   "level": 92,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Azer Athenaeum",
+   "at": [
+    1511,
+    48,
+    -5176
+   ],
+   "grind": false,
+   "level": 92,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Scarred Ingress",
+   "at": [
+    1264,
+    148,
+    -4647
+   ],
+   "grind": false,
+   "level": 93,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Dragon Delta",
+   "at": [
+    1259,
+    47,
+    -5343
+   ],
+   "grind": false,
+   "level": 93,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Cryovern Covert",
+   "at": [
+    1526,
+    67,
+    -5427
+   ],
+   "grind": false,
+   "level": 94,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Scorched Earth",
+   "at": [
+    1603,
+    154,
+    -5069
+   ],
+   "grind": false,
+   "level": 94,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Azurite Island",
+   "at": [
+    953,
+    148,
+    -4761
+   ],
+   "grind": false,
+   "level": 94,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Forgotten Excavation",
+   "at": [
+    987,
+    67,
+    -4977
+   ],
+   "grind": false,
+   "level": 95,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Lamprophis Lair",
+   "at": [
+    1054,
+    46,
+    -4961
+   ],
+   "grind": false,
+   "level": 95,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Sky Shroom",
+   "at": [
+    1199,
+    108,
+    -4289
+   ],
+   "grind": false,
+   "level": 95,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Steamworks",
+   "at": [
+    -1471,
+    63,
+    -2376
+   ],
+   "grind": false,
+   "level": 95,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "The Donjon",
+   "at": [
+    900,
+    97,
+    -4408
+   ],
+   "grind": false,
+   "level": 95,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Dragonkin Nest",
+   "at": [
+    1464,
+    172,
+    -5529
+   ],
+   "grind": false,
+   "level": 95,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Cave of Doom",
+   "at": [
+    1405,
+    28,
+    -5067
+   ],
+   "grind": false,
+   "level": 95,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Mycolite Mountain",
+   "at": [
+    1015,
+    103,
+    -4358
+   ],
+   "grind": false,
+   "level": 96,
+   "length": "long",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Overgrown Rubble",
+   "at": [
+    742,
+    87,
+    -4890
+   ],
+   "grind": false,
+   "level": 96,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Windwalker Temple",
+   "at": [
+    1358,
+    121,
+    -4745
+   ],
+   "grind": false,
+   "level": 96,
+   "length": "short",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Ovine Spire",
+   "at": [
+    778,
+    81,
+    -4721
+   ],
+   "grind": false,
+   "level": 96,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Angel Falls",
+   "at": [
+    1026,
+    109,
+    -4697
+   ],
+   "grind": false,
+   "level": 97,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Avos Animation Totem",
+   "at": [
+    -1759,
+    37,
+    -2450
+   ],
+   "grind": false,
+   "level": 98,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Aquaculture Aquifer",
+   "at": [
+    -1930,
+    83,
+    -3325
+   ],
+   "grind": false,
+   "level": 100,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Uncovered Excavation",
+   "at": [
+    669,
+    85,
+    -606
+   ],
+   "grind": false,
+   "level": 100,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Irtitack Infestation",
+   "at": [
+    496,
+    89,
+    -483
+   ],
+   "grind": false,
+   "level": 100,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Interconnected Incomprehensibility",
+   "at": [
+    598,
+    93,
+    -295
+   ],
+   "grind": false,
+   "level": 100,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Eyeball Gauntlet",
+   "at": [
+    1088,
+    137,
+    -345
+   ],
+   "grind": false,
+   "level": 100,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "The Gwanari",
+   "at": [
+    983,
+    75,
+    -470
+   ],
+   "grind": false,
+   "level": 100,
+   "length": "medium",
+   "difficulty": "easy"
+  },
+  {
+   "name": "Spiteful Crossing",
+   "at": [
+    854,
+    81,
+    -668
+   ],
+   "grind": false,
+   "level": 100,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Statue Opening",
+   "at": [
+    826,
+    79,
+    -429
+   ],
+   "grind": false,
+   "level": 100,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "The Place Condensed",
+   "at": [
+    1038,
+    84,
+    -692
+   ],
+   "grind": false,
+   "level": 100,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Haze Cave",
+   "at": [
+    948,
+    93,
+    -1049
+   ],
+   "grind": false,
+   "level": 100,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Loot Symposium",
+   "at": [
+    775,
+    153,
+    -950
+   ],
+   "grind": false,
+   "level": 100,
+   "length": "long",
+   "difficulty": "medium",
+   "more": [
+    775,
+    153,
+    -190
+   ]
+  },
+  {
+   "name": "The Place Coalesced",
+   "at": [
+    879,
+    79,
+    -803
+   ],
+   "grind": false,
+   "level": 100,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Caged Creatures",
+   "at": [
+    1134,
+    135,
+    -1121
+   ],
+   "grind": false,
+   "level": 100,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "The Lantern Keeper's Abode",
+   "at": [
+    1285,
+    103,
+    -1060
+   ],
+   "grind": false,
+   "level": 100,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "The Place Conglomerated",
+   "at": [
+    1313,
+    144,
+    -1048
+   ],
+   "grind": false,
+   "level": 100,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Blind Burrow",
+   "at": [
+    1393,
+    163,
+    -1055
+   ],
+   "grind": false,
+   "level": 100,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Ancient Arthropods",
+   "at": [
+    -2058,
+    25,
+    -1479
+   ],
+   "grind": false,
+   "level": 104,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Electrifying Outpost",
+   "at": [
+    -1916,
+    25,
+    -1198
+   ],
+   "grind": false,
+   "level": 104,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Siltswimmer Den",
+   "at": [
+    -2212,
+    31,
+    -1381
+   ],
+   "grind": false,
+   "level": 105,
+   "length": "short",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Auburn Lumbermill",
+   "at": [
+    -1836,
+    11,
+    -1035
+   ],
+   "grind": false,
+   "level": 107,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Water Tower",
+   "at": [
+    -2121,
+    61,
+    -802
+   ],
+   "grind": false,
+   "level": 109,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Abandoned Steelworks",
+   "at": [
+    -1832,
+    33,
+    -794
+   ],
+   "grind": false,
+   "level": 110,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "The Flush",
+   "at": [
+    -1754,
+    20,
+    -490
+   ],
+   "grind": false,
+   "level": 110,
+   "length": "medium",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Weapons Factory",
+   "at": [
+    -2187,
+    36,
+    -751
+   ],
+   "grind": false,
+   "level": 111,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Freight Interchange",
+   "at": [
+    -1651,
+    30,
+    -515
+   ],
+   "grind": false,
+   "level": 112,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Nesting Place",
+   "at": [
+    -1542,
+    55,
+    -551
+   ],
+   "grind": false,
+   "level": 113,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Entozoon Takeover",
+   "at": [
+    -1186,
+    49,
+    -640
+   ],
+   "grind": false,
+   "level": 114,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Citadel Catacombs",
+   "at": [
+    -1505,
+    80,
+    -733
+   ],
+   "grind": false,
+   "level": 115,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Tericen Stables",
+   "at": [
+    -1159,
+    70,
+    -1014
+   ],
+   "grind": false,
+   "level": 116,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Saltpetre Mine",
+   "at": [
+    -1288,
+    86,
+    -1319
+   ],
+   "grind": false,
+   "level": 117,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "Estalis Gallery",
+   "at": [
+    -1323,
+    82,
+    -912
+   ],
+   "grind": false,
+   "level": 117,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Krisa Manor",
+   "at": [
+    -1366,
+    108,
+    -1019
+   ],
+   "grind": false,
+   "level": 118,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Liftal Castle",
+   "at": [
+    -1443,
+    108,
+    -1037
+   ],
+   "grind": false,
+   "level": 119,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Glacier Tunnels",
+   "at": [
+    -1020,
+    125,
+    -1335
+   ],
+   "grind": false,
+   "level": 119,
+   "length": "long",
+   "difficulty": "medium"
+  },
+  {
+   "name": "The Barracks",
+   "at": [
+    -1641,
+    151,
+    -964
+   ],
+   "grind": false,
+   "level": 119,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Theatre Royal",
+   "at": [
+    -1763,
+    136,
+    -798
+   ],
+   "grind": false,
+   "level": 119,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Aelumia Metalmill",
+   "at": [
+    -1500,
+    131,
+    -808
+   ],
+   "grind": false,
+   "level": 119,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Aelumia Weaveworks",
+   "at": [
+    -1523,
+    132,
+    -737
+   ],
+   "grind": false,
+   "level": 119,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Northern Outpost",
+   "at": [
+    -1112,
+    87,
+    -1407
+   ],
+   "grind": false,
+   "level": 120,
+   "length": "long",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Aelumia Chemical Plant",
+   "at": [
+    -1510,
+    133,
+    -753
+   ],
+   "grind": false,
+   "level": 120,
+   "length": "medium",
+   "difficulty": "hard"
+  },
+  {
+   "name": "Mage Remains Cave",
+   "at": [
+    -945,
+    71,
+    -1785
+   ],
+   "grind": false,
+   "level": 0,
+   "length": "",
+   "difficulty": ""
+  },
+  {
+   "name": "Zombie Tree",
+   "at": [
+    -355,
+    64,
+    -1413
+   ],
+   "grind": false,
+   "level": 0,
+   "length": "",
+   "difficulty": ""
+  },
+  {
+   "name": "Ragni Raider Cave",
+   "at": [
+    -790,
+    70,
+    -1400
+   ],
+   "grind": false,
+   "level": 0,
+   "length": "",
+   "difficulty": ""
+  },
+  {
+   "name": "Chronoshade Temple",
+   "at": [
+    -370,
+    65,
+    -1370
+   ],
+   "grind": false,
+   "level": 0,
+   "length": "",
+   "difficulty": ""
+  },
+  {
+   "name": "Mushroom Plain",
+   "at": [
+    630,
+    38,
+    -2260
+   ],
+   "grind": true
+  },
+  {
+   "name": "Ravine Chasm Cave",
+   "at": [
+    -685,
+    92,
+    -1380
+   ],
+   "grind": false,
+   "level": 0,
+   "length": "",
+   "difficulty": ""
+  },
+  {
+   "name": "Windmill Ruins",
+   "at": [
+    480,
+    75,
+    -1860
+   ],
+   "grind": true
+  },
+  {
+   "name": "Skittering Cave",
+   "at": [
+    -175,
+    66,
+    -2070
+   ],
+   "grind": false,
+   "level": 0,
+   "length": "",
+   "difficulty": ""
+  },
+  {
+   "name": "Blackstring Clearing",
+   "at": [
+    -175,
+    66,
+    -2070
+   ],
+   "grind": true
+  },
+  {
+   "name": "Saint's Row Graveyard",
+   "at": [
+    300,
+    42,
+    -2075
+   ],
+   "grind": true
+  },
+  {
+   "name": "Haunted Pirate Landing",
+   "at": [
+    630,
+    38,
+    -2260
+   ],
+   "grind": false,
+   "level": 0,
+   "length": "",
+   "difficulty": ""
+  },
+  {
+   "name": "Little Wood Clearing",
+   "at": [
+    -610,
+    105,
+    -1180
+   ],
+   "grind": true
+  },
+  {
+   "name": "Gooey Slime Cave Offshoot",
+   "at": [
+    1110,
+    42,
+    -1935
+   ],
+   "grind": false,
+   "level": 0,
+   "length": "",
+   "difficulty": ""
+  },
+  {
+   "name": "Cursed Pyramid",
+   "at": [
+    1300,
+    78,
+    -2000
+   ],
+   "grind": true
+  },
+  {
+   "name": "Jackpot Mine",
+   "at": [
+    1500,
+    130,
+    -1425
+   ],
+   "grind": false,
+   "level": 0,
+   "length": "",
+   "difficulty": ""
+  },
+  {
+   "name": "Llevigar Spider Cave",
+   "at": [
+    -2150,
+    55,
+    -4720
+   ],
+   "grind": true
+  },
+  {
+   "name": "Ore Sprite Cave",
+   "at": [
+    -1765,
+    56,
+    -4509
+   ],
+   "grind": false,
+   "level": 0,
+   "length": "",
+   "difficulty": ""
+  },
+  {
+   "name": "Frosted Relic Cave",
+   "at": [
+    -355,
+    23,
+    -290
+   ],
+   "grind": true
+  },
+  {
+   "name": "Bob's Tomb Antechamber",
+   "at": [
+    250,
+    75,
+    -760
+   ],
+   "grind": true
+  },
+  {
+   "name": "Pyrocobalt Crater",
+   "at": [
+    -845,
+    50,
+    -3635
+   ],
+   "grind": true
+  },
+  {
+   "name": "Reawakened Temple",
+   "at": [
+    -705,
+    13,
+    -275
+   ],
+   "grind": true
+  },
+  {
+   "name": "Herb Cave",
+   "at": [
+    -500,
+    70,
+    -810
+   ],
+   "grind": true
+  },
+  {
+   "name": "Dullahan Gardens Courtyard",
+   "at": [
+    -1180,
+    65,
+    -5660
+   ],
+   "grind": true
+  },
+  {
+   "name": "Defiled Envoy Cave",
+   "at": [
+    -575,
+    26,
+    -590
+   ],
+   "grind": true
+  },
+  {
+   "name": "Storm Myconid Cave",
+   "at": [
+    -720,
+    10,
+    -4640
+   ],
+   "grind": true
+  },
+  {
+   "name": "Waterfall Cave",
+   "at": [
+    -100,
+    37,
+    -4591
+   ],
+   "grind": true
+  },
+  {
+   "name": "Canyon Bandit Fort",
+   "at": [
+    225,
+    79,
+    -5040
+   ],
+   "grind": true
+  },
+  {
+   "name": "Mirror Cave",
+   "at": [
+    1315,
+    100,
+    -4295
+   ],
+   "grind": true
+  },
+  {
+   "name": "Frozen Fort",
+   "at": [
+    1560,
+    190,
+    -4585
+   ],
+   "grind": true
+  },
+  {
+   "name": "Corkus Scrapyard",
+   "at": [
+    -1435,
+    72,
+    -2520
+   ],
+   "grind": true
+  },
+  {
+   "name": "Witness Church",
+   "at": [
+    1030,
+    112,
+    -390
+   ],
+   "grind": true
+  },
+  {
+   "name": "Orc Cove",
+   "at": [
+    -1827,
+    53,
+    -4899
+   ],
+   "grind": false
+  },
+  {
+   "name": "Natural Sanctuary",
+   "at": [
+    292,
+    25,
+    -4554
+   ],
+   "grind": false,
+   "level": 0
+  },
+  {
+   "name": "Tributary Waterfall",
+   "at": [
+    536,
+    30,
+    -5363
+   ],
+   "grind": false,
+   "level": 0
+  }
+ ]
+}

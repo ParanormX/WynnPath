@@ -1,0 +1,1043 @@
+You wear a crafted or unknown item. I do not know its requirements, so I leave your skill points alone.
+Your skill points are not enough to wear all of this gear.
+No ability to unlock right now: no free ability points for this build.
+Level {}: your new points for §e{}§f are ready. Open your inventory and click §aAuto-skill§f.
+Setting your tree automatically costs 3 Ability Shards, you carry {}. Free by hand: open the tree and click §a{}§f.
+Unlocked, but not part of this build: {}. They stay unlocked.
+If points are already spent, the tree is reset and rebuilt. That uses §e3 Ability Shards§f. Free by hand: §a{}§f.
+Click again within a minute to go on.
+The tree was not changed: you need 3 Ability Shards in your inventory.
+The tree was not changed: a quest for the Ability Shards is still missing.
+Ability tree is set.
+Pick a build first.
+now
+starts in 
+Bank overview
+Search all pages
+Change item size
+Hide the overview
+What the overview shows
+Hide empty pages
+Hide pages never opened
+Search without the open page
+Page 
+Not on any remembered page.
+All pages are hidden.
+This page is open right now.
+Not opened yet.
+seen 
+Click: rename
+Open this page once.
+Name, Enter
+Pages seen: 
+Slots used: 
+Take and store items only in the open page (green). Turn pages yourself.
+Hits: 
+p. 
+Crafter bags
+Shopping list
+Click: search all pages
+The clipboard is empty.
+Only a link was copied. Copy the item list instead (on the build page: copy for sharing), then click again.
+No weapon found, so the class is unclear.
+Build imported: {} items
+, unknown: 
+Your name
+Message copied.
+Search
+Collection
+Aspects
+Back
+ aspects owned
+ tiers reached
+No own aspects known. Open your aspect menu once and page through it; Wynntils remembers the tiers.
+not owned
+maxed
+tier 
+next tier needs 
+Tier 
+Nothing found.
+Stars are your own rating (click the same star again to remove it). They also show in the tooltip of an aspect.
+Yours: tier 
+New for your collection
+Open your tome menu once to see what you wear. Bank and bookshelf count once their pages were open.
+worn
+ active
+again in 
+Hunted mode: others can attack you outside towns
+Hold the item in your hand first.
+Item data
+WynnPath: tomes are now included.
+Equipped
+Weapon of another class
+Put your weapon in the hotbar to compare
+Needs too many skill points with your gear
+From level {} (skill points)
+Needs level {}
+Crafted: base values not included
+ (last held)
+Str,Dex,Int,Def,Agi
+Only after reskilling: 
+Health
+For {}: better in 
+and 
+ more
+Made for: 
+Gains most: 
+ does not fit this profession
+ needs a recipe of level 
+No duration left with these ingredients
+No durability left with these ingredients
+Damage 
+ to 
+Heals 
+Health 
+Defence
+Duration 
+Charges 
+Durability 
+Powder slots: 
+Neutral
+Name of this recipe
+e.g. mana regen > 0
+Result
+Ingredients
+My recipes
+Save
+Paste
+Copy
+Empty
+Copied.
+Saved: My recipes
+No recipe in the clipboard.
+The game rolls the attack speed. Faster weapons gain more from powder.
+The game rolls the attack speed. Damage per second stays the same.
++ ingredient
+Click, then choose an ingredient on the right.
+Strength in this place: 
+To the shopping list
+Added to the shopping list.
+Click: material tier 1 to 3
+You have: 
+Powder counts half as an ingredient; its effect is on the left. Rounding can be off by 1, and the places next to it do not change it here (not confirmed).
+Without ingredients the item has no stats. Click one of the six places on the left.
+Point at a value to see how likely each roll is. Below half durability the values shrink.
+On average 
+Powder
+ found
+place 
+Nothing saved yet. Save keeps the recipe here, and gear also shows up in the build editor.
+Delete (hold Shift)
+Hold Shift to delete.
+Profession XP bombs and XP weekends multiply the XP. Choose the total factor.
+Half materials: yes
+Half materials: no
+A profession speed bomb halves the materials per craft.
+E each
+Price of one material in emeralds, for the total cost.
+Click: show this recipe
+Crafts: 
+Cost: 
+Your last craft gave 
+Base XP from the official recipe data. Ingredients and a small random part change it in game.
+Main attack
+per arrow
+{} needs level {}
+Tree uses {} of {} ability points
+More aspects than slots at this level
+This gear cannot be worn together: a skill would need more than 100 points.
+Needs {} skill points, you have {}
+{}: {} points missing
+{} of {} skill points used
+Lots of health and defence: survives bosses and holds the front.
+Heals and protects the group (raids, dungeons).
+Mana regeneration and cheap spells: cast without a break.
+Strong normal attacks, few spells. Easy to play.
+Maximum damage, almost no defence.
+Balanced damage and health.
+Damage first, usually with an element.
+Speed and jumps: travel and dodge.
+More XP or loot while grinding.
+Weapon Tome
+Armour Tome
+Guild Tome
+All {} tabs are in use. Close one first.
+Name of this build
+e.g. mana regen > 5, thunder damage
+Save to my builds
+Adds it to the build list, where you can follow it.
+Opens a build from copied text: a WynnPath build or an item list, one item per line.
+Copies this build as text, to share or keep.
+Copies a short code for the chat. Others with WynnPath right-click it to open the build.
+Pick a weapon first.
+The build list needs a normal weapon.
+Saved without the crafted pieces
+Saved: Builds, filter Mine
+No build in the clipboard.
++ My character
+Gear
+Tree
+Points
+Tomes & aspects
+Find items
+Level of this build. Hold Shift for steps of 10.
+My character
+Weapon
+Click to choose
+Powder: 
+ (click: remove)
+Empty powder slot. Click: use the powder chosen below.
+My tree
+Save tree
+Clear
+Click: use this tree. ×: delete it.
+§7Click: take it back
+§aClick: unlock
+ points
+Distribute for me
+total 
+First what your gear needs, then where the attack marked on the right gains most. Click an attack to change the target.
+Set by hand. Hold Shift for steps of 10. ≥ is what your gear needs.
+Click: next tier, then off. Aspects are shown, but not part of the damage numbers.
+ · average roll
+Switch on what is active in the fight. Strength boosts do not add up, the highest counts.
+Adds to your Strength bonus.
+The enemy takes more damage.
+Multiplies the damage.
+Only for: 
+All types
+All rarities
+Up to Lv 
+§8Click: put it into the build
+ · for: 
+Search terms, separated by commas
+§fName, major ID, set or mob
+§fA stat in English: §7mana regen
+§fWith a limit: §7thunder damage > 20, 3rd spell cost < 0
+§fLevel range: §780-100
+§8The list is sorted by the first stat you name.
+Another class: open a new tab for it.
+Added: 
+All professions
+All stars
+Effective health
+Crit chance
+Mana costs
+Damage per hit
+Pick a weapon to see damage.
+Average rolls. Major IDs, aspects and enemy defences are not included.
+Normal: 
+Critical: 
+Average: 
+Per second: 
+Click: distribute skill points for this attack
+My achievements
+Loading …
+Update numbers
+Asks the official Wynncraft API for your own record.
+Press “Update numbers” above.
+You no longer follow a build.
+Guild data is still loading…
+No guild
+held for 
+Defence: 
+Treasury: 
+ per hour
+Attack in 
+Search builds...
+Search item, mob, place...
+Search your storage...
+Guild name or tag...
+Player name...
+e.g. 12 Aeolipile, then Enter
+Search the history
+Hide lines with these words
+Search raid or party member
+Leave out effects with these words
+Search settings...
+Keywords, comma separated
+Paste your key here
+All options
+Prices, design, chat words
+Really all off?
+All off
+Reset
+Both buttons only change what the search shows.
+pathfinder for Wynncraft
+Not on a character
+No bomb on your world
+ · +{} more
+Bomb clock
+Only bombs announced in your own chat.
+My Gear
+Farming
+Settings
+Storage
+Records
+Start
+Map
+Tools
+Weapon: 
+difficulty 
+Click: class overview
+All roles
+No build of this role for this class.
+Click to filter
+No build matches. Change the filter or the search.
+Difficulty
+ builds in WynnPath
+Archetypes
+1 to 3, official ratings
+Damage
+Range
+Speed
+Show {} builds ▶
+Roles for this class
+None for this class: none of its archetypes is built for it.
+Click to show them
+Source: official Wynncraft API (classes and ability trees), 21 Dec 2026. Roles come from what each WynnPath build optimises for.
+Editor
+Build editor
+Choose every item, powder, ability, tome and boost yourself and see the damage at once. Also a look-up for all items and ingredients.
+Paste build
+Copy a build's item list (one item per line, e.g. on a build planner page: copy for sharing), then click here.
+Read on your computer only, nothing is sent.
+Budget
+Luxury
+✖ Stop following
+★ Follow this build
+✖ Remove
+Done
+Rename
+Your aspects and tomes
+✎ Open in editor
+All editor tabs are in use. Close one first.
+How to play
+Points & spells
+Your path
+You now follow §e{}§f. Open your inventory to see what comes next.
+Hover a piece: where it comes from and its price.
+Source: 
+Your spells in this build
+L = left click, R = right click
+Skill points at level 
+The full gear fits a bit later.
+All spells of this class
+Your gear, from level {} on
+Gear by level
+You have everything for your level
+Now
+  (you wear 
+Abilities, in order
+Abilities, continuing from your tree
+Unlocked, but not part of this build:
+Only after a tree reset:
+Join a character to compare your gear.
+Builds that fit what you already have
+{} gear pieces found, {} abilities read
+ (open your ability tree once)
+fit
+Abilities 
+Gear 
+Element style 
+Keep: 
+Get next: 
+Get next
+★ Follow
+Details
+Welcome to WynnPath
+Join a character on Wynncraft. Then this page shows your next build step, a farm spot for your level and your saved comparisons.
+Storage book
+ pages
+Mount feed
+no timer
+trough empty
+left 
+Durability
+Puzzles
+What is new
+Your next step
+You follow no build yet. Pick one that fits your class and level.
+Choose a build
+You have every part for this level.
+ parts missing (red).
+Open build
+Farm tip for you
+No grind spot known for your level.
+ blocks
+✔ Marked
+Set waypoint
+Compare
+Compare up to 3 items: hover an item and press {}.
+Full comparison
+Pinned items
+Press {} over another item to add it.
+For your ability tree: most damage per level range
+Open your ability tree once so I can read it.
+Detected: 
+Calculating… 
+▶ Find best gear per level range
+↻ Recalculate
+Health ≥ 
+Minimum health compared to your gear now. Click to change, then recalculate.
+damage
+  · Health 
+Skill points: 
+Weapon powder: 
+Estimate with the WynnPath formula; mana at least as now.
+Fits my level
+All levels
+Nothing here for your level. Switch to "All levels" or search.
+Level unknown
+ blocks away
+Why farm here
+◎ Mark target
+Remove mark
+Delete
+Waypoint packs
++ Save where I stand
+Avg limit
+Mat.
+Mount feeder
+My mounts and feeding plan
+Time Trials
+Fill the Feeder in your Enclosure, then start the reminder here. WynnPath tells you in chat when the feeder should be empty. It only counts time and touches nothing in the game.
+Average limit: 
+Food: 
+Material
+Food in the feeder: 
+Per food: 
+Total: 
+ (estimated)
+Reminder in: 
+Stop
+▶ Start reminder (feeder just filled)
+Good to know
+Average limit = the 8 stat limits added up, divided by 8, rounded up (saddle tooltip in the Enclosure). Increased Appetite powerups shorten each feeding by 5/10/15 min; that is not counted here. Energy drains while riding; at 0 the mount is a bit slower and cannot level from powerups. Feeding restores Energy. Whether the feeder keeps going while you are offline is not confirmed; WynnPath counts real time. Source: Wynncraft Wiki, Dec 2026.
+Pages remembered: 
+Not found. Open the storage pages once so WynnPath can remember them.
+Where is my item?
+Every bank, block bank, bookshelf and misc bucket page you open is remembered. Search on the left: you see the page an item is on. WynnPath only reads the page you have open; it never clicks or turns pages for you.
+Bank overview next to the open bank
+Look at all pages
+Forget all pages
+Nothing you wear or hold shows durability right now.
+Warn in chat below 
+ON
+OFF
+Player
+Guild
+Top
+◎ Look up
+Me
+Data from the official Wynncraft API. Only the name you type is sent. Players can hide parts of their stats.
+Type a player or guild on the left and press Look up.
+Official Wynncraft API · updates every 10 minutes
+No season found.
+(hidden)
+ (guild raids)
+Corrupted: 
+In browser
+Loading...
+Online
+Offline
+Guild: 
+First join
+Last seen
+Playtime
+hidden
+Total level
+Quests
+Mobs killed
+Chests found
+Dungeons
+Lootruns
+World events
+Wars
+Caves
+Raids one by one
+Guild raids: 
+Dungeons one by one
+Places in the leaderboards
+Characters
+Some details are private.
+Deaths
+Ability tree
+Professions
+Quests done
+Still open
+From the official map and the wiki; very new or removed quests can be wrong here.
+Founded
+Members
+Online now
+Territories
+Contributed XP: 
+In the guild since: 
+Last seen: 
+Click: open the record
+Nobody is online right now.
+Prepare skill points and tree on level up (you still click to apply)
+Price and compare card when hovering items
+Green / red arrows on gear
+Coloured farm areas on the Wynntils map
+Inventory overview on the right side
+Auto: 
+Design (click to preview; Auto follows your level)
+Market prices for every item
+Needs a free read-only key from the WynnVentory database. Create it on their page and paste it below. It is stored only on this PC.
+No key: prices show "not known" unless you saw them yourself.
+The key was rejected. Remove it and paste it again.
+Key saved. Hover any item to get its price.
+Prices you have seen yourself in the trade market: 
+Open key page
+Remove key
+Chat sound
+Sound when someone writes my name
+Also on these words (only chat you receive anyway):
+Bomb clock on screen (bombs on your world)
+Annihilation clock on screen (chat notice and official API)
+Mark legacy items (no longer obtainable, gold corners)
+Classic tooltip (plain text, no symbols)
+Colour-blind mode (blue and orange instead of green and red)
+Worn gear next to the compass menu
+Map keys (M and J) open the WynnPath map
+Mining
+Potion
+Tower EHP 
+Hunted
+(out of sight)
+Drag each block to where you want it. Right-click: back to its old place.
+Reset all
+Price and compare card
+Without its own place it moves out of the way of the tooltip.
+Hold {} to compare with your character.
+Recommended 
+Average offer 
+Median offer 
+Offer for {} looks wrong
+Database
+Seen by you
+Add a price key in Settings
+Price key was rejected
+▲ UPGRADE
+▼ DOWNGRADE
+≈ ABOUT EQUAL
+▲ UPGRADE LATER
+✔ EQUIPPED
+✔ YOUR STRONGEST WEAPON
+– not compared
+For: 
+For (detected): 
+empty slot
+Your character (estimate)
+Judged by: 
+Item change
+Skill points needed
+Goes into a tome slot of your Character Info. Needs level 
+Possible values
+Comes from: 
+Crafting ingredient
+Crafting material
+Can become
+Recipes above level {} (your profession must be that high).
+Adds to the crafted item
+Dropped by: 
+Item level about {}-{}. Extra stats come from the ingredients you add.
+Also: feed your mount ({}) or buy housing blocks.
+Gathered with 
+, level 
+Best spot: 
+ (mark it in the Hub under Farming)
+after the highest level (counted by WynnPath)
+Woodcutting
+Fishing
+Alchemism
+Armouring
+Cooking
+Jeweling
+Scribing
+Tailoring
+Weaponsmithing
+Woodworking
+Adventure journal
+{} XP to level {}
+Up
+Down
+Point at an entry to see details here. Click it to track it.
+You are tracking this
+Left: set waypoint
+Left: stop tracking
+Left: track
+Middle: show on map
+Right: open wiki
+Shift + right: fast travel
+Rewards
+Started
+Can be started
+Still locked
+Completed
+Recommended
+Story quest
+World event
+Secret discovery
+World discovery
+Territorial discovery
+Cave
+Boss altar
+Lootrun camp
+Mount enclosure
+Time trial
+very near
+near
+some way off
+far away
+short
+long
+medium length
+easy
+hard
+medium
+Healing
+Walk speed
+Loot
+Major ID gained – 
+Major ID lost – 
+Major IDs are not part of the verdict
+Skill points 
+{} spell cost
+ pieces
+Loses about {} health per second
+Main attacks cost health
+Very little health: {}
+Slows you down by {}%
+Legacy item: removed from the game, a collector's piece
+Legacy item: can no longer be obtained, think twice before selling
+today 
+Rolled before a change; outside today's range:
+No connection to the Wynncraft API.
+Several matches. Use the exact name or the UUID.
+Unknown entry.
+This player keeps these stats private.
+Not found.
+Too many requests. Try again in a minute.
+The Wynncraft API answered with an error: 
+ spawn points
+WynnPath map
+Farm spots
+Farm areas
+My level
+§aClick: remove waypoint
+§aClick: set waypoint
+Map images are still loading…
+Unnamed cave
+name assumed
+Saved in Wynntils
+Also here:
+§aClick: zoom in
+§aClick: show on the map
+§7You are tracking this
+Cities
+close all
+City list: open a city and click a place to set the waypoint.
+Packs
+Own waypoints in categories, also visible in the world
+§7Click: hide
+§7Click: show
+Guilds
+Guild view
+Who owns which territory, trade routes and attacks
+Map point
+Point
+W A S D or arrows: move · E / Q: up and down · Shift: 10 blocks
+Enter: save · Delete: remove the point at this place · Esc: back
+Really?
+No pack yet. Create one on the left or paste one that somebody shared with you.
+New
+My pack
+No waypoint pack in the clipboard.
+Time Trial starts
+Parkour and mazes
+Waypoint
+Category
+Pack
+Where I stand
+Place in the world
+Copy as text
+Copied. Anyone with WynnPath can paste it.
+Duplicate
+Delete pack
+Empty pack. Stand at a place and add it, or place a point in the world.
+Visible
+Cube
+Distance
+Through walls
+Category: 
+Move
+Target
+Cave entrances from the Wynncraft Wiki
+Maze
+E
+Feeder reminder set: 
+§6Mount: §fyour feeder should be empty now. Refill it at the Enclosure (estimate).
+My mounts
+Values
+Feeding plan
+Breeding
+Food
+No mount seen yet. Take the whistle, flute or ocarina into your inventory or open the Feeder in your Enclosure; WynnPath then reads the values from the tooltip.
+Hide again
+Hidden: 
+Pin
+Show again
+Hide
+Potential 
+average limit 
+energy 
+Current level / limit / maximum
+Click: focus for the plan
+~ The inventory tooltip hides the maximums; these are estimated. Open the Feeder once for the real ones.
+Riding raises the level up to the limit, food raises the limit up to the maximum, breeding raises the maximum. Potential = all eight maximums added up.
+Forget this mount
+Goal: ready to breed
+Goal: all limits full
+Goal: focus stats full
+no
+Goal reached, nothing left to feed.
+No food helps here.
+ feedings, about 
+ of feeding time
+ (goal not reachable)
+Food to the shopping list
+Ride until one stat reaches level 
+The plan always takes the food that gives the most per minute. A good way, but not proven to be the shortest. Time Trials and powerups come on top.
+All
+Tick off today's bonus
+Green: raises a limit you still need. The bonus counts once per mount and day from rank B on. Click marks the start. When the day resets is not documented; the ticks use your own date.
+Needs: 
+Daily bonus: 
+ limit
+No start position known
+ is ready to breed.
+ needs 
+ more limit points (average 20).
+Better wait: 
+ limit points are still free. The foal's potential follows the limits, not the maximums.
+Partners
+No second mount of this kind seen.
+limits together Ø 
+gap 
+The first mount needs an average limit of at least 20 (not rounded). Breeding takes 6 hours and uses up both parents.
+Limit and potential of the foal: average of the parents' limits plus a bonus of unknown size. The parents' maximums do not count.
+So feed both to the maximum first and pair mounts whose limits are close together.
+The current level comes from the better trained parent: training one of the two is enough.
+Colours are mixed at random from both parents.
+Feeding time: 
+Map and waypoints
+Own map on M with a town menu on the left; one click sets a waypoint.
+Waypoint packs: make your own, share them, visible in the world.
+Displays, windows and item marks share one look. Switch it off under Settings, Map.
+Builds and items
+Build editor with damage, powders, abilities, tomes and a short code for the chat.
+Item rolls are rated by what your build needs. Ctrl+C copies the item under the mouse as a picture.
+Raids, professions, mounts
+Crafting calculator, feeding plan for mounts, raid loot, aspect collection.
+Guild and events
+War timers, season calculator, Annihilation bar with sound and estimated next date.
+Around the game
+All storages in one window, chat tools, achievements, two puzzles for waiting times.
+The command /wynnpath opens everything. Switches are in the hub under Settings.
+New in WynnPath 
+Notice
+Keyword, broken item, ending effect
+starting…
+Calculation failed
+Level 
+Click: close overview
+Click: open overview
+Your gear fits best:
+★ Follow this
+You follow no build.
+Browse builds
+Target build (your goal):
+Stop following this build
+✔ Gear complete
+Still missing for it:
+Next from level 
+Your skill points
+Fitted to the gear you wear now.
+✔ Abilities up to date
+Next: 
+Auto-skill
+One click: skill points and ability tree for this build.
+Level
+Damage per second
+Powder slots
+Skill point bonus
+Missions
+Trials
+Next tasks
+Beacons
+Tower
+Green
+Yellow
+Blue
+Purple
+Gray
+Orange
+Red
+Dark gray
+White
+Aqua
+Pink
+Violet
+Crimson
+Rainbow
+ · {} active, next ends in {}
+ · {} left
+Last: 
+Not tradable
+Price: not known (crafted)
+Price: avg 
+Price: from 
+Price: loading...
+Price: not known
+Price: not known (no price key yet)
+Runes
+Numbers
+Close
+Put out every rune. A click switches the rune and its four neighbours.
+New game
+Solved! 
+Moves: 
+best 
+Easy
+Medium
+Hard
+Notes
+Mistakes: 
+Click a field, then type 1 to 9. N: notes. Mistakes: 
+New best time!
+of neutral damage converted
+Armour: 
+As an ingredient, powder has half its usual effect.
+Crafting level 
+Duration
+Charges
+From: 
+strength of ingredients to the left
+strength of ingredients to the right
+strength of ingredients above
+strength of ingredients below
+strength of touching ingredients
+strength of ingredients not touching
+Guild cape until the season ends
+Badge: 
+ emeralds
+ public guild bank slots
+ private guild bank slots
+ guild tomes
+No season rating for this guild.
+Season 
+missing 
+By place at the end: top 200, 25, 15 and 5 give 10% guild XP each for the next season; top 100, 10, 3, 2 and 1 a badge; top 80 and 50 a seasonal badge; top 20 the banner structure; top 1 the crown.
+Earlier seasons
+ territories at the end
+New build
+Blocked by {}
+Needs {} first
+Not connected to your tree yet
+Needs {} abilities of {}
+Not enough ability points at this level
+All aspect slots of this level are in use
+Only one mythic aspect at a time
+The picture could not be made.
+Item copied as a picture.
+Picture saved: 
+Marked: 
+My spot 
+Saved: 
+Boss altar: 
+WynnPath farm spots
+Mount food: 
+limit
+ to all limits
+ to all levels
+ to all maximums
+ energy
+: needs one stat at 
+: nothing left to gain
+ points count
+Ride to level 
+Goal reached
+Ready to breed
+Recipes for level 
+: materials are on the shopping list.
+Places not recognised, no preview.
+without ingredients
+Click: put the materials on the shopping list
+Bank
+Character bank
+Block bank
+Bookshelf
+Misc bucket
+page 
+Inventory
+Puts the text into the chat box. You send it with Enter.
+Share the running bombs?
+Your bomb has ended: 
+Open the shop
+New look unlocked: §e
+Raids
+Trades
+Waiting in the trade market
+Nothing to collect
+finished sales: collect the emeralds
+finished purchases: collect the items
+items sold while you were away
+Read from your chat messages. Opening your trades in the trade market clears the marks. The chat does not name the amount, so there is no sum here.
+History
+Really clear?
+Sold
+Bought
+Next, estimated: about 
+Next date unknown
+Announced dates come from the chat and the official API. The estimate uses the gap between earlier dates (about 3 days 7 hours) and can be wrong.
+Annihilation clock
+Annihilation as a bar at the top
+Sound before: 
+Meeting point: 
+Show on the map
+To the guild
+To the party
+Announced attacks on screen
+Tower and damage during a war
+Light beam at the next attack
+Estimates on the guild map
+Announced attacks
+My wars in 7 days: 
+ towers destroyed)
+Wynntils keeps every war you take part in; they appear here.
+Season rating per hour
+Territories: 
+Season factor 
+capture 
+The factor rises during the season (usually 1.5, 2, 3, 5, 10); Wynncraft sets it by hand.
+You are in no guild, or Wynntils does not know it yet.
+Load the season of 
+Loading from the Wynncraft API …
+All time
+24 hours
+ days
+Done and failed
+Failed
+Start again
+This session: 
+No raid counted yet. Finish one and it shows up here with time, average and best run.
+Best
+Last
+Raid (click: rooms)
+Raids without a mythic aspect: 
+Raids without a mythic tome: 
+Runs: 
+(click opens one)
+failed 
+Loot from my chests: 
+WynnPath counts what lies in a raid chest while you have it open.
+Room times are remembered from the next run on.
+Reset best times
+No room times for this run.
+Party unknown or alone.
+With: 
+Delete this run
+Join a character first.
+Lv 
+ XP per minute
+Next level in about 
+Levels to your goal: 
++ sets a goal
+Crafting and XP calculator
+Write what you need, for example "12 Aeolipile". WynnPath counts what already lies in your storage and inventory.
+You have none of it yet.
+Add missing build parts
+Follow a build first.
+ parts added to the shopping list.
+Remove finished
+Blocks on screen
+Move the blocks
+Effects: shortest time first
+Potions and totems are also shown by Wynntils, switch them on here only if you turned that off there.
+Warnings
+Potion, scroll or food ends in 
+My totem ends in 
+Durability below 
+Durability also with sound and a big BROKEN notice
+Keyword notice
+Show my name and my keywords big on screen
+Colour: 
+Sound: 
+File: 
+Put your own .wav files into this folder: 
+Try it
+Keyword
+This is how a hit looks.
+Your keywords are in the settings. "raid=Raid starts!" shows your own text for the word raid.
+Sound on private messages
+Hide the same line within 30 seconds
+Right-click a player name in chat: open the record
+No bomb known on your world.
+Chat history (click copies the line). Hidden so far: 
+Nothing yet.
+Line copied.
+Hold {}: compare
+Part of your build
+No WynnPath build uses this: sell it (Blacksmith or trade market)
+Keep or sell: builds for 
+NE
+SE
+Open in editor
+Saved
+No abilities unlocked.
+Loading…
+Earth
+Thunder
+Water
+Fire
+Air
+Helmet
+Chest
+Legs
+Boots
+Bracelet
+Necklace
+just now
+{} min ago
+{} h ago
+{} days ago
+Merchant
+Discovery
+Drops, chests or trade market
+Crafted, your own recipe
+Loot chests or trade market
+Special source
+From level 
+Where: 
+Search all storages
+My storages
+All storages
+Nothing remembered yet. Open your bank pages once; every page you open is kept here.
+Tower damage/s 
+Team damage/s 
+Time left 
+Own neighbours: 
+Tower EHP: 
+no upgrades – all at 11, estimate
+Captured in the last 10 minutes: not attackable
+ends in 
+BROKEN
+ has no durability left.
+§cLow durability: §f
+Rolls 
+§7Only normal gear can be pinned.
+§6📌 Pinned §f
+, compare in the hub under My Gear)
+§7Unpinned §f

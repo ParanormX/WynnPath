@@ -1,0 +1,2684 @@
+{
+ "source": "https://wynncraft.wiki.gg (Category:Discontinued_Items, Category:Removed_Content)",
+ "fetched": "2026-12-22",
+ "discontinued": [
+  "Aster's Call",
+  "Boat Pass",
+  "Cleaned Saccharum",
+  "Clock Set",
+  "Corruption Relic Shard",
+  "Deceptive Rat Plushie",
+  "Dull Ancient Helmet",
+  "Empowered Ancient Helmet",
+  "Factory Helmet",
+  "Female Pirate Wig",
+  "Festival of the Spirits Mystery (2023)",
+  "Gert Mask",
+  "Golden Clock",
+  "Guard's Uniform",
+  "Hallowynn 2016 Set",
+  "Hallowynn Mask",
+  "Helmet of Shimmering Light",
+  "Legendary Medallion",
+  "Library Key",
+  "Marsh Robur",
+  "Orc Mask",
+  "Pumpkin Helmet",
+  "Repair Scrap",
+  "Restored Ancient Helmet",
+  "Royal Reports",
+  "Sacred Hay",
+  "Santa Boots",
+  "Santa Hat",
+  "Santa's Coat",
+  "Santa's Pants",
+  "Scavenger Seeker",
+  "Sigil of Souls",
+  "Skill Reset Scroll",
+  "Sound Proof Earmuff",
+  "Spiritual Tuner",
+  "Sunblight Boots",
+  "Unassuming Chicken Plushie",
+  "Veekhat's Set",
+  "Vibrant Augment",
+  "Yahya Sapling"
+ ],
+ "removed": [
+  "??? (1.14)",
+  "??? (Fruma Mystery)",
+  "A Confused Farmer",
+  "A Fighting Species",
+  "A Marauder's Dues (1.20)",
+  "A Washer",
+  "A Wedding Ring",
+  "Aberrated Lutho Citizen",
+  "Ability Shard Merchant",
+  "Acquiring Credentials (1.19)",
+  "Addalin",
+  "Adventurer Merchant",
+  "Adventuring Mage",
+  "Ahmas",
+  "Air Mini-Dungeon",
+  "Aldorei's Secret Part I (1.19)",
+  "Aldorei's Secret Part II (1.20)",
+  "Alice",
+  "Aluxander",
+  "An Iron Heart Part I (1.19)",
+  "An Iron Heart Part II (1.19)",
+  "Ancient VIP Member",
+  "Angry Villager",
+  "Animal Dungeon",
+  "Arachnids' Ascent (2.0.2)",
+  "Archaic Villager Statue",
+  "Ario",
+  "Avalanche (Wynnter Fair)",
+  "Baab Follower",
+  "Bandit",
+  "Battle for the Bonfire",
+  "Beyond the Grave (1.20)",
+  "Big Butch",
+  "Blue Powder I Relic",
+  "Blue Powder II Relic",
+  "Blue Powder IV Relic",
+  "Blue Powder V Relic",
+  "Blue Powder VI Relic",
+  "Boat Merchant",
+  "Boots Relic",
+  "Bow Relic",
+  "Broken Scroll Merchant",
+  "Buendo",
+  "Bugabo",
+  "Burning Delve",
+  "Captain Goldenclaw",
+  "Captured Gert",
+  "Ceyquin",
+  "Charlie",
+  "Charon",
+  "Chestplate Relic",
+  "Chilye",
+  "Citizen",
+  "Clearing the Camps (1.19)",
+  "Clock Merchant",
+  "Clock Mystery",
+  "Comor",
+  "Converter Merchant",
+  "Cook Assistant (2.1.1)",
+  "Corak",
+  "Corpus Accipientis",
+  "Corrupted Charon",
+  "Corrupted Potato",
+  "Cow Guard",
+  "Cow Passage",
+  "Cowfusion (1.20)",
+  "Craftmas Chaos",
+  "Craftmas Quest",
+  "Creeper Infiltration (1.15)",
+  "Crop Failure (1.19)",
+  "Daggers Relic",
+  "Damien",
+  "Darnes",
+  "Dawm",
+  "Death Oni",
+  "Death Whistle (1.19)",
+  "Diro",
+  "Document Merchant",
+  "Dolem",
+  "Drale's Permission",
+  "Drought Sand",
+  "Drowning Squid",
+  "Dumble",
+  "Dungeons",
+  "Dure",
+  "Earth Mini-Dungeon",
+  "Easter Eggs",
+  "Elemental Exercise (2.0.2)",
+  "Elio",
+  "Elrund",
+  "Emerald Relic",
+  "Enchanted Potion",
+  "Enderman",
+  "Enderman Island",
+  "Enraged Bull",
+  "Enraged Undead",
+  "Enter the Dojo (1.20)",
+  "Enzan's Brother (1.19)",
+  "Erlard",
+  "Essence of Hell",
+  "Eye of Blood",
+  "Eye of the Storm",
+  "Fallen Delivery (1.20)",
+  "Falling Stone",
+  "Fantastic Voyage (1.20)",
+  "Febe Hertaelnad",
+  "Felim",
+  "Festival of the Blizzard",
+  "Finding The Light (1.19)",
+  "Fire Mini-Dungeon",
+  "Firefly",
+  "Flame Spirit",
+  "Fleris Sludge",
+  "Flight in Distress (1.20)",
+  "Forbidden Prison (Quest) (1.19)",
+  "Forgotten Settler",
+  "Forve",
+  "Foul Bat",
+  "From the Bottom (1.20)",
+  "From the Mountains (1.19)",
+  "Frost Bitten",
+  "Fruma Mystery",
+  "Fruman Gatekeeper",
+  "Furious Wife",
+  "Future Selchar",
+  "Gaclux",
+  "Garas",
+  "Gardener",
+  "Garoth (2.0.2)",
+  "GC Shop",
+  "General's Orders (1.20)",
+  "Gerten Excavator",
+  "Ghost Merchant",
+  "Goblin Scout",
+  "Gorgu",
+  "Gorgu's Handprint",
+  "Govid",
+  "Grave Digger",
+  "Green Powder I Relic",
+  "Green Powder II Relic",
+  "Green Powder III Relic",
+  "Green Powder IV Relic",
+  "Green Powder V Relic",
+  "Green Powder VI Relic",
+  "Green Skinned Trouble",
+  "Grenot",
+  "Grind Mobs",
+  "Gryndilin Chief",
+  "Gunpowder Imp",
+  "H-101 War Machine",
+  "H-212 War Machine",
+  "Harker",
+  "Hazel",
+  "Heliolux",
+  "Heliolux Village",
+  "Heliorion",
+  "Helmet Relic",
+  "Hollow Sirene",
+  "Homeless",
+  "Honynn",
+  "Ice Mini-Dungeon",
+  "Imps",
+  "Infested Plants (2.0.2)",
+  "Insane Horse",
+  "Irt",
+  "Jack",
+  "Jared (Avalanche)",
+  "Jared Kids",
+  "Jaybip",
+  "Jeremy",
+  "Jill",
+  "Jungle Mini-Dungeon",
+  "Junk Merchant",
+  "Kansard",
+  "Key Merchant",
+  "King's Recruit (1.13)",
+  "King's Recruit (1.17)",
+  "King's Recruit (1.18)",
+  "King's Recruit (2.1)",
+  "Kofis",
+  "Kooko",
+  "Kristoff",
+  "Kroken",
+  "L-21 Repaired Bot",
+  "L-22 Repaired Bot",
+  "Laloire",
+  "Lazarus Pit (1.19)",
+  "Leaf Armour Merchant",
+  "Leggings Relic",
+  "Legolus",
+  "Lekal",
+  "Lexas",
+  "Light Realm Arch",
+  "Liquid Emerald Merchant",
+  "Literature Merchant",
+  "Lobelia",
+  "Lonely Rose",
+  "Lootrunning (Historical)",
+  "Lord of the Clock",
+  "Lost NPCs",
+  "Lost Sanctuary",
+  "Lost Sanctuary Key Guardian",
+  "Lost Spell Scroll",
+  "Lost Tower (1.11.2)",
+  "Macabre Masquerade ''Hallowynn 2014''",
+  "Magic Teacher",
+  "Mansion Delivery",
+  "Master Piece (1.19)",
+  "Missions",
+  "Murder Mystery (1.20)",
+  "Mushroom Man (2.0.2)",
+  "Mutant Zombie",
+  "Mutated Villager",
+  "Naragath",
+  "Nedlom",
+  "Nether General",
+  "Nether Merchant",
+  "Nivla Village",
+  "Nybun",
+  "Nyris",
+  "Ocean Mini-Dungeon",
+  "Oceanic Judge",
+  "Old Adventurer's Armour",
+  "Old Black Armour",
+  "Old Champion Armour",
+  "Old Ghostly Armour",
+  "Old Leaf Armour",
+  "Old Outlaw Armour",
+  "Old Relic Armour",
+  "Old Snow Armour",
+  "Old Tribal Armour",
+  "Oni Shaman",
+  "Oni Skeleton",
+  "Oni Zombie",
+  "Orc Chieftan Head",
+  "Orc Skin",
+  "Out of My Mind (1.15)",
+  "Outlaw Merchant",
+  "P-16 Rogue Patroller",
+  "Passenger Controllant",
+  "Pastor Nitram",
+  "Peculiar Old Man",
+  "Peppered Ghost",
+  "Pernix Monkey (Lv. 92)",
+  "Pig",
+  "Pig Valley",
+  "Piranha (Mob)",
+  "Pit of Despair",
+  "Poisoning the Pest",
+  "Potion Making (1.14)",
+  "Potion of Light",
+  "Pottur",
+  "Powder Imps",
+  "Powder Master",
+  "Prison Story",
+  "Prison Story (1.14)",
+  "Pumpkin Zombie",
+  "Purple and Blue (1.20)",
+  "Quests",
+  "Ragni Archer",
+  "Ragni Knight",
+  "Ragni Outskirts Resident",
+  "Raw Fish",
+  "Recipe For Disaster (1.20)",
+  "Reclaiming the House (1.19)",
+  "Recover the Past (2.0.2)",
+  "Recover the Past (2.2.2)",
+  "Red Powder I Relic",
+  "Red Powder II Relic",
+  "Red Powder III Relic",
+  "Red Powder IV Relic",
+  "Red Powder V Relic",
+  "Red Powder VI Relic",
+  "Reddy",
+  "Refineries",
+  "Relics",
+  "Remains of Mister Caritat",
+  "Removed Mobs",
+  "Rinire",
+  "Rise of the Quartron (1.19)",
+  "Rismor",
+  "Robin (Mob)",
+  "Royal Trials (1.20)",
+  "Ruins Battler",
+  "Runaway Fleris Cranny",
+  "Rynb",
+  "Rynver",
+  "Sand Witch",
+  "Santa Says",
+  "Sasha The Apothecary",
+  "Scam Merchant",
+  "Scroll Refund Merchant",
+  "Seasail Merchant",
+  "Secret Documents",
+  "Sesad",
+  "Set Armour Merchant",
+  "Severed Hearts",
+  "Sewer Trap",
+  "Shattered Minds (1.19)",
+  "Silverfish Dungeon",
+  "Sister City",
+  "Skeleton Dungeon",
+  "Sludge Slinger (pre-1.20 mob)",
+  "Snow Armour Merchant",
+  "Soldier",
+  "Solitary Gert",
+  "Soul Points",
+  "Soway",
+  "Sparkling Wiki Cap",
+  "Spear Relic",
+  "Spider Cave",
+  "Spider Dungeon",
+  "Spider Guard",
+  "Squidward",
+  "Stable Story (1.14)",
+  "Star of Transcendence",
+  "Star Thief (1.17)",
+  "Studying the Corrupt",
+  "Succoru",
+  "Suspended Flowers",
+  "Swarm",
+  "Sytis",
+  "Tanzanite",
+  "Taproot (Item)",
+  "Taproot (Quest) (1.19)",
+  "Thanos Vault",
+  "Tharroli",
+  "The Angry Village",
+  "The Belly of the Beast",
+  "The Canary Calls (1.20)",
+  "The Canyon Guides (1.20)",
+  "The Fortuneteller",
+  "The Grootslang Cave",
+  "The Gurg",
+  "The Headless Hunt",
+  "The Hunger of Gerts Part 1 (1.20)",
+  "The Hunger of Gerts Part 2 (1.20)",
+  "The Lost (1.20)",
+  "The Maiden Tower (1.19)",
+  "The Mercenary (2.0.4)",
+  "The Nether",
+  "The Realm of Light (Quest) (1.19)",
+  "The Relic Shrines",
+  "The Shadow of the Beast (1.19)",
+  "The Thanos Vaults",
+  "The Three Floating Trees",
+  "The Tower of Amnesia (Quest)",
+  "The Ultimate Weapon (1.20)",
+  "The Wedding Ring",
+  "The Worm Holes (1.19)",
+  "Thieving Rodents",
+  "Tiek",
+  "Togak",
+  "Togak's Dungeon",
+  "Torold",
+  "Toxic Creeper",
+  "Trained Corrupted",
+  "Trainers",
+  "Troms Mage",
+  "Trunan",
+  "U-10 Servant Bot",
+  "Underice (1.14)",
+  "Underwater (1.19)",
+  "Update Room",
+  "Veekhat",
+  "Veekhat's Cabinet",
+  "Vesdar",
+  "VIP Town",
+  "Viraex",
+  "Wand Relic",
+  "Water Mini-Dungeon",
+  "White Powder IV Relic",
+  "White Powder V Relic",
+  "White Powder VI Relic",
+  "Wig Merchant",
+  "Wild Squid",
+  "Witch Hut",
+  "Wizard Fortress",
+  "Worthington",
+  "Yellow Powder IV Relic",
+  "Yellow Powder V Relic",
+  "Yellow Powder VI Relic",
+  "Yot",
+  "Zhight Potion",
+  "Zombie Dungeon"
+ ],
+ "categories": {
+  "??? (1.14)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "??? (Fruma Mystery)": [
+   "Fruma Mystery",
+   "Hostile Mobs",
+   "Humans",
+   "Mobs",
+   "Mobs of Corkus Island",
+   "Mobs of Lake Gylia",
+   "Mobs of Ocean Ships",
+   "Mobs of the Nesaak Tundra",
+   "Mobs of the Roots of Corruption",
+   "Mobs with Knockback Immunity",
+   "Removed Content"
+  ],
+  "A Confused Farmer": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "A Fighting Species": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "A Marauder's Dues (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "A Washer": [
+   "Removed Content"
+  ],
+  "A Wedding Ring": [
+   "Removed Content"
+  ],
+  "Aberrated Lutho Citizen": [
+   "Mobs",
+   "Neutral Mobs",
+   "Removed Content"
+  ],
+  "Ability Shard Merchant": [
+   "Merchants",
+   "Removed Content"
+  ],
+  "Acquiring Credentials (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Addalin": [
+   "Mobs",
+   "Passive Mobs",
+   "Removed Content"
+  ],
+  "Adventurer Merchant": [
+   "Removed Content"
+  ],
+  "Adventuring Mage": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Ahmas": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Air Mini-Dungeon": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Aldorei's Secret Part II (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Pages with broken file links",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Aldorei's Secret Part I (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Alice": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Aluxander": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "An Iron Heart Part II (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "An Iron Heart Part I (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Ancient VIP Member": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Angry Villager": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Animal Dungeon": [
+   "Removed Content"
+  ],
+  "Arachnids' Ascent (2.0.2)": [
+   "Dungeon Quests",
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Archaic Villager Statue": [
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs with Blindness Resistance",
+   "Mobs with Knockback Immunity",
+   "Mobs with Script Spells",
+   "Mobs with Slowness Resistance",
+   "Pages using Tabber parser tag",
+   "Passive Mobs",
+   "Rare Mobs",
+   "Removed Content"
+  ],
+  "Ario": [
+   "NPCs",
+   "Pages with broken file links",
+   "Removed Content"
+  ],
+  "Aster's Call": [
+   "Discontinued Items",
+   "Fabled Items",
+   "Festival of the Heroes 2024 Items",
+   "Items",
+   "Trinkets",
+   "Utility Trinkets"
+  ],
+  "Avalanche (Wynnter Fair)": [
+   "Cleanup",
+   "Pages using Tabber parser tag",
+   "Removed Content"
+  ],
+  "Baab Follower": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Bandit": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Battle for the Bonfire": [
+   "Battle for the Bonfire",
+   "Festival of the Bonfire 2022",
+   "Festival of the Bonfire 2023",
+   "Festival of the Bonfire 2024",
+   "Festival of the Bonfire 2025",
+   "Minigames",
+   "Removed Content"
+  ],
+  "Beyond the Grave (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Big Butch": [
+   "Boss Mobs",
+   "Mobs",
+   "NPCs",
+   "Quest Bosses",
+   "Removed Content"
+  ],
+  "Blue Powder II Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content"
+  ],
+  "Blue Powder IV Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content"
+  ],
+  "Blue Powder I Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content"
+  ],
+  "Blue Powder VI Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content"
+  ],
+  "Blue Powder V Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content"
+  ],
+  "Boat Merchant": [
+   "Merchants",
+   "Removed Content"
+  ],
+  "Boat Pass": [
+   "Discontinued Items",
+   "Items"
+  ],
+  "Boots Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content"
+  ],
+  "Bow Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content"
+  ],
+  "Broken Scroll Merchant": [
+   "Merchants",
+   "Removed Content"
+  ],
+  "Buendo": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Bugabo": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Burning Delve": [
+   "Cave",
+   "Removed Content"
+  ],
+  "Captain Goldenclaw": [
+   "Boss Mobs",
+   "Mobs",
+   "Quest Bosses",
+   "Removed Content"
+  ],
+  "Captured Gert": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Ceyquin": [
+   "NPCs",
+   "Removed Content",
+   "Villagers"
+  ],
+  "Charlie": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Charon": [
+   "Boss Mobs",
+   "Dungeon Bosses",
+   "Mobs",
+   "Mobs of the Underworld Crypt",
+   "Mobs with Script Spells",
+   "Outdated Content",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Chestplate Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content"
+  ],
+  "Chilye": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Citizen": [
+   "NPCs",
+   "Pages with broken file links",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Cleaned Saccharum": [
+   "Alchemism Ingredients",
+   "Crafting Ingredients",
+   "Discontinued Items",
+   "Ingredients with health bonus",
+   "Ingredients with raw health regen",
+   "Items",
+   "Scribing Ingredients",
+   "Tier 2 Ingredients"
+  ],
+  "Clearing the Camps (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Clock Merchant": [
+   "Merchants",
+   "Removed Content"
+  ],
+  "Clock Mystery": [
+   "Removed Content",
+   "Spoilers",
+   "Upcoming Content"
+  ],
+  "Clock Set": [
+   "Accessories",
+   "Armour",
+   "Discontinued Items",
+   "Item Sets",
+   "Items"
+  ],
+  "Comor": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Converter Merchant": [
+   "Merchants",
+   "Removed Content"
+  ],
+  "Cook Assistant (2.1.1)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Corak": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Corpus Accipientis": [
+   "Boss Mobs",
+   "Mobs",
+   "Quest Bosses",
+   "Removed Content"
+  ],
+  "Corrupted Charon": [
+   "Boss Mobs",
+   "Corrupteds",
+   "Dungeon Bosses",
+   "Mobs",
+   "Mobs of the Underworld Crypt",
+   "Mobs with Script Spells",
+   "Removed Content"
+  ],
+  "Corrupted Potato": [
+   "Items",
+   "Quest Items",
+   "Quest Rewards",
+   "Removed Content"
+  ],
+  "Corruption Relic Shard": [
+   "Discontinued Items",
+   "Items",
+   "Quest Items"
+  ],
+  "Cow Guard": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Cow Passage": [
+   "Removed Content"
+  ],
+  "Cowfusion (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Craftmas Chaos": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Craftmas Quest": [
+   "Quests",
+   "Removed Content"
+  ],
+  "Creeper Infiltration (1.15)": [
+   "Quests",
+   "Removed Content"
+  ],
+  "Crop Failure (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Daggers Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content"
+  ],
+  "Damien": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Darnes": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Dawm": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Death Oni": [
+   "Boss Mobs",
+   "Mobs",
+   "Removed Content"
+  ],
+  "Death Whistle (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Deceptive Rat Plushie": [
+   "Discontinued Items",
+   "Fabled Items",
+   "Festival of the Spirits 2023 Items",
+   "Items",
+   "Plushies",
+   "Spoilers",
+   "Trinkets",
+   "Vanity Trinkets"
+  ],
+  "Diro": [
+   "NPCs",
+   "Pages with broken file links",
+   "Removed Content"
+  ],
+  "Document Merchant": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Dolem": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Drale's Permission": [
+   "Items",
+   "Quest Items",
+   "Removed Content"
+  ],
+  "Drought Sand": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Drowning Squid": [
+   "Has no ingredient drops",
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of the Coastal Trail",
+   "Removed Content"
+  ],
+  "Dull Ancient Helmet": [
+   "Armour",
+   "Discontinued Items",
+   "Dyed Armour",
+   "Equipment",
+   "Helmets",
+   "Items",
+   "Normal Items",
+   "Quest Items",
+   "Untradable Items"
+  ],
+  "Dumble": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Dungeons": [
+   "Area",
+   "Core Mechanics",
+   "Removed Content"
+  ],
+  "Dure": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Earth Mini-Dungeon": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Easter Eggs": [
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Elemental Exercise (2.0.2)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Elio": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Elrund": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Emerald Relic": [
+   "Relics",
+   "Removed Content"
+  ],
+  "Empowered Ancient Helmet": [
+   "Armour",
+   "Discontinued Items",
+   "Dyed Armour",
+   "Equipment",
+   "Helmets",
+   "Items",
+   "Quest Items",
+   "Rare Items"
+  ],
+  "Enchanted Potion": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Enderman": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Enderman Island": [
+   "Removed Content"
+  ],
+  "Enraged Bull": [
+   "Mobs",
+   "Mobs of the Olux Swamp",
+   "Removed Content"
+  ],
+  "Enraged Undead": [
+   "Grind Mobs",
+   "Has no ingredient drops",
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of the Elkurn Fields",
+   "Removed Content"
+  ],
+  "Enter the Dojo (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Enzan's Brother (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Erlard": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Essence of Hell": [
+   "Grind Mobs",
+   "Has no ingredient drops",
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of the Elkurn Fields",
+   "Removed Content"
+  ],
+  "Eye of Blood": [
+   "Items",
+   "Removed Content"
+  ],
+  "Eye of the Storm": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Factory Helmet": [
+   "Armour",
+   "Discontinued Items",
+   "Equipment",
+   "Helmets",
+   "Items",
+   "Quest Items",
+   "Quest Rewards",
+   "Unique Items"
+  ],
+  "Fallen Delivery (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Falling Stone": [
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of Pirate Bay",
+   "Removed Content"
+  ],
+  "Fantastic Voyage (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Pages with broken file links",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Febe Hertaelnad": [
+   "Removed Content"
+  ],
+  "Felim": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Female Pirate Wig": [
+   "Armour",
+   "Discontinued Items",
+   "Dyed Armour",
+   "Equipment",
+   "Helmets",
+   "Items",
+   "Quest Items",
+   "Unique Items"
+  ],
+  "Festival of the Blizzard": [
+   "Events",
+   "Festival of the Blizzard 2021",
+   "Festival of the Blizzard 2022",
+   "Festival of the Blizzard 2023",
+   "Festival of the Blizzard 2024",
+   "Festival of the Blizzard 2025",
+   "Pages using Tabber parser tag",
+   "Removed Content"
+  ],
+  "Festival of the Spirits Mystery (2023)": [
+   "Discontinued Items",
+   "Festival of the Spirits 2023",
+   "Items",
+   "Pages using Tabber parser tag",
+   "Spoilers"
+  ],
+  "Finding The Light (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Fire Mini-Dungeon": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Firefly": [
+   "Mobs",
+   "Mobs of Little Wood",
+   "Passive Mobs",
+   "Removed Content"
+  ],
+  "Flame Spirit": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Fleris Sludge": [
+   "Boss Mobs",
+   "Mobs",
+   "Quest Bosses",
+   "Removed Content",
+   "Stubs"
+  ],
+  "Flight in Distress (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Pages with broken file links",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Forbidden Prison (Quest) (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Forgotten Settler": [
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of the Abandoned Mines",
+   "Removed Content"
+  ],
+  "Forve": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Foul Bat": [
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of the Emerald Trail",
+   "Removed Content"
+  ],
+  "From the Bottom (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "From the Mountains (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Frost Bitten": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Fruma Mystery": [
+   "Fruma Mystery",
+   "Removed Content"
+  ],
+  "Fruman Gatekeeper": [
+   "Humans",
+   "NPCs",
+   "Non-Quest NPCs",
+   "Removed Content"
+  ],
+  "Furious Wife": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Future Selchar": [
+   "Area",
+   "Island",
+   "Locations",
+   "Removed Content"
+  ],
+  "GC Shop": [
+   "Core Mechanics",
+   "Premium Features",
+   "Removed Content"
+  ],
+  "Gaclux": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Garas": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Gardener": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Garoth (2.0.2)": [
+   "Boss Mobs",
+   "Dungeon Bosses",
+   "Mobs",
+   "NPCs",
+   "Pages using Tabber parser tag",
+   "Removed Content"
+  ],
+  "General's Orders (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Gert Mask": [
+   "Armour",
+   "Discontinued Items",
+   "Equipment",
+   "Helmets",
+   "Items",
+   "Normal Items",
+   "Quest Items",
+   "Quest Rewards"
+  ],
+  "Gerten Excavator": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Ghost Merchant": [
+   "Armour Merchants",
+   "Merchants",
+   "Removed Content"
+  ],
+  "Goblin Scout": [
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of the Emerald Trail",
+   "Removed Content"
+  ],
+  "Golden Clock": [
+   "Discontinued Items",
+   "Items"
+  ],
+  "Gorgu": [
+   "Boss Mobs",
+   "Mobs",
+   "Pages with broken file links",
+   "Quest Bosses",
+   "Removed Content",
+   "Stubs"
+  ],
+  "Gorgu's Handprint": [
+   "Items",
+   "Quest Items",
+   "Removed Content"
+  ],
+  "Govid": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Grave Digger": [
+   "Pages using DynamicPageList3 parser function",
+   "Pages using Tabber parser tag",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Green Powder III Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content",
+   "Structure"
+  ],
+  "Green Powder II Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content",
+   "Structure"
+  ],
+  "Green Powder IV Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content",
+   "Structure"
+  ],
+  "Green Powder I Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content",
+   "Structure"
+  ],
+  "Green Powder VI Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content",
+   "Structure"
+  ],
+  "Green Powder V Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content",
+   "Structure"
+  ],
+  "Green Skinned Trouble": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Grenot": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Grind Mobs": [
+   "Mobs",
+   "Pages using Tabber parser tag",
+   "Removed Content"
+  ],
+  "Gryndilin Chief": [
+   "Boss Mobs",
+   "Mobs",
+   "Quest Bosses",
+   "Removed Content"
+  ],
+  "Guard's Uniform": [
+   "Armour",
+   "Discontinued Items",
+   "Dyed Armour",
+   "Equipment",
+   "Helmets",
+   "Items",
+   "Normal Items",
+   "Untradable Items"
+  ],
+  "Gunpowder Imp": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "H-101 War Machine": [
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of Corkus Island",
+   "Removed Content",
+   "Robots"
+  ],
+  "H-212 War Machine": [
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of Corkus Island",
+   "Mobs of the Avos Territory",
+   "Removed Content",
+   "Robots"
+  ],
+  "Hallowynn 2016 Set": [
+   "Accessories",
+   "Discontinued Items",
+   "Item Sets",
+   "Items",
+   "Quest Rewards"
+  ],
+  "Hallowynn Mask": [
+   "Armour",
+   "Discontinued Items",
+   "Equipment",
+   "Helmets",
+   "Items",
+   "Quest Rewards",
+   "Rare Items"
+  ],
+  "Harker": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Hazel": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Heliolux": [
+   "Mobs",
+   "Passive Mobs",
+   "Removed Content"
+  ],
+  "Heliolux Village": [
+   "Area",
+   "Locations",
+   "Removed Content",
+   "Town"
+  ],
+  "Heliorion": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Helmet Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content"
+  ],
+  "Helmet of Shimmering Light": [
+   "Armour",
+   "Discontinued Items",
+   "Dyed Armour",
+   "Equipment",
+   "Helmets",
+   "Items",
+   "Quest Items",
+   "Quest Rewards",
+   "Rare Items"
+  ],
+  "Hollow Sirene": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Homeless": [
+   "NPCs",
+   "Pages with broken file links",
+   "Removed Content"
+  ],
+  "Honynn": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Ice Mini-Dungeon": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Imps": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Infested Plants (2.0.2)": [
+   "Pages using DynamicPageList3 parser function",
+   "Pages with broken file links",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Insane Horse": [
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of Little Wood",
+   "Removed Content"
+  ],
+  "Irt": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Jack": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Jared (Avalanche)": [
+   "NPCs",
+   "Pages with broken file links",
+   "Removed Content"
+  ],
+  "Jared Kids": [
+   "NPCs",
+   "Pages with broken file links",
+   "Removed Content"
+  ],
+  "Jaybip": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Jeremy": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Jill": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Jungle Mini-Dungeon": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Junk Merchant": [
+   "Merchants",
+   "Removed Content"
+  ],
+  "Kansard": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Key Merchant": [
+   "Merchants",
+   "Removed Content"
+  ],
+  "King's Recruit (1.13)": [
+   "Pages with broken file links",
+   "Quests",
+   "Removed Content"
+  ],
+  "King's Recruit (1.17)": [
+   "Pages with broken file links",
+   "Quests",
+   "Removed Content"
+  ],
+  "King's Recruit (1.18)": [
+   "Pages using DynamicPageList3 parser function",
+   "Pages using Tabber parser tag",
+   "Quests",
+   "Removed Content"
+  ],
+  "King's Recruit (2.1)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Storyline Quests"
+  ],
+  "Kofis": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Kooko": [
+   "Has no ingredient drops",
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of Little Wood",
+   "Mobs of Time Valley",
+   "Mobs of the Corrupted Plains",
+   "Mobs of the Roots of Corruption",
+   "Removed Content"
+  ],
+  "Kristoff": [
+   "NPCs",
+   "Pages with broken file links",
+   "Removed Content"
+  ],
+  "Kroken": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "L-21 Repaired Bot": [
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of Corkus Island",
+   "Removed Content",
+   "Robots"
+  ],
+  "L-22 Repaired Bot": [
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of Corkus Island",
+   "Removed Content",
+   "Robots"
+  ],
+  "Laloire": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Lazarus Pit (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Leaf Armour Merchant": [
+   "Merchants",
+   "Removed Content"
+  ],
+  "Legendary Medallion": [
+   "Accessories",
+   "Discontinued Items",
+   "Equipment",
+   "Items",
+   "Items sold by Merchants",
+   "Legendary Items",
+   "Necklaces",
+   "Untradable Items"
+  ],
+  "Leggings Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content"
+  ],
+  "Legolus": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Lekal": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Lexas": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Library Key": [
+   "Discontinued Items",
+   "Items"
+  ],
+  "Light Realm Arch": [
+   "Locations",
+   "Removed Content",
+   "Site"
+  ],
+  "Liquid Emerald Merchant": [
+   "Merchants",
+   "Removed Content"
+  ],
+  "Literature Merchant": [
+   "Merchants",
+   "Removed Content"
+  ],
+  "Lobelia": [
+   "Items",
+   "Removed Content"
+  ],
+  "Lonely Rose": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Lootrunning (Historical)": [
+   "Removed Content"
+  ],
+  "Lord of the Clock": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Lost NPCs": [
+   "NPCs",
+   "Pages with broken file links",
+   "Removed Content"
+  ],
+  "Lost Sanctuary": [
+   "Dungeons",
+   "Pages with broken file links",
+   "Removed Content"
+  ],
+  "Lost Sanctuary Key Guardian": [
+   "Has no ingredient drops",
+   "Key Guardians",
+   "Mobs",
+   "Mobs of Little Wood",
+   "Mobs of Time Valley",
+   "Mobs of the Corrupted Plains",
+   "Mobs of the Roots of Corruption",
+   "Neutral Mobs",
+   "Removed Content"
+  ],
+  "Lost Spell Scroll": [
+   "Items",
+   "Removed Content"
+  ],
+  "Lost Tower (1.11.2)": [
+   "Lost Tower",
+   "Quests",
+   "Removed Content"
+  ],
+  "Macabre Masquerade ''Hallowynn 2014''": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Magic Teacher": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Mansion Delivery": [
+   "Quests",
+   "Removed Content"
+  ],
+  "Marsh Robur": [
+   "Discontinued Items",
+   "Items"
+  ],
+  "Master Piece (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Missions": [
+   "Removed Content"
+  ],
+  "Murder Mystery (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Mushroom Man (2.0.2)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Mutant Zombie": [
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of the Emerald Trail",
+   "Removed Content"
+  ],
+  "Mutated Villager": [
+   "Has no ingredient drops",
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of the Emerald Trail",
+   "Removed Content"
+  ],
+  "Naragath": [
+   "Mobs",
+   "NPCs",
+   "Quest Bosses",
+   "Removed Content"
+  ],
+  "Nedlom": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Nether General": [
+   "Grind Mobs",
+   "Has no ingredient drops",
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of the Elkurn Fields",
+   "Removed Content"
+  ],
+  "Nether Merchant": [
+   "Merchants",
+   "Removed Content"
+  ],
+  "Nivla Village": [
+   "Area",
+   "Locations",
+   "Removed Content",
+   "Town"
+  ],
+  "Nybun": [
+   "NPCs",
+   "Pages with broken file links",
+   "Removed Content"
+  ],
+  "Nyris": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Ocean Mini-Dungeon": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Oceanic Judge": [
+   "Boss Mobs",
+   "Mobs",
+   "Mobs with Script Spells",
+   "Quest Bosses",
+   "Removed Content",
+   "Stubs"
+  ],
+  "Old Adventurer's Armour": [
+   "Items",
+   "Old Armour Sets",
+   "Removed Content"
+  ],
+  "Old Black Armour": [
+   "Items",
+   "Old Armour Sets",
+   "Removed Content"
+  ],
+  "Old Champion Armour": [
+   "Items",
+   "Old Armour Sets",
+   "Removed Content"
+  ],
+  "Old Ghostly Armour": [
+   "Items",
+   "Old Armour Sets",
+   "Removed Content"
+  ],
+  "Old Leaf Armour": [
+   "Items",
+   "Old Armour Sets",
+   "Removed Content"
+  ],
+  "Old Outlaw Armour": [
+   "Items",
+   "Old Armour Sets",
+   "Removed Content"
+  ],
+  "Old Relic Armour": [
+   "Old Armour Sets",
+   "Removed Content"
+  ],
+  "Old Snow Armour": [
+   "Items",
+   "Old Armour Sets",
+   "Removed Content"
+  ],
+  "Old Tribal Armour": [
+   "Items",
+   "Old Armour Sets",
+   "Removed Content"
+  ],
+  "Oni Shaman": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Oni Skeleton": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Oni Zombie": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Orc Chieftan Head": [
+   "Items",
+   "Removed Content"
+  ],
+  "Orc Mask": [
+   "Armour",
+   "Discontinued Items",
+   "Equipment",
+   "Helmets",
+   "Items",
+   "Normal Items",
+   "Quest Items",
+   "Quest Rewards"
+  ],
+  "Orc Skin": [
+   "Armouring Ingredients",
+   "Crafting Ingredients",
+   "Ingredients with fire defence",
+   "Ingredients with positive duration",
+   "Ingredients with strength",
+   "Items",
+   "Removed Content",
+   "Removed Ingredients",
+   "Tailoring Ingredients",
+   "Tier 0 Ingredients"
+  ],
+  "Out of My Mind (1.15)": [
+   "Quests",
+   "Removed Content"
+  ],
+  "Outlaw Merchant": [
+   "Merchants",
+   "Removed Content"
+  ],
+  "P-16 Rogue Patroller": [
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of Corkus Island",
+   "Mobs of the Avos Territory",
+   "Removed Content",
+   "Robots"
+  ],
+  "Passenger Controllant": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Pastor Nitram": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Peculiar Old Man": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Peppered Ghost": [
+   "Removed Content"
+  ],
+  "Pernix Monkey (Lv. 92)": [
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of Corkus Island",
+   "Removed Content"
+  ],
+  "Pig": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Pig Valley": [
+   "Removed Content"
+  ],
+  "Piranha (Mob)": [
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of Pirate Bay",
+   "Removed Content"
+  ],
+  "Pit of Despair": [
+   "Locations",
+   "Removed Content",
+   "Site"
+  ],
+  "Poisoning the Pest": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Potion Making (1.14)": [
+   "Quests",
+   "Removed Content"
+  ],
+  "Potion of Light": [
+   "Items",
+   "Removed Content",
+   "Stubs"
+  ],
+  "Pottur": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Powder Imps": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Powder Master": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Prison Story": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Prison Story (1.14)": [
+   "Pages with broken file links",
+   "Quests",
+   "Removed Content"
+  ],
+  "Pumpkin Helmet": [
+   "Depressing Items",
+   "Discontinued Items",
+   "Helmets",
+   "Items"
+  ],
+  "Pumpkin Zombie": [
+   "Removed Content"
+  ],
+  "Purple and Blue (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Quests": [
+   "Cleanup",
+   "Core Mechanics",
+   "Pages using Tabber parser tag",
+   "Pages with broken file links",
+   "Quests",
+   "Removed Content"
+  ],
+  "Ragni Archer": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Ragni Knight": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Ragni Outskirts Resident": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Raw Fish": [
+   "Items",
+   "Removed Content"
+  ],
+  "Recipe For Disaster (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Reclaiming the House (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Recover the Past (2.0.2)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Recover the Past (2.2.2)": [
+   "Pages using DynamicPageList3 parser function",
+   "Pages with broken file links",
+   "Quests",
+   "Recover the Past",
+   "Removed Content",
+   "Storyline Quests"
+  ],
+  "Red Powder III Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content",
+   "Structure"
+  ],
+  "Red Powder II Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content",
+   "Structure"
+  ],
+  "Red Powder IV Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content",
+   "Structure"
+  ],
+  "Red Powder I Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content",
+   "Structure"
+  ],
+  "Red Powder VI Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content",
+   "Structure"
+  ],
+  "Red Powder V Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content",
+   "Structure"
+  ],
+  "Reddy": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Refineries": [
+   "Professions",
+   "Removed Content"
+  ],
+  "Relics": [
+   "Relics",
+   "Removed Content"
+  ],
+  "Remains of Mister Caritat": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Removed Mobs": [
+   "Boss Mobs",
+   "NPCs",
+   "Pages using Tabber parser tag",
+   "Pages with broken file links",
+   "Removed Content"
+  ],
+  "Repair Scrap": [
+   "Discontinued Items",
+   "Items",
+   "Professions"
+  ],
+  "Restored Ancient Helmet": [
+   "Armour",
+   "Discontinued Items",
+   "Dyed Armour",
+   "Equipment",
+   "Helmets",
+   "Items",
+   "Quest Rewards",
+   "Rare Items"
+  ],
+  "Rinire": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Rise of the Quartron (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Rismor": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Robin (Mob)": [
+   "Mobs",
+   "Passive Mobs",
+   "Removed Content"
+  ],
+  "Royal Reports": [
+   "Discontinued Items",
+   "Fruma Mystery",
+   "Items",
+   "Pages using Tabber parser tag",
+   "Untradable Items"
+  ],
+  "Royal Trials (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Ruins Battler": [
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of the Abandoned Mines",
+   "Removed Content"
+  ],
+  "Runaway Fleris Cranny": [
+   "Cave",
+   "Removed Content"
+  ],
+  "Rynb": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Rynver": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Sacred Hay": [
+   "Discontinued Items",
+   "Items"
+  ],
+  "Sand Witch": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Santa's Coat": [
+   "Armour",
+   "Chestplates",
+   "Discontinued Items",
+   "Dyed Armour",
+   "Equipment",
+   "Items",
+   "Items with unknown color",
+   "Rare Items"
+  ],
+  "Santa's Pants": [
+   "Armour",
+   "Discontinued Items",
+   "Dyed Armour",
+   "Equipment",
+   "Items",
+   "Items with unknown color",
+   "Leggings",
+   "Quest Rewards",
+   "Rare Items"
+  ],
+  "Santa Boots": [
+   "Armour",
+   "Boots",
+   "Discontinued Items",
+   "Dyed Armour",
+   "Equipment",
+   "Items",
+   "Items with unknown color",
+   "Quest Rewards",
+   "Rare Items"
+  ],
+  "Santa Hat": [
+   "Armour",
+   "Discontinued Items",
+   "Dyed Armour",
+   "Equipment",
+   "Helmets",
+   "Items",
+   "Items with unknown color",
+   "Quest Rewards",
+   "Rare Items"
+  ],
+  "Santa Says": [
+   "Removed Content"
+  ],
+  "Sasha The Apothecary": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Scam Merchant": [
+   "Removed Content"
+  ],
+  "Scavenger Seeker": [
+   "Consumables",
+   "Discontinued Items",
+   "Festival of the Heroes 2022 Items",
+   "Items",
+   "Unique Items"
+  ],
+  "Scroll Refund Merchant": [
+   "Merchants",
+   "Pages using Tabber parser tag",
+   "Removed Content"
+  ],
+  "Seasail Merchant": [
+   "Merchants",
+   "Removed Content"
+  ],
+  "Secret Documents": [
+   "Items",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Sesad": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Set Armour Merchant": [
+   "Removed Content"
+  ],
+  "Severed Hearts": [
+   "Items",
+   "Quest Items",
+   "Removed Content"
+  ],
+  "Sewer Trap": [
+   "Locations",
+   "Removed Content",
+   "Site"
+  ],
+  "Shattered Minds (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers",
+   "Stubs"
+  ],
+  "Sigil of Souls": [
+   "Discontinued Items",
+   "Festival of the Spirits 2023 Items",
+   "Items",
+   "Trinkets",
+   "Untradable Items",
+   "Vanity Trinkets"
+  ],
+  "Silverfish Dungeon": [
+   "Removed Content"
+  ],
+  "Sister City": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Skeleton Dungeon": [
+   "Removed Content"
+  ],
+  "Skill Reset Scroll": [
+   "Consumables",
+   "Discontinued Items",
+   "Items",
+   "Scrolls"
+  ],
+  "Sludge Slinger (pre-1.20 mob)": [
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of the Emerald Trail",
+   "Removed Content"
+  ],
+  "Snow Armour Merchant": [
+   "Merchants",
+   "Removed Content"
+  ],
+  "Soldier": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Solitary Gert": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Soul Points": [
+   "Core Mechanics",
+   "Removed Content"
+  ],
+  "Sound Proof Earmuff": [
+   "Armour",
+   "Discontinued Items",
+   "Dyed Armour",
+   "Equipment",
+   "Helmets",
+   "Items",
+   "Rare Items",
+   "Untradable Items"
+  ],
+  "Soway": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Sparkling Wiki Cap": [
+   "Items",
+   "Removed Content"
+  ],
+  "Spear Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content"
+  ],
+  "Spider Cave": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Spider Dungeon": [
+   "Removed Content"
+  ],
+  "Spider Guard": [
+   "Has no ingredient drops",
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of the Nivla Woods",
+   "Removed Content"
+  ],
+  "Spiritual Tuner": [
+   "Discontinued Items",
+   "Festival of the Spirits 2021 Items",
+   "Items",
+   "Untradable Items"
+  ],
+  "Squidward": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Stable Story (1.14)": [
+   "Quests",
+   "Removed Content"
+  ],
+  "Star Thief (1.17)": [
+   "Quests",
+   "Removed Content"
+  ],
+  "Star of Transcendence": [
+   "Items",
+   "Removed Content"
+  ],
+  "Studying the Corrupt": [
+   "Dungeon Quests",
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Succoru": [
+   "Removed Content"
+  ],
+  "Sunblight Boots": [
+   "Armour",
+   "Boots",
+   "Discontinued Items",
+   "Equipment",
+   "Items",
+   "Quest Items",
+   "Rare Items"
+  ],
+  "Suspended Flowers": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Swarm": [
+   "Removed Content"
+  ],
+  "Sytis": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Tanzanite": [
+   "Items",
+   "Removed Content"
+  ],
+  "Taproot (Item)": [
+   "Items",
+   "Quest Items",
+   "Removed Content"
+  ],
+  "Taproot (Quest) (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Thanos Vault": [
+   "Area",
+   "Locations",
+   "Removed Content"
+  ],
+  "Tharroli": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "The Angry Village": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "The Belly of the Beast": [
+   "Pages using DynamicPageList3 parser function",
+   "Pages with broken file links",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "The Canary Calls (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Pages with broken file links",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "The Canyon Guides (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "The Fortuneteller": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "The Grootslang Cave": [
+   "Removed Content"
+  ],
+  "The Gurg": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "The Headless Hunt": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "The Hunger of Gerts Part 1 (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "The Hunger of Gerts Part 2 (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "The Lost (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "The Maiden Tower (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "The Mercenary (2.0.4)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "The Nether": [
+   "Locations",
+   "Removed Content",
+   "Territory"
+  ],
+  "The Realm of Light (Quest) (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "The Relic Shrines": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "The Shadow of the Beast (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "The Thanos Vaults": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "The Three Floating Trees": [
+   "Removed Content"
+  ],
+  "The Tower of Amnesia (Quest)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "The Ultimate Weapon (1.20)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "The Wedding Ring": [
+   "Items",
+   "Removed Content"
+  ],
+  "The Worm Holes (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content",
+   "Spoilers"
+  ],
+  "Thieving Rodents": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Tiek": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Togak": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Togak's Dungeon": [
+   "Area",
+   "Locations",
+   "Removed Content",
+   "Spoilers",
+   "Structure"
+  ],
+  "Torold": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Toxic Creeper": [
+   "Has no ingredient drops",
+   "Hostile Mobs",
+   "Minibosses",
+   "Mobs",
+   "Mobs of the Toxic Wastes",
+   "Removed Content"
+  ],
+  "Trained Corrupted": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Trainers": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Troms Mage": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Trunan": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "U-10 Servant Bot": [
+   "Hostile Mobs",
+   "Mobs",
+   "Mobs of the Avos Territory",
+   "Removed Content",
+   "Robots"
+  ],
+  "Unassuming Chicken Plushie": [
+   "Discontinued Items",
+   "Fabled Items",
+   "Festival of the Heroes 2024 Items",
+   "Items",
+   "Plushies",
+   "Trinkets",
+   "Vanity Trinkets"
+  ],
+  "Underice (1.14)": [
+   "Quests",
+   "Removed Content"
+  ],
+  "Underwater (1.19)": [
+   "Pages using DynamicPageList3 parser function",
+   "Quests",
+   "Removed Content"
+  ],
+  "Update Room": [
+   "Locations",
+   "Removed Content",
+   "Site"
+  ],
+  "VIP Town": [
+   "Removed Content"
+  ],
+  "Veekhat": [
+   "Boss Mobs",
+   "Mobs",
+   "NPCs",
+   "Pages using Tabber parser tag",
+   "Quest Bosses",
+   "Removed Content"
+  ],
+  "Veekhat's Cabinet": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Veekhat's Set": [
+   "Armour",
+   "Discontinued Items",
+   "Dyed Armour",
+   "Item Sets",
+   "Items",
+   "Quest Rewards"
+  ],
+  "Vesdar": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Vibrant Augment": [
+   "Crafting Ingredients",
+   "Discontinued Items",
+   "Ingredients with air damage",
+   "Ingredients with earth damage",
+   "Ingredients with fire damage",
+   "Ingredients with positive duration",
+   "Ingredients with thunder damage",
+   "Ingredients with water damage",
+   "Items",
+   "Tier 3 Ingredients",
+   "Weaponsmithing Ingredients",
+   "Woodworking Ingredients"
+  ],
+  "Viraex": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Wand Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content"
+  ],
+  "Water Mini-Dungeon": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "White Powder IV Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content"
+  ],
+  "White Powder VI Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content"
+  ],
+  "White Powder V Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content"
+  ],
+  "Wig Merchant": [
+   "Merchants",
+   "Removed Content"
+  ],
+  "Wild Squid": [
+   "Mobs",
+   "Removed Content"
+  ],
+  "Witch Hut": [
+   "Removed Content"
+  ],
+  "Wizard Fortress": [
+   "Minigames",
+   "Removed Content"
+  ],
+  "Worthington": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Yahya Sapling": [
+   "Discontinued Items",
+   "Festival of the Blizzard 2021 Items",
+   "Festival of the Blizzard 2022 Items",
+   "Items"
+  ],
+  "Yellow Powder IV Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content",
+   "Structure"
+  ],
+  "Yellow Powder VI Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content",
+   "Structure"
+  ],
+  "Yellow Powder V Relic": [
+   "Mobs",
+   "Relics",
+   "Removed Content",
+   "Structure"
+  ],
+  "Yot": [
+   "NPCs",
+   "Removed Content"
+  ],
+  "Zhight Potion": [
+   "Potions",
+   "Removed Content"
+  ],
+  "Zombie Dungeon": [
+   "Removed Content"
+  ]
+ }
+}

@@ -1,0 +1,315 @@
+{
+ "source": "https://wynncraft.wiki.gg/wiki/Caves (Abschnitt Grind Caves, bearbeitet 08.12.2026, gelesen 21.12.2026)",
+ "rows": [
+  {
+   "name": "Mage Remains Cave",
+   "min": 1,
+   "max": 9,
+   "x": -945,
+   "y": 71,
+   "z": -1785,
+   "region": "Emerald Trail",
+   "verbatim": false
+  },
+  {
+   "name": "Zombie Tree",
+   "min": 1,
+   "max": 10,
+   "x": -355,
+   "y": 64,
+   "z": -1413,
+   "region": "Nivla Woods",
+   "verbatim": false
+  },
+  {
+   "name": "Ragni Raider Cave",
+   "min": 4,
+   "max": 14,
+   "x": -790,
+   "y": 70,
+   "z": -1400,
+   "region": "Emerald Trail",
+   "verbatim": false
+  },
+  {
+   "name": "Chronoshade Temple",
+   "min": 6,
+   "max": 16,
+   "x": -370,
+   "y": 65,
+   "z": -1370,
+   "region": "Time Valley",
+   "verbatim": false
+  },
+  {
+   "name": "Mushroom Plain",
+   "min": 10,
+   "max": 15,
+   "x": 630,
+   "y": 38,
+   "z": -2260,
+   "region": "Black Road",
+   "verbatim": false
+  },
+  {
+   "name": "Ravine Chasm Cave",
+   "min": 10,
+   "max": 20,
+   "x": -685,
+   "y": 92,
+   "z": -1380,
+   "region": "Pigmen's Ravine",
+   "verbatim": false
+  },
+  {
+   "name": "Windmill Ruins",
+   "min": 15,
+   "max": 20,
+   "x": 480,
+   "y": 75,
+   "z": -1860,
+   "region": "Nemract Swamp",
+   "verbatim": false
+  },
+  {
+   "name": "Skittering Cave",
+   "min": 16,
+   "max": 26,
+   "x": -175,
+   "y": 66,
+   "z": -2070,
+   "region": "Mount Wynn",
+   "verbatim": false
+  },
+  {
+   "name": "Blackstring Clearing",
+   "min": 20,
+   "max": 30,
+   "x": -175,
+   "y": 66,
+   "z": -2070,
+   "region": "Mount Wynn",
+   "verbatim": false
+  },
+  {
+   "name": "Saint's Row Graveyard",
+   "min": 20,
+   "max": 30,
+   "x": 300,
+   "y": 42,
+   "z": -2075,
+   "region": "Nemract Swamp",
+   "verbatim": false
+  },
+  {
+   "name": "Haunted Pirate Landing",
+   "min": 22,
+   "max": 32,
+   "x": 630,
+   "y": 38,
+   "z": -2260,
+   "region": "Pirate's Bay",
+   "verbatim": false
+  },
+  {
+   "name": "Little Wood Clearing",
+   "min": 25,
+   "max": 35,
+   "x": -610,
+   "y": 105,
+   "z": -1180,
+   "region": "Little Wood",
+   "verbatim": false
+  },
+  {
+   "name": "Gooey Slime Cave Offshoot",
+   "min": 30,
+   "max": 38,
+   "x": 1110,
+   "y": 42,
+   "z": -1935,
+   "region": "Almuj Desert",
+   "verbatim": false
+  },
+  {
+   "name": "Cursed Pyramid",
+   "min": 35,
+   "max": 40,
+   "x": 1300,
+   "y": 78,
+   "z": -2000,
+   "region": "Almuj Desert",
+   "verbatim": false
+  },
+  {
+   "name": "Jackpot Mine",
+   "min": 34,
+   "max": 44,
+   "x": 1500,
+   "y": 130,
+   "z": -1425,
+   "region": "Rymek Mesa",
+   "verbatim": false
+  },
+  {
+   "name": "Llevigar Spider Cave",
+   "min": 35,
+   "max": 50,
+   "x": -2150,
+   "y": 55,
+   "z": -4720,
+   "region": "Llevigar Plains",
+   "verbatim": false
+  },
+  {
+   "name": "Ore Sprite Cave",
+   "min": 39,
+   "max": 51,
+   "x": -1765,
+   "y": 56,
+   "z": -4509,
+   "region": "Karoc Quarry",
+   "verbatim": false
+  },
+  {
+   "name": "Frosted Relic Cave",
+   "min": 40,
+   "max": 50,
+   "x": -355,
+   "y": 23,
+   "z": -290,
+   "region": "Ice Canyon",
+   "verbatim": false
+  },
+  {
+   "name": "Bob's Tomb Antechamber",
+   "min": 45,
+   "max": 55,
+   "x": 250,
+   "y": 75,
+   "z": -760,
+   "region": "Nesaak Tundra",
+   "verbatim": false
+  },
+  {
+   "name": "Pyrocobalt Crater",
+   "min": 55,
+   "max": 60,
+   "x": -845,
+   "y": 50,
+   "z": -3635,
+   "region": "Volcanic Isles",
+   "verbatim": false
+  },
+  {
+   "name": "Reawakened Temple",
+   "min": 55,
+   "max": 65,
+   "x": -705,
+   "y": 13,
+   "z": -275,
+   "region": "Dernel Jungle",
+   "verbatim": false
+  },
+  {
+   "name": "Herb Cave",
+   "min": 50,
+   "max": 70,
+   "x": -500,
+   "y": 70,
+   "z": -810,
+   "region": "Troms Jungle",
+   "verbatim": false
+  },
+  {
+   "name": "Dullahan Gardens Courtyard",
+   "min": 60,
+   "max": 70,
+   "x": -1180,
+   "y": 65,
+   "z": -5660,
+   "region": "Dark Forest",
+   "verbatim": false
+  },
+  {
+   "name": "Defiled Envoy Cave",
+   "min": 65,
+   "max": 80,
+   "x": -575,
+   "y": 26,
+   "z": -590,
+   "region": "Dernel Jungle",
+   "verbatim": true
+  },
+  {
+   "name": "Storm Myconid Cave",
+   "min": 70,
+   "max": 80,
+   "x": -720,
+   "y": 10,
+   "z": -4640,
+   "region": "Light Forest",
+   "verbatim": true
+  },
+  {
+   "name": "Waterfall Cave",
+   "min": 65,
+   "max": 85,
+   "x": -100,
+   "y": 37,
+   "z": -4591,
+   "region": "Gylia Plains",
+   "verbatim": true
+  },
+  {
+   "name": "Canyon Bandit Fort",
+   "min": 80,
+   "max": 85,
+   "x": 225,
+   "y": 79,
+   "z": -5040,
+   "region": "Canyon of the Lost",
+   "verbatim": true
+  },
+  {
+   "name": "Mirror Cave",
+   "min": 95,
+   "max": 100,
+   "x": 1315,
+   "y": 100,
+   "z": -4295,
+   "region": "Sky Islands",
+   "verbatim": true
+  },
+  {
+   "name": "Frozen Fort",
+   "min": 95,
+   "max": 105,
+   "x": 1560,
+   "y": 190,
+   "z": -4585,
+   "region": "Sky Islands",
+   "verbatim": true
+  },
+  {
+   "name": "Corkus Scrapyard",
+   "min": 95,
+   "max": 105,
+   "x": -1435,
+   "y": 72,
+   "z": -2520,
+   "region": "Corkus Island",
+   "verbatim": true
+  },
+  {
+   "name": "Witness Church",
+   "min": 100,
+   "max": 105,
+   "x": 1030,
+   "y": 112,
+   "z": -390,
+   "region": "Eyeball Forest",
+   "verbatim": true
+  }
+ ]
+}

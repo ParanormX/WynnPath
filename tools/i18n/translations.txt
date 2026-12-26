@@ -1,0 +1,1348 @@
+# Übersetzungen: Englisch ¦ Französisch ¦ Spanisch ¦ Italienisch. {} = eingesetzter Wert (gleiche Reihenfolge).
+# Leerzeichen am Anfang/Ende gehören dazu. Generator: tools/i18n/build_lang.py -> assets/wynnpath/i18n/<code>.json
+You wear a crafted or unknown item. I do not know its requirements, so I leave your skill points alone.¦Tu portes un objet fabriqué ou inconnu. Je ne connais pas ses prérequis, je ne touche donc pas à tes points de compétence.¦Llevas un objeto fabricado o desconocido. No conozco sus requisitos, así que no toco tus puntos de habilidad.¦Indossi un oggetto creato o sconosciuto. Non conosco i suoi requisiti, quindi non tocco i tuoi punti abilità.
+Your skill points are not enough to wear all of this gear.¦Tes points de compétence ne suffisent pas pour porter tout cet équipement.¦Tus puntos de habilidad no bastan para llevar todo este equipo.¦I tuoi punti abilità non bastano per indossare tutto questo equipaggiamento.
+No ability to unlock right now: no free ability points for this build.¦Aucune capacité à débloquer pour l'instant : plus de points libres pour ce build.¦Ninguna habilidad que desbloquear ahora: no quedan puntos libres para este build.¦Nessuna abilità da sbloccare ora: nessun punto libero per questa build.
+Level {}: your new points for §e{}§f are ready. Open your inventory and click §aAuto-skill§f.¦Niveau {} : tes nouveaux points pour §e{}§f sont prêts. Ouvre ton inventaire et clique sur §aAuto-skill§f.¦Nivel {}: tus nuevos puntos para §e{}§f están listos. Abre el inventario y pulsa §aAuto-skill§f.¦Livello {}: i nuovi punti per §e{}§f sono pronti. Apri l'inventario e clicca §aAuto-skill§f.
+{} unlocked abilities are not part of this build ({}). Click again within a minute to continue from your current tree, or reset it at an NPC first for the exact build.¦{} capacités débloquées ne font pas partie de ce build ({}). Clique encore dans la minute pour continuer depuis ton arbre actuel, ou réinitialise-le d'abord chez un PNJ pour le build exact.¦{} habilidades desbloqueadas no forman parte de este build ({}). Pulsa otra vez en menos de un minuto para seguir desde tu árbol actual, o reinícialo antes en un PNJ para el build exacto.¦{} abilità sbloccate non fanno parte di questa build ({}). Clicca di nuovo entro un minuto per continuare dal tuo albero attuale, oppure resettalo prima da un PNG per la build esatta.
+Pick a build first.¦Choisis d'abord un build.¦Elige primero un build.¦Scegli prima una build.
+WynnPath: tomes are now included.¦WynnPath : les tomes sont maintenant pris en compte.¦WynnPath: los tomos ya se tienen en cuenta.¦WynnPath: ora i tomi sono inclusi.
+Equipped¦Équipé¦Equipado¦Equipaggiato
+Weapon of another class¦Arme d'une autre classe¦Arma de otra clase¦Arma di un'altra classe
+Put your weapon in the hotbar to compare¦Mets ton arme dans la barre rapide pour comparer¦Pon tu arma en la barra rápida para comparar¦Metti la tua arma nella barra rapida per confrontare
+Needs too many skill points with your gear¦Demande trop de points de compétence avec ton équipement¦Necesita demasiados puntos de habilidad con tu equipo¦Richiede troppi punti abilità con il tuo equipaggiamento
+From level {} (skill points)¦Dès le niveau {} (points de compétence)¦Desde el nivel {} (puntos de habilidad)¦Dal livello {} (punti abilità)
+Needs level {}¦Niveau {} requis¦Requiere nivel {}¦Richiede livello {}
+Crafted: base values not included¦Fabriqué : valeurs de base non incluses¦Fabricado: valores base no incluidos¦Creato: valori base non inclusi
+ (last held)¦ (dernière tenue)¦ (última empuñada)¦ (ultima impugnata)
+Str,Dex,Int,Def,Agi¦For,Dex,Int,Déf,Agi¦Fue,Des,Int,Def,Agi¦For,Des,Int,Dif,Agi
+Only after reskilling: ¦Seulement après redistribution : ¦Solo tras redistribuir: ¦Solo dopo la ridistribuzione:
+Health¦Vie¦Vida¦Vita
+For {}: better in ¦Pour {} : meilleur en ¦Para {}: mejor en ¦Per {}: migliore in
+and ¦et ¦y ¦e
+ more¦ de plus¦ más¦ in più
+Made for: ¦Conçu pour : ¦Hecho para: ¦Fatto per:
+Gains most: ¦Gagne le plus : ¦Gana más: ¦Guadagna di più:
+Lots of health and defence: survives bosses and holds the front.¦Beaucoup de vie et de défense : survit aux boss et tient la ligne.¦Mucha vida y defensa: aguanta jefes y mantiene la primera línea.¦Tanta vita e difesa: sopravvive ai boss e tiene la prima linea.
+Heals and protects the group (raids, dungeons).¦Soigne et protège le groupe (raids, donjons).¦Cura y protege al grupo (raids, mazmorras).¦Cura e protegge il gruppo (raid, dungeon).
+Mana regeneration and cheap spells: cast without a break.¦Régénération de mana et sorts peu chers : lance sans pause.¦Regeneración de maná y hechizos baratos: lanza sin pausa.¦Rigenerazione mana e incantesimi economici: lancia senza sosta.
+Strong normal attacks, few spells. Easy to play.¦Attaques normales puissantes, peu de sorts. Facile à jouer.¦Ataques normales fuertes, pocos hechizos. Fácil de jugar.¦Attacchi normali potenti, pochi incantesimi. Facile da giocare.
+Maximum damage, almost no defence.¦Dégâts maximums, presque aucune défense.¦Daño máximo, casi sin defensa.¦Danno massimo, quasi nessuna difesa.
+Balanced damage and health.¦Dégâts et vie équilibrés.¦Daño y vida equilibrados.¦Danno e vita bilanciati.
+Damage first, usually with an element.¦Les dégâts d'abord, souvent avec un élément.¦El daño primero, normalmente con un elemento.¦Prima il danno, di solito con un elemento.
+Speed and jumps: travel and dodge.¦Vitesse et sauts : voyager et esquiver.¦Velocidad y saltos: viajar y esquivar.¦Velocità e salti: viaggiare e schivare.
+More XP or loot while grinding.¦Plus d'XP ou de butin en farmant.¦Más XP o botín al farmear.¦Più XP o bottino durante il grind.
+Weapon Tome¦Tome d'arme¦Tomo de arma¦Tomo d'arma
+Armour Tome¦Tome d'armure¦Tomo de armadura¦Tomo d'armatura
+Guild Tome¦Tome de guilde¦Tomo de gremio¦Tomo di gilda
+You no longer follow a build.¦Tu ne suis plus aucun build.¦Ya no sigues ningún build.¦Non segui più nessuna build.
+Search builds...¦Chercher un build...¦Buscar builds...¦Cerca build...
+Search item, mob, place...¦Chercher objet, monstre, lieu...¦Buscar objeto, monstruo, lugar...¦Cerca oggetto, mostro, luogo...
+Paste your key here¦Colle ta clé ici¦Pega tu clave aquí¦Incolla qui la tua chiave
+· pathfinder for Wynncraft ·¦· guide pour Wynncraft ·¦· guía para Wynncraft ·¦· guida per Wynncraft ·
+My Gear¦Mon équipement¦Mi equipo¦Mio equip.
+Farming¦Farm¦Farmeo¦Farming
+Settings¦Paramètres¦Ajustes¦Impostazioni
+Weapon: ¦Arme : ¦Arma: ¦Arma:
+difficulty ¦difficulté ¦dificultad ¦difficoltà
+Click: class overview¦Clic : aperçu de la classe¦Clic: vista de la clase¦Clic: panoramica della classe
+All roles¦Tous les rôles¦Todos los roles¦Tutti i ruoli
+No build of this role for this class.¦Aucun build de ce rôle pour cette classe.¦Ningún build de este rol para esta clase.¦Nessuna build di questo ruolo per questa classe.
+Click to filter¦Clic pour filtrer¦Clic para filtrar¦Clic per filtrare
+No build matches. Change the filter or the search.¦Aucun build ne correspond. Change le filtre ou la recherche.¦Ningún build coincide. Cambia el filtro o la búsqueda.¦Nessuna build corrisponde. Cambia filtro o ricerca.
+Difficulty¦Difficulté¦Dificultad¦Difficoltà
+ builds in WynnPath¦ builds dans WynnPath¦ builds en WynnPath¦ build in WynnPath
+Archetypes¦Archétypes¦Arquetipos¦Archetipi
+1 to 3, official ratings¦1 à 3, notes officielles¦1 a 3, valoración oficial¦da 1 a 3, valutazione ufficiale
+Damage¦Dégâts¦Daño¦Danno
+Defence¦Défense¦Defensa¦Difesa
+Range¦Portée¦Alcance¦Portata
+Speed¦Vitesse¦Velocidad¦Velocità
+Show {} builds ▶¦Afficher {} builds ▶¦Mostrar {} builds ▶¦Mostra {} build ▶
+Roles for this class¦Rôles de cette classe¦Roles de esta clase¦Ruoli di questa classe
+None for this class: none of its archetypes is built for it.¦Aucun pour cette classe : aucun de ses archétypes n'est fait pour ça.¦Ninguno para esta clase: ninguno de sus arquetipos está pensado para ello.¦Nessuno per questa classe: nessuno dei suoi archetipi è pensato per questo.
+Click to show them¦Clic pour les afficher¦Clic para mostrarlos¦Clic per mostrarli
+Source: official Wynncraft API (classes and ability trees), 21 Dec 2026. Roles come from what each WynnPath build optimises for.¦Source : API officielle de Wynncraft (classes et arbres de capacités), 21/12/2026. Les rôles viennent de ce que chaque build WynnPath optimise.¦Fuente: API oficial de Wynncraft (clases y árboles de habilidades), 21/12/2026. Los roles salen de lo que optimiza cada build de WynnPath.¦Fonte: API ufficiale di Wynncraft (classi e alberi abilità), 21/12/2026. I ruoli derivano da ciò che ogni build WynnPath ottimizza.
+Budget¦Économique¦Económico¦Economica
+Luxury¦Luxe¦Lujo¦Lusso
+✖ Stop following¦✖ Ne plus suivre¦✖ Dejar de seguir¦✖ Smetti di seguire
+★ Follow this build¦★ Suivre ce build¦★ Seguir este build¦★ Segui questa build
+Gear¦Équipement¦Equipo¦Equipaggiamento
+How to play¦Comment jouer¦Cómo jugar¦Come giocare
+Points & spells¦Points et sorts¦Puntos y hechizos¦Punti e incantesimi
+Your path¦Ton chemin¦Tu camino¦Il tuo percorso
+You now follow §e{}§f. Open your inventory to see what comes next.¦Tu suis maintenant §e{}§f. Ouvre ton inventaire pour voir la suite.¦Ahora sigues §e{}§f. Abre el inventario para ver lo siguiente.¦Ora segui §e{}§f. Apri l'inventario per vedere cosa viene dopo.
+Hover a piece: where it comes from and its price.¦Survole une pièce : d'où elle vient et son prix.¦Pasa el ratón por una pieza: de dónde sale y su precio.¦Passa sopra un pezzo: da dove viene e il suo prezzo.
+Source: ¦Source : ¦Fuente: ¦Fonte:
+Your spells in this build¦Tes sorts dans ce build¦Tus hechizos en este build¦I tuoi incantesimi in questa build
+L = left click, R = right click¦L = clic gauche, R = clic droit¦L = clic izquierdo, R = clic derecho¦L = clic sinistro, R = clic destro
+Skill points at level ¦Points de compétence au niveau ¦Puntos de habilidad en el nivel ¦Punti abilità al livello
+The full gear fits a bit later.¦L'équipement complet passe un peu plus tard.¦El equipo completo encaja un poco más tarde.¦L'equipaggiamento completo va bene un po' più tardi.
+All spells of this class¦Tous les sorts de cette classe¦Todos los hechizos de esta clase¦Tutti gli incantesimi di questa classe
+Your gear, from level {} on¦Ton équipement, à partir du niveau {}¦Tu equipo, desde el nivel {}¦Il tuo equipaggiamento, dal livello {}
+Gear by level¦Équipement par niveau¦Equipo por nivel¦Equipaggiamento per livello
+You have everything for your level¦Tu as tout pour ton niveau¦Tienes todo para tu nivel¦Hai tutto per il tuo livello
+Now¦Maintenant¦Ahora¦Ora
+  (you wear ¦  (tu portes ¦  (llevas ¦  (indossi
+Abilities, in order¦Capacités, dans l'ordre¦Habilidades, en orden¦Abilità, in ordine
+Abilities, continuing from your tree¦Capacités, à partir de ton arbre¦Habilidades, siguiendo tu árbol¦Abilità, continuando dal tuo albero
+Unlocked, but not part of this build:¦Débloqué, mais hors de ce build :¦Desbloqueado, pero fuera de este build:¦Sbloccato, ma non parte di questa build:
+Only after a tree reset:¦Seulement après une réinitialisation de l'arbre :¦Solo tras reiniciar el árbol:¦Solo dopo il reset dell'albero:
+Join a character to compare your gear.¦Rejoins avec un personnage pour comparer ton équipement.¦Entra con un personaje para comparar tu equipo.¦Entra con un personaggio per confrontare l'equipaggiamento.
+Builds that fit what you already have¦Builds adaptés à ce que tu as déjà¦Builds que encajan con lo que ya tienes¦Build adatte a ciò che hai già
+{} gear pieces found, {} abilities read¦{} pièces d'équipement trouvées, {} capacités lues¦{} piezas de equipo encontradas, {} habilidades leídas¦{} pezzi di equipaggiamento trovati, {} abilità lette
+ (open your ability tree once)¦ (ouvre une fois ton arbre de capacités)¦ (abre una vez tu árbol de habilidades)¦ (apri una volta l'albero delle abilità)
+fit¦correspondance¦encaje¦compatibilità
+Abilities ¦Capacités ¦Habilidades ¦Abilità
+Gear ¦Équipement ¦Equipo ¦Equipaggiamento
+Element style ¦Style d'élément ¦Estilo de elemento ¦Stile elemento
+Keep: ¦Garder : ¦Conservar: ¦Tieni:
+Get next: ¦À obtenir ensuite : ¦Lo siguiente: ¦Prossimi:
+Get next¦À obtenir ensuite¦Lo siguiente¦Prossimi
+★ Follow¦★ Suivre¦★ Seguir¦★ Segui
+Details¦Détails¦Detalles¦Dettagli
+For your ability tree: most damage per level range¦Pour ton arbre : le plus de dégâts par tranche de niveaux¦Para tu árbol: el mayor daño por rango de nivel¦Per il tuo albero: il danno massimo per fascia di livello
+Open your ability tree once so I can read it.¦Ouvre une fois ton arbre de capacités pour que je puisse le lire.¦Abre una vez tu árbol de habilidades para que pueda leerlo.¦Apri una volta l'albero delle abilità così posso leggerlo.
+Detected: ¦Détecté : ¦Detectado: ¦Rilevato:
+Calculating… ¦Calcul… ¦Calculando… ¦Calcolo…
+▶ Find best gear per level range¦▶ Trouver le meilleur équipement par tranche¦▶ Buscar el mejor equipo por rango¦▶ Trova l'equipaggiamento migliore per fascia
+↻ Recalculate¦↻ Recalculer¦↻ Recalcular¦↻ Ricalcola
+damage¦dégâts¦daño¦danno
+  · Health ¦  · Vie ¦  · Vida ¦  · Vita
+Skill points: ¦Points de compétence : ¦Puntos de habilidad: ¦Punti abilità:
+Estimate with the WynnPath formula; mana at least as now.¦Estimation avec la formule WynnPath ; mana au moins comme maintenant.¦Estimación con la fórmula de WynnPath; maná al menos como ahora.¦Stima con la formula WynnPath; mana almeno come ora.
+Fits my level¦Adapté à mon niveau¦Para mi nivel¦Adatto al mio livello
+All levels¦Tous les niveaux¦Todos los niveles¦Tutti i livelli
+Nothing here for your level. Switch to "All levels" or search.¦Rien ici pour ton niveau. Passe à « Tous les niveaux » ou cherche.¦Nada aquí para tu nivel. Cambia a «Todos los niveles» o busca.¦Niente qui per il tuo livello. Passa a «Tutti i livelli» o cerca.
+Level unknown¦Niveau inconnu¦Nivel desconocido¦Livello sconosciuto
+ blocks away¦ blocs plus loin¦ bloques de distancia¦ blocchi di distanza
+Why farm here¦Pourquoi farmer ici¦Por qué farmear aquí¦Perché farmare qui
+✔ Marked¦✔ Marqué¦✔ Marcado¦✔ Segnato
+◎ Mark target¦◎ Marquer la cible¦◎ Marcar objetivo¦◎ Segna obiettivo
+Remove mark¦Retirer la marque¦Quitar marca¦Rimuovi segno
+Delete¦Supprimer¦Borrar¦Elimina
++ Save where I stand¦+ Enregistrer ma position¦+ Guardar donde estoy¦+ Salva dove sono
+ON¦OUI¦SÍ¦SÌ
+OFF¦NON¦NO¦NO
+Prepare skill points and tree on level up (you still click to apply)¦Préparer points et arbre au passage de niveau (tu cliques pour appliquer)¦Preparar puntos y árbol al subir de nivel (tú pulsas para aplicar)¦Prepara punti e albero al level up (clicchi tu per applicare)
+Price and compare card when hovering items¦Carte de prix et de comparaison au survol des objets¦Tarjeta de precio y comparación al pasar sobre objetos¦Scheda prezzo e confronto passando sugli oggetti
+Green / red arrows on gear¦Flèches vertes / rouges sur l'équipement¦Flechas verdes / rojas en el equipo¦Frecce verdi / rosse sull'equipaggiamento
+Coloured farm areas on the Wynntils map¦Zones de farm colorées sur la carte Wynntils¦Zonas de farmeo de color en el mapa de Wynntils¦Aree di farming colorate sulla mappa Wynntils
+Inventory overview on the right side¦Aperçu de l'inventaire à droite¦Resumen del inventario a la derecha¦Panoramica inventario sul lato destro
+Auto: ¦Auto : ¦Auto: ¦Auto:
+Design (click to preview; Auto follows your level)¦Design (clic pour prévisualiser ; Auto suit ton niveau)¦Diseño (clic para ver; Auto sigue tu nivel)¦Design (clic per anteprima; Auto segue il tuo livello)
+Market prices for every item¦Prix du marché pour chaque objet¦Precios de mercado para cada objeto¦Prezzi di mercato per ogni oggetto
+Needs a free read-only key from the WynnVentory database. Create it on their page and paste it below. It is stored only on this PC.¦Nécessite une clé gratuite en lecture seule de la base WynnVentory. Crée-la sur leur page et colle-la ci-dessous. Elle reste uniquement sur ce PC.¦Necesita una clave gratuita de solo lectura de la base de datos WynnVentory. Créala en su página y pégala abajo. Solo se guarda en este PC.¦Serve una chiave gratuita di sola lettura del database WynnVentory. Creala sulla loro pagina e incollala qui sotto. Resta solo su questo PC.
+No key: prices show "not known" unless you saw them yourself.¦Sans clé : les prix affichent « inconnu », sauf si tu les as vus toi-même.¦Sin clave: los precios salen como «desconocido», salvo que los hayas visto tú.¦Senza chiave: i prezzi risultano «sconosciuti», a meno che tu non li abbia visti.
+The key was rejected. Remove it and paste it again.¦La clé a été refusée. Retire-la et colle-la à nouveau.¦La clave fue rechazada. Quítala y pégala de nuevo.¦La chiave è stata rifiutata. Rimuovila e incollala di nuovo.
+Key saved. Hover any item to get its price.¦Clé enregistrée. Survole un objet pour voir son prix.¦Clave guardada. Pasa el ratón por un objeto para ver su precio.¦Chiave salvata. Passa su un oggetto per vederne il prezzo.
+Prices you have seen yourself in the trade market: ¦Prix que tu as vus toi-même au marché : ¦Precios que has visto tú en el mercado: ¦Prezzi che hai visto tu al mercato:
+Open key page¦Ouvrir la page des clés¦Abrir la página de claves¦Apri la pagina delle chiavi
+Remove key¦Retirer la clé¦Quitar clave¦Rimuovi chiave
+Hold {} to compare with your character.¦Maintiens {} pour comparer avec ton personnage.¦Mantén {} para comparar con tu personaje.¦Tieni premuto {} per confrontare con il tuo personaggio.
+Recommended ¦Conseillé ¦Recomendado ¦Consigliato
+Average offer ¦Offre moyenne ¦Oferta media ¦Offerta media
+Median offer ¦Offre médiane ¦Oferta mediana ¦Offerta mediana
+Offer for {} looks wrong¦L'offre à {} semble fausse¦La oferta de {} parece errónea¦L'offerta a {} sembra sbagliata
+Database¦Base de données¦Base de datos¦Database
+Seen by you¦Vu par toi¦Visto por ti¦Visto da te
+Add a price key in Settings¦Ajoute une clé de prix dans les paramètres¦Añade una clave de precios en Ajustes¦Aggiungi una chiave prezzi nelle Impostazioni
+Price key was rejected¦Clé de prix refusée¦Clave de precios rechazada¦Chiave prezzi rifiutata
+Powder: ¦Poudre : ¦Polvo: ¦Polvere:
+▲ UPGRADE¦▲ MEILLEUR¦▲ MEJORA¦▲ MIGLIORE
+▼ DOWNGRADE¦▼ MOINS BON¦▼ PEOR¦▼ PEGGIORE
+≈ ABOUT EQUAL¦≈ À PEU PRÈS ÉGAL¦≈ CASI IGUAL¦≈ QUASI UGUALE
+▲ UPGRADE LATER¦▲ MEILLEUR PLUS TARD¦▲ MEJORA MÁS ADELANTE¦▲ MIGLIORE PIÙ AVANTI
+✔ EQUIPPED¦✔ ÉQUIPÉ¦✔ EQUIPADO¦✔ EQUIPAGGIATO
+✔ YOUR STRONGEST WEAPON¦✔ TON ARME LA PLUS FORTE¦✔ TU ARMA MÁS FUERTE¦✔ LA TUA ARMA PIÙ FORTE
+– not compared¦– non comparé¦– sin comparar¦– non confrontato
+For: ¦Pour : ¦Para: ¦Per:
+For (detected): ¦Pour (détecté) : ¦Para (detectado): ¦Per (rilevato):
+empty slot¦emplacement vide¦hueco vacío¦slot vuoto
+Your character (estimate)¦Ton personnage (estimation)¦Tu personaje (estimación)¦Il tuo personaggio (stima)
+Judged by: ¦Jugé sur : ¦Se juzga por: ¦Valutato per:
+Item change¦Changement de la pièce¦Cambio de la pieza¦Cambio del pezzo
+Skill points needed¦Points de compétence requis¦Puntos de habilidad necesarios¦Punti abilità necessari
+Goes into a tome slot of your Character Info. Needs level ¦Va dans un emplacement de tome de ta fiche de personnage. Niveau requis ¦Va en un hueco de tomo de tu información de personaje. Requiere nivel ¦Va in uno slot tomo delle info personaggio. Richiede livello
+Possible values¦Valeurs possibles¦Valores posibles¦Valori possibili
+Comes from: ¦Provient de : ¦Viene de: ¦Proviene da:
+Crafting ingredient¦Ingrédient d'artisanat¦Ingrediente de artesanía¦Ingrediente di crafting
+Crafting material¦Matériau d'artisanat¦Material de artesanía¦Materiale di crafting
+Can become¦Peut devenir¦Puede convertirse en¦Può diventare
+Recipes above level {} (your profession must be that high).¦Recettes au-dessus du niveau {} (ton métier doit être aussi haut).¦Recetas por encima del nivel {} (tu profesión debe llegar a ese nivel).¦Ricette sopra il livello {} (la tua professione deve essere così alta).
+Adds to the crafted item¦Ajoute à l'objet fabriqué¦Añade al objeto fabricado¦Aggiunge all'oggetto creato
+Dropped by: ¦Lâché par : ¦Lo suelta: ¦Rilasciato da:
+Item level about {}-{}. Extra stats come from the ingredients you add.¦Niveau d'objet environ {}-{}. Les stats en plus viennent des ingrédients ajoutés.¦Nivel de objeto aprox. {}-{}. Las estadísticas extra vienen de los ingredientes que añadas.¦Livello oggetto circa {}-{}. Le statistiche extra vengono dagli ingredienti aggiunti.
+Also: feed your mount ({}) or buy housing blocks.¦Aussi : nourrir ta monture ({}) ou acheter des blocs de logement.¦También: alimentar tu montura ({}) o comprar bloques de vivienda.¦Inoltre: nutrire la cavalcatura ({}) o comprare blocchi per la casa.
+Gathered with ¦Récolté avec ¦Se recoge con ¦Raccolto con
+, level ¦, niveau ¦, nivel ¦, livello
+Best spot: ¦Meilleur endroit : ¦Mejor sitio: ¦Posto migliore:
+ (mark it in the Hub under Farming)¦ (marque-le dans le Hub, onglet Farm)¦ (márcalo en el Hub, en Farmeo)¦ (segnalo nell'Hub sotto Farming)
+Healing¦Soins¦Curación¦Cura
+Walk speed¦Vitesse de marche¦Velocidad al andar¦Velocità di camminata
+Loot¦Butin¦Botín¦Bottino
+Major ID gained – ¦Major ID gagnée – ¦Major ID ganada – ¦Major ID ottenuta –
+Major ID lost – ¦Major ID perdue – ¦Major ID perdida – ¦Major ID persa –
+Major IDs are not part of the verdict¦Les Major IDs ne comptent pas dans le verdict¦Las Major IDs no cuentan en el veredicto¦Le Major ID non contano nel verdetto
+Skill points ¦Points de compétence ¦Puntos de habilidad ¦Punti abilità
+{} spell cost¦Coût du sort {}¦Coste del hechizo {}¦Costo incantesimo {}
+ pieces¦ pièces¦ piezas¦ pezzi
+ spawn points¦ points d'apparition¦ puntos de aparición¦ punti di spawn
+Farm areas¦Zones de farm¦Zonas de farmeo¦Aree di farming
+My level¦Mon niveau¦Mi nivel¦Il mio livello
+starting…¦démarrage…¦iniciando…¦avvio…
+Calculation failed¦Le calcul a échoué¦El cálculo falló¦Calcolo non riuscito
+Level ¦Niveau ¦Nivel ¦Livello
+Click: close overview¦Clic : fermer l'aperçu¦Clic: cerrar resumen¦Clic: chiudi panoramica
+Click: open overview¦Clic : ouvrir l'aperçu¦Clic: abrir resumen¦Clic: apri panoramica
+Your gear fits best:¦Ton équipement correspond le mieux à :¦Tu equipo encaja mejor con:¦Il tuo equipaggiamento si adatta meglio a:
+★ Follow this¦★ Suivre¦★ Seguir este¦★ Segui questa
+You follow no build.¦Tu ne suis aucun build.¦No sigues ningún build.¦Non segui nessuna build.
+Browse builds¦Parcourir les builds¦Ver builds¦Sfoglia build
+Target build (your goal):¦Build cible (ton objectif) :¦Build objetivo (tu meta):¦Build obiettivo (il tuo traguardo):
+Stop following this build¦Ne plus suivre ce build¦Dejar de seguir este build¦Smetti di seguire questa build
+✔ Gear complete¦✔ Équipement complet¦✔ Equipo completo¦✔ Equipaggiamento completo
+Still missing for it:¦Il manque encore :¦Aún falta:¦Manca ancora:
+Next from level ¦Prochain dès le niveau ¦Siguiente desde el nivel ¦Prossimo dal livello
+Your skill points¦Tes points de compétence¦Tus puntos de habilidad¦I tuoi punti abilità
+Fitted to the gear you wear now.¦Adapté à l'équipement que tu portes.¦Ajustado al equipo que llevas ahora.¦Adattato all'equipaggiamento che indossi ora.
+✔ Abilities up to date¦✔ Capacités à jour¦✔ Habilidades al día¦✔ Abilità aggiornate
+Next: ¦Suivant : ¦Siguiente: ¦Prossimo:
+Auto-skill¦Auto-skill¦Auto-skill¦Auto-skill
+One click: skill points and ability tree for this build.¦Un clic : points de compétence et arbre de capacités pour ce build.¦Un clic: puntos de habilidad y árbol de habilidades para este build.¦Un clic: punti abilità e albero abilità per questa build.
+Not tradable¦Non échangeable¦No comerciable¦Non scambiabile
+Price: not known (crafted)¦Prix : inconnu (fabriqué)¦Precio: desconocido (fabricado)¦Prezzo: sconosciuto (creato)
+Price: avg ¦Prix : moy. ¦Precio: media ¦Prezzo: media
+Price: from ¦Prix : dès ¦Precio: desde ¦Prezzo: da
+Price: loading...¦Prix : chargement...¦Precio: cargando...¦Prezzo: caricamento...
+Price: not known¦Prix : inconnu¦Precio: desconocido¦Prezzo: sconosciuto
+Price: not known (no price key yet)¦Prix : inconnu (pas encore de clé de prix)¦Precio: desconocido (aún sin clave de precios)¦Prezzo: sconosciuto (ancora nessuna chiave prezzi)
+Marked: ¦Marqué : ¦Marcado: ¦Segnato:
+My spot ¦Mon spot ¦Mi sitio ¦Il mio posto
+Saved: ¦Enregistré : ¦Guardado: ¦Salvato:
+WynnPath farm spots¦Spots de farm WynnPath¦Sitios de farmeo de WynnPath¦Posti di farming WynnPath
+New look unlocked: §e¦Nouveau look débloqué : §e¦Nuevo aspecto desbloqueado: §e¦Nuovo stile sbloccato: §e
+Hold {}: compare¦Maintiens {} : comparer¦Mantén {}: comparar¦Tieni {}: confronta
+Part of your build¦Fait partie de ton build¦Parte de tu build¦Parte della tua build
+Earth¦Terre¦Tierra¦Terra
+Thunder¦Foudre¦Trueno¦Tuono
+Water¦Eau¦Agua¦Acqua
+Fire¦Feu¦Fuego¦Fuoco
+Air¦Air¦Aire¦Aria
+Helmet¦Casque¦Casco¦Elmo
+Chest¦Plastron¦Pechera¦Corazza
+Legs¦Jambières¦Grebas¦Gambali
+Boots¦Bottes¦Botas¦Stivali
+Bracelet¦Bracelet¦Brazalete¦Bracciale
+Necklace¦Collier¦Collar¦Collana
+Weapon¦Arme¦Arma¦Arma
+just now¦à l'instant¦ahora mismo¦proprio ora
+{} min ago¦il y a {} min¦hace {} min¦{} min fa
+{} h ago¦il y a {} h¦hace {} h¦{} h fa
+{} days ago¦il y a {} jours¦hace {} días¦{} giorni fa
+Merchant¦Marchand¦Mercader¦Mercante
+Discovery¦Découverte¦Descubrimiento¦Scoperta
+Drops, chests or trade market¦Butin, coffres ou marché¦Botín, cofres o mercado¦Drop, forzieri o mercato
+Loot chests or trade market¦Coffres à butin ou marché¦Cofres de botín o mercado¦Forzieri bottino o mercato
+Special source¦Source spéciale¦Fuente especial¦Fonte speciale
+From level ¦Dès le niveau ¦Desde el nivel ¦Dal livello
+Where: ¦Où : ¦Dónde: ¦Dove:
+# --- Werte, die per Variable kommen (Rollen, Rubriken, Arten, Designs, Waffen, Klassen)
+Tank¦Tank¦Tanque¦Tank
+Healer¦Soigneur¦Sanador¦Guaritore
+Spell spam¦Spam de sorts¦Spam de hechizos¦Spam di incantesimi
+Main attack¦Attaque normale¦Ataque normal¦Attacco normale
+Glass cannon¦Canon de verre¦Cañón de cristal¦Cannone di vetro
+All-round¦Polyvalent¦Todoterreno¦Tuttofare
+Mobility¦Mobilité¦Movilidad¦Mobilità
+All¦Tous¦Todos¦Tutti
+Beginner¦Débutant¦Principiante¦Principiante
+Strong¦Fort¦Fuerte¦Forte
+Safe¦Sûr¦Seguro¦Sicuro
+Fun¦Fun¦Divertido¦Divertente
+Element¦Élément¦Elemento¦Elemento
+Sets¦Sets¦Sets¦Set
+XP grind¦Grind d'XP¦Farmeo de XP¦Grind XP
+Hotspots¦Points chauds¦Puntos calientes¦Punti caldi
+Ingredients¦Ingrédients¦Ingredientes¦Ingredienti
+Materials¦Matériaux¦Materiales¦Materiali
+My spots¦Mes spots¦Mis sitios¦I miei posti
+Ragni Meadows¦Prairies de Ragni¦Praderas de Ragni¦Prati di Ragni
+Almuj Dunes¦Dunes d'Almuj¦Dunas de Almuj¦Dune di Almuj
+Nesaak Frost¦Givre de Nesaak¦Escarcha de Nesaak¦Gelo di Nesaak
+Olux Swamp¦Marais d'Olux¦Pantano de Olux¦Palude di Olux
+Dark Forest¦Forêt sombre¦Bosque oscuro¦Foresta oscura
+Bow¦Arc¦Arco¦Arco
+Spear¦Lance¦Lanza¦Lancia
+Wand¦Baguette¦Varita¦Bacchetta
+Dagger¦Dague¦Daga¦Pugnale
+Relik¦Relik¦Relik¦Relik
+Archer (Hunter)¦Archer (Chasseur)¦Arquero (Cazador)¦Arciere (Cacciatore)
+Warrior (Knight)¦Guerrier (Chevalier)¦Guerrero (Caballero)¦Guerriero (Cavaliere)
+Mage (Dark Wizard)¦Mage (Sorcier noir)¦Mago (Hechicero oscuro)¦Mago (Stregone oscuro)
+Assassin (Ninja)¦Assassin (Ninja)¦Asesino (Ninja)¦Assassino (Ninja)
+Shaman (Skyseer)¦Chaman (Voyant céleste)¦Chamán (Vidente celeste)¦Sciamano (Veggente celeste)
+Precision is the key to victory. The archer sits comfortably at range to decimate their enemies with powerful projectiles. Evading and dodging enemies attacks is crucial to the playstyle of this class. Archers dish out huge amounts of damage, but aren't so adept at defending themselves.¦La précision est la clé de la victoire. L'archer reste à distance et décime ses ennemis avec de puissants projectiles. Esquiver les attaques est essentiel pour cette classe. Les archers infligent d'énormes dégâts, mais se défendent mal.¦La precisión es la clave de la victoria. El arquero se queda a distancia y diezma a sus enemigos con potentes proyectiles. Esquivar los ataques es esencial en esta clase. Los arqueros hacen muchísimo daño, pero se defienden mal.¦La precisione è la chiave della vittoria. L'arciere resta a distanza e decima i nemici con proiettili potenti. Schivare gli attacchi è fondamentale per questa classe. Gli arcieri infliggono danni enormi, ma si difendono male.
+A good defense is a good offense. Warriors are one of the strongest classes in the game, they can take huge punishment from their enemies and walk away without a scratch. Their multiple crowd control abilities and natural defense makes warriors a formidable foe.¦Une bonne défense est une bonne attaque. Les guerriers sont parmi les classes les plus fortes : ils encaissent d'énormes coups et repartent sans une égratignure. Leur contrôle de foule et leur défense naturelle en font des adversaires redoutables.¦Una buena defensa es un buen ataque. Los guerreros son de las clases más fuertes: aguantan castigos enormes y salen sin un rasguño. Su control de masas y su defensa natural los hacen temibles.¦Una buona difesa è un buon attacco. I guerrieri sono tra le classi più forti: incassano colpi enormi e ne escono senza un graffio. Controllo della folla e difesa naturale li rendono avversari temibili.
+Knowledge is power. Mages are naturally talented in the mystical arts, not only can they produce powerful incantations to destroy enemies, they can also heal allies and protect their friends. Although alone mages are not the most powerful, they are a valuable asset to any team.¦Le savoir est le pouvoir. Les mages maîtrisent les arts mystiques : ils détruisent leurs ennemis avec de puissants sorts, soignent leurs alliés et protègent leurs amis. Seuls, ils ne sont pas les plus forts, mais en équipe ils sont précieux.¦El conocimiento es poder. Los magos dominan las artes místicas: destruyen enemigos con hechizos poderosos, curan a sus aliados y protegen a sus amigos. Solos no son los más fuertes, pero en equipo son muy valiosos.¦La conoscenza è potere. I maghi padroneggiano le arti mistiche: distruggono i nemici con incantesimi potenti, curano gli alleati e proteggono gli amici. Da soli non sono i più forti, ma in squadra sono preziosi.
+The unseen is the deadliest foe. The assassin uses their various stealth spells to swiftly and seamlessly vanquish their opponents. From the shadows they are able to strike multiple times before their enemy knows what hit them. In a duel with an Assassin, one should watch their back.... And their front.¦L'ennemi invisible est le plus mortel. L'assassin utilise ses sorts de furtivité pour vaincre ses adversaires vite et sans bruit. Depuis l'ombre, il frappe plusieurs fois avant que l'ennemi ne comprenne. En duel contre un assassin, surveille tes arrières…. Et ton devant.¦El enemigo invisible es el más letal. El asesino usa sus hechizos de sigilo para vencer rápido y sin ruido. Desde las sombras golpea varias veces antes de que el enemigo se dé cuenta. En un duelo con un asesino, cuida tu espalda…. Y tu frente.¦Il nemico invisibile è il più letale. L'assassino usa gli incantesimi furtivi per sconfiggere gli avversari in fretta e senza rumore. Dall'ombra colpisce più volte prima che il nemico capisca. In duello con un assassino, guardati le spalle…. E anche il davanti.
+The Shaman benefits from powerful buffs, displacement, and crowd-control abilities at the cost of low defences. Using spell combinations, they can aggressively engage large amounts of enemies or simply sit back and support their team.¦Le chaman dispose de puissants buffs, de déplacements et de contrôle de foule, au prix d'une faible défense. Avec des combinaisons de sorts, il attaque de grands groupes ou reste en retrait pour soutenir son équipe.¦El chamán tiene buffs poderosos, desplazamiento y control de masas, a cambio de poca defensa. Con combinaciones de hechizos ataca grandes grupos o se queda atrás apoyando al equipo.¦Lo sciamano ha buff potenti, spostamenti e controllo della folla, al prezzo di una difesa bassa. Con combinazioni di incantesimi attacca grandi gruppi o resta indietro a supportare la squadra.
+Close range burst damage¦Dégâts en rafale à courte portée¦Daño explosivo a corta distancia¦Danno a raffica a corto raggio
+Boltslingers deal massive amounts of hits and excel at close range. (Speed, Damage Burst)¦Les Boltslingers touchent énormément et excellent à courte portée. (Vitesse, rafales de dégâts)¦Los Boltslinger golpean muchísimas veces y destacan a corta distancia. (Velocidad, ráfagas de daño)¦I Boltslinger colpiscono moltissime volte ed eccellono a corto raggio. (Velocità, raffiche di danno)
+Aimed power shots¦Tirs puissants visés¦Disparos potentes apuntados¦Colpi potenti mirati
+Sharpshooters excel at aiming and can deal brutal hits. (Range, Power Shots)¦Les Sharpshooters visent juste et portent des coups brutaux. (Portée, tirs puissants)¦Los Sharpshooter apuntan con precisión y dan golpes brutales. (Alcance, disparos potentes)¦Gli Sharpshooter mirano bene e infliggono colpi brutali. (Portata, colpi potenti)
+Mass damage with traps and beasts¦Dégâts de masse avec pièges et bêtes¦Daño masivo con trampas y bestias¦Danno di massa con trappole e bestie
+Trappers can trap enemies and use beasts. (Delayed Damage, CC)¦Les Trappers piègent leurs ennemis et utilisent des bêtes. (Dégâts différés, contrôle)¦Los Trapper atrapan enemigos y usan bestias. (Daño diferido, control)¦I Trapper intrappolano i nemici e usano bestie. (Danno ritardato, controllo)
+Overwhelming brute force¦Force brute écrasante¦Fuerza bruta abrumadora¦Forza bruta schiacciante
+Fallens can deal massive damage and become stronger when attacked. (Damage, High Risks)¦Les Fallen infligent d'énormes dégâts et deviennent plus forts quand on les attaque. (Dégâts, gros risques)¦Los Fallen hacen un daño enorme y se vuelven más fuertes al ser atacados. (Daño, alto riesgo)¦I Fallen infliggono danni enormi e diventano più forti quando vengono attaccati. (Danno, rischi alti)
+Swift combos¦Combos rapides¦Combos rápidos¦Combo rapide
+Battle Monks are swift holy warriors who excel at close combat. (Combos, Knockback)¦Les Battle Monks sont de rapides guerriers sacrés, forts au corps à corps. (Combos, recul)¦Los Battle Monk son guerreros sagrados rápidos que destacan cuerpo a cuerpo. (Combos, retroceso)¦I Battle Monk sono rapidi guerrieri sacri, forti nel corpo a corpo. (Combo, contraccolpo)
+Steadfast holy protector¦Protecteur sacré inébranlable¦Protector sagrado inquebrantable¦Protettore sacro incrollabile
+Paladins can endure huge hits and support allies. (Resistance, Buffs)¦Les Paladins encaissent d'énormes coups et soutiennent leurs alliés. (Résistance, buffs)¦Los Paladines aguantan golpes enormes y apoyan a sus aliados. (Resistencia, buffs)¦I Paladini sopportano colpi enormi e supportano gli alleati. (Resistenza, buff)
+Bend reality and ramp up¦Plier la réalité et monter en puissance¦Doblar la realidad y crecer¦Piegare la realtà e crescere
+Riftwalkers bend time and space, becoming stronger as fights drag on. (Mobility, Stack Damage)¦Les Riftwalkers plient le temps et l'espace et deviennent plus forts au fil du combat. (Mobilité, dégâts cumulés)¦Los Riftwalker doblan el tiempo y el espacio y se fortalecen cuanto más dura la pelea. (Movilidad, daño acumulado)¦I Riftwalker piegano tempo e spazio e diventano più forti man mano che lo scontro dura. (Mobilità, danno cumulativo)
+Grow from healing¦Grandir en soignant¦Crecer curando¦Crescere curando
+Light Benders support allies and become stronger as they heal. (Support, Buffs)¦Les Light Benders soutiennent leurs alliés et deviennent plus forts en soignant. (Soutien, buffs)¦Los Light Bender apoyan a sus aliados y se fortalecen al curar. (Apoyo, buffs)¦I Light Bender supportano gli alleati e diventano più forti curando. (Supporto, buff)
+Uncontrollable chaotic power¦Puissance chaotique incontrôlable¦Poder caótico incontrolable¦Potere caotico incontrollabile
+Arcanists cause destructive damage and chaos. (Burst Damage, Mana)¦Les Arcanistes causent des dégâts destructeurs et le chaos. (Rafales, mana)¦Los Arcanistas causan daño destructivo y caos. (Daño explosivo, maná)¦Gli Arcanisti causano danni distruttivi e caos. (Danno a raffica, mana)
+Hide and one-shot¦Se cacher et tuer d'un coup¦Esconderse y matar de un golpe¦Nascondersi e uccidere in un colpo
+Shadesteppers hide themselves and deal devastating damage at the right time. (Glass Cannon, Burst Damage)¦Les Shadesteppers se cachent et frappent au bon moment avec des dégâts dévastateurs. (Canon de verre, rafales)¦Los Shadestepper se esconden y golpean en el momento justo con daño devastador. (Cañón de cristal, daño explosivo)¦Gli Shadestepper si nascondono e colpiscono al momento giusto con danni devastanti. (Cannone di vetro, raffica)
+Confuse with clones¦Déstabiliser avec des clones¦Confundir con clones¦Confondere con cloni
+Tricksters summon clones and confuse enemies with various tricks. (CC, Tricks)¦Les Tricksters invoquent des clones et trompent leurs ennemis avec des ruses. (Contrôle, ruses)¦Los Trickster invocan clones y confunden a los enemigos con trucos. (Control, trucos)¦I Trickster evocano cloni e confondono i nemici con trucchi. (Controllo, trucchi)
+Agile combo-heavy fighter¦Combattant agile à combos¦Luchador ágil de combos¦Combattente agile a combo
+Acrobats are agile and combo-heavy fighters. (Combos, Speed)¦Les Acrobats sont des combattants agiles et riches en combos. (Combos, vitesse)¦Los Acrobat son luchadores ágiles llenos de combos. (Combos, velocidad)¦Gli Acrobat sono combattenti agili ricchi di combo. (Combo, velocità)
+Create and order minions¦Créer et commander des serviteurs¦Crear y mandar esbirros¦Creare e comandare servitori
+Summoners use totems and summons to overwhelm enemies. (Summons, Damage)¦Les Summoners submergent leurs ennemis de totems et d'invocations. (Invocations, dégâts)¦Los Summoner abruman a los enemigos con tótems e invocaciones. (Invocaciones, daño)¦I Summoner travolgono i nemici con totem ed evocazioni. (Evocazioni, danno)
+Versatile masked dancer¦Danseur masqué polyvalent¦Bailarín enmascarado versátil¦Danzatore mascherato versatile
+Ritualists create miracles through hymns and dances, and can change state on the fly with masks. (Buffs, Versatility)¦Les Ritualists font des miracles par chants et danses et changent d'état à la volée grâce aux masques. (Buffs, polyvalence)¦Los Ritualist hacen milagros con himnos y danzas y cambian de estado al vuelo con máscaras. (Buffs, versatilidad)¦I Ritualist creano miracoli con inni e danze e cambiano stato al volo con le maschere. (Buff, versatilità)
+Sacrifice blood for power and heals¦Sacrifier son sang pour la puissance et les soins¦Sacrificar sangre por poder y curación¦Sacrificare sangue per potere e cure
+Acolytes use their own health to support others and deal damage. (Support, Damage)¦Les Acolytes utilisent leur propre vie pour soutenir les autres et infliger des dégâts. (Soutien, dégâts)¦Los Acolyte usan su propia vida para apoyar a otros y hacer daño. (Apoyo, daño)¦Gli Acolyte usano la propria vita per supportare gli altri e infliggere danni. (Supporto, danno)
+No WynnPath build uses this: sell it (Blacksmith or trade market)¦Aucun build WynnPath ne l'utilise : vends-le (forgeron ou marché)¦Ningún build de WynnPath lo usa: véndelo (herrero o mercado)¦Nessuna build WynnPath lo usa: vendilo (fabbro o mercato)
+Keep or sell: builds for ¦Garder ou vendre : builds pour ¦Conservar o vender: builds para ¦Tieni o vendi: build per 
+Avg limit¦Limite moy.¦Límite med.¦Limite med.
+Mat.¦Mat.¦Mat.¦Mat.
+Mount feeder¦Mangeoire de monture¦Comedero de montura¦Mangiatoia cavalcatura
+Boss altars¦Autels de boss¦Altares de jefe¦Altari dei boss
+Boss altar: ¦Autel de boss : ¦Altar de jefe: ¦Altare del boss: 
+Categories¦Catégories¦Categorías¦Categorie
+Fill the Feeder in your Enclosure, then start the reminder here. WynnPath tells you in chat when the feeder should be empty. It only counts time and reads nothing from the game.¦Remplis la mangeoire (Feeder) de ton enclos, puis lance le rappel ici. WynnPath te prévient dans le chat quand la mangeoire devrait être vide. Il compte seulement le temps et ne lit rien dans le jeu.¦Llena el comedero (Feeder) de tu cercado y luego inicia aquí el recordatorio. WynnPath te avisa en el chat cuando el comedero debería estar vacío. Solo cuenta el tiempo y no lee nada del juego.¦Riempi la mangiatoia (Feeder) del tuo recinto, poi avvia qui il promemoria. WynnPath ti avvisa in chat quando la mangiatoia dovrebbe essere vuota. Conta solo il tempo e non legge nulla dal gioco.
+Average limit: ¦Limite moyenne : ¦Límite medio: ¦Limite medio: 
+Food: ¦Nourriture : ¦Comida: ¦Cibo: 
+Material¦Matériau¦Material¦Materiale
+Food in the feeder: ¦Nourriture dans la mangeoire : ¦Comida en el comedero: ¦Cibo nella mangiatoia: 
+Per food: ¦Par portion : ¦Por ración: ¦Per porzione: 
+Total: ¦Total : ¦Total: ¦Totale: 
+ (estimated)¦ (estimé)¦ (estimado)¦ (stimato)
+Reminder in: ¦Rappel dans : ¦Recordatorio en: ¦Promemoria tra: 
+Stop¦Arrêter¦Detener¦Ferma
+▶ Start reminder (feeder just filled)¦▶ Lancer le rappel (mangeoire remplie)¦▶ Iniciar recordatorio (comedero recién lleno)¦▶ Avvia promemoria (mangiatoia appena riempita)
+Good to know¦Bon à savoir¦Conviene saber¦Buono a sapersi
+Average limit = the 8 stat limits added up, divided by 8, rounded up (saddle tooltip in the Enclosure). Increased Appetite powerups shorten each feeding by 5/10/15 min; that is not counted here. Energy drains while riding; at 0 the mount is a bit slower and cannot level from powerups. Feeding restores Energy. Whether the feeder keeps going while you are offline is not confirmed; WynnPath counts real time. Source: Wynncraft Wiki, Dec 2026.¦Limite moyenne = les 8 limites de stats additionnées, divisées par 8, arrondies au supérieur (infobulle de la selle dans l'enclos). Les bonus Increased Appetite raccourcissent chaque repas de 5/10/15 min ; ce n'est pas compté ici. L'énergie baisse quand tu chevauches ; à 0, la monture est un peu plus lente et ne monte plus de niveau avec les bonus. Nourrir rend de l'énergie. On ne sait pas si la mangeoire continue hors ligne ; WynnPath compte le temps réel. Source : Wynncraft Wiki, déc. 2026.¦Límite medio = los 8 límites de estadísticas sumados, divididos entre 8 y redondeados hacia arriba (tooltip de la silla en el cercado). Los potenciadores Increased Appetite acortan cada comida 5/10/15 min; eso no se cuenta aquí. La energía baja al montar; a 0 la montura es algo más lenta y no sube de nivel con potenciadores. Alimentar recupera energía. No está confirmado si el comedero sigue sin conexión; WynnPath cuenta el tiempo real. Fuente: Wynncraft Wiki, dic. 2026.¦Limite medio = gli 8 limiti delle statistiche sommati, divisi per 8, arrotondati per eccesso (tooltip della sella nel recinto). I potenziamenti Increased Appetite accorciano ogni pasto di 5/10/15 min; qui non è conteggiato. L'energia cala mentre cavalchi; a 0 la cavalcatura è un po' più lenta e non sale di livello con i potenziamenti. Nutrire ripristina l'energia. Non è confermato se la mangiatoia continua offline; WynnPath conta il tempo reale. Fonte: Wynncraft Wiki, dic. 2026.
+Feeder reminder set: ¦Rappel de mangeoire réglé : ¦Recordatorio del comedero activado: ¦Promemoria mangiatoia impostato: 
+§6Mount: §fyour feeder should be empty now. Refill it at the Enclosure (estimate).¦§6Monture : §fta mangeoire devrait être vide. Remplis-la à l'enclos (estimation).¦§6Montura: §ftu comedero debería estar vacío. Rellénalo en el cercado (estimación).¦§6Cavalcatura: §fla tua mangiatoia dovrebbe essere vuota. Riempila nel recinto (stima).
+
+Search your storage...¦Chercher dans tes coffres...¦Buscar en tu almacén...¦Cerca nel deposito...
+Guild name or tag...¦Nom ou tag de guilde...¦Nombre o etiqueta del gremio...¦Nome o tag della gilda...
+Player name...¦Nom du joueur...¦Nombre del jugador...¦Nome del giocatore...
+Storage¦Stockage¦Almacén¦Deposito
+Records¦Fiches¦Fichas¦Schede
+Storage book¦Carnet de stockage¦Libro de almacén¦Registro del deposito
+Pages remembered: ¦Pages mémorisées : ¦Páginas guardadas: ¦Pagine memorizzate: 
+seen ¦vu ¦visto ¦visto 
+Not found. Open the storage pages once so WynnPath can remember them.¦Introuvable. Ouvre une fois les pages de stockage pour que WynnPath les mémorise.¦No encontrado. Abre una vez las páginas del almacén para que WynnPath las recuerde.¦Non trovato. Apri una volta le pagine del deposito così WynnPath le memorizza.
+Where is my item?¦Où est mon objet ?¦¿Dónde está mi objeto?¦Dov'è il mio oggetto?
+Every bank, block bank, bookshelf and misc bucket page you open is remembered. Search on the left: you see the page an item is on. WynnPath only reads the page you have open; it never clicks or turns pages for you.¦Chaque page de banque, banque de blocs, bibliothèque et sac divers que tu ouvres est mémorisée. Cherche à gauche : tu vois sur quelle page se trouve un objet. WynnPath lit seulement la page ouverte ; il ne clique ni ne tourne jamais les pages à ta place.¦Cada página de banco, banco de bloques, estantería y bolsa varia que abres se guarda. Busca a la izquierda: verás en qué página está un objeto. WynnPath solo lee la página abierta; nunca hace clic ni pasa páginas por ti.¦Ogni pagina di banca, banca dei blocchi, libreria e sacca varia che apri viene memorizzata. Cerca a sinistra: vedi in quale pagina si trova un oggetto. WynnPath legge solo la pagina aperta; non clicca né sfoglia mai al posto tuo.
+Forget all pages¦Oublier toutes les pages¦Olvidar todas las páginas¦Dimentica tutte le pagine
+Durability¦Durabilité¦Durabilidad¦Durabilità
+Nothing you wear or hold shows durability right now.¦Rien de ce que tu portes ou tiens n'affiche de durabilité.¦Nada de lo que llevas o sostienes muestra durabilidad ahora.¦Niente di ciò che indossi o tieni mostra durabilità ora.
+Warn in chat below ¦Alerter dans le chat sous ¦Avisar en el chat por debajo de ¦Avvisa in chat sotto 
+Player¦Joueur¦Jugador¦Giocatore
+Guild¦Guilde¦Gremio¦Gilda
+◎ Look up¦◎ Rechercher¦◎ Consultar¦◎ Cerca
+Me¦Moi¦Yo¦Io
+Data from the official Wynncraft API. Only the name you type is sent. Players can hide parts of their stats.¦Données de l'API officielle de Wynncraft. Seul le nom saisi est envoyé. Les joueurs peuvent masquer une partie de leurs stats.¦Datos de la API oficial de Wynncraft. Solo se envía el nombre que escribes. Los jugadores pueden ocultar parte de sus estadísticas.¦Dati dall'API ufficiale di Wynncraft. Viene inviato solo il nome digitato. I giocatori possono nascondere parte delle statistiche.
+Type a player or guild on the left and press Look up.¦Tape un joueur ou une guilde à gauche et appuie sur Rechercher.¦Escribe un jugador o gremio a la izquierda y pulsa Consultar.¦Scrivi un giocatore o una gilda a sinistra e premi Cerca.
+Loading...¦Chargement...¦Cargando...¦Caricamento...
+Online¦En ligne¦En línea¦Online
+Offline¦Hors ligne¦Desconectado¦Offline
+Guild: ¦Guilde : ¦Gremio: ¦Gilda: 
+First join¦Première connexion¦Primera conexión¦Primo accesso
+Last seen¦Vu pour la dernière fois¦Última vez¦Ultimo accesso
+Playtime¦Temps de jeu¦Tiempo de juego¦Tempo di gioco
+hidden¦masqué¦oculto¦nascosto
+Total level¦Niveau total¦Nivel total¦Livello totale
+Quests¦Quêtes¦Misiones¦Missioni
+Mobs killed¦Monstres tués¦Monstruos eliminados¦Mostri uccisi
+Chests found¦Coffres trouvés¦Cofres encontrados¦Forzieri trovati
+Dungeons¦Donjons¦Mazmorras¦Dungeon
+Lootruns¦Lootruns¦Lootruns¦Lootrun
+World events¦Événements du monde¦Eventos del mundo¦Eventi del mondo
+Wars¦Guerres¦Guerras¦Guerre
+Caves¦Grottes¦Cuevas¦Grotte
+Characters¦Personnages¦Personajes¦Personaggi
+total ¦total ¦total ¦totale 
+Founded¦Fondée¦Fundado¦Fondata
+Members¦Membres¦Miembros¦Membri
+Online now¦En ligne¦En línea ahora¦Online ora
+Territories¦Territoires¦Territorios¦Territori
+No connection to the Wynncraft API.¦Pas de connexion à l'API Wynncraft.¦Sin conexión con la API de Wynncraft.¦Nessuna connessione all'API di Wynncraft.
+Several matches. Use the exact name or the UUID.¦Plusieurs résultats. Utilise le nom exact ou l'UUID.¦Varias coincidencias. Usa el nombre exacto o el UUID.¦Più risultati. Usa il nome esatto o l'UUID.
+This player keeps these stats private.¦Ce joueur garde ces stats privées.¦Este jugador mantiene privadas estas estadísticas.¦Questo giocatore tiene private queste statistiche.
+Not found.¦Introuvable.¦No encontrado.¦Non trovato.
+Too many requests. Try again in a minute.¦Trop de requêtes. Réessaie dans une minute.¦Demasiadas solicitudes. Inténtalo en un minuto.¦Troppe richieste. Riprova tra un minuto.
+The Wynncraft API answered with an error: ¦L'API Wynncraft a répondu par une erreur : ¦La API de Wynncraft respondió con un error: ¦L'API di Wynncraft ha risposto con un errore: 
+Bank¦Banque¦Banco¦Banca
+Character bank¦Banque du personnage¦Banco del personaje¦Banca del personaggio
+Block bank¦Banque de blocs¦Banco de bloques¦Banca dei blocchi
+Bookshelf¦Bibliothèque¦Estantería¦Libreria
+Misc bucket¦Sac divers¦Bolsa varia¦Sacca varia
+page ¦page ¦página ¦pagina 
+Inventory¦Inventaire¦Inventario¦Inventario
+§cLow durability: §f¦§cDurabilité faible : §f¦§cDurabilidad baja: §f¦§cDurabilità bassa: §f
+Keywords, comma separated¦Mots-clés, séparés par des virgules¦Palabras clave, separadas por comas¦Parole chiave, separate da virgole
+Compare up to 3 items: hover an item and press {}.¦Compare jusqu'à 3 objets : survole un objet et appuie sur {}.¦Compara hasta 3 objetos: pasa el ratón por un objeto y pulsa {}.¦Confronta fino a 3 oggetti: passa sopra un oggetto e premi {}.
+Pinned items¦Objets épinglés¦Objetos fijados¦Oggetti fissati
+Clear¦Vider¦Vaciar¦Svuota
+Press {} over another item to add it.¦Appuie sur {} sur un autre objet pour l'ajouter.¦Pulsa {} sobre otro objeto para añadirlo.¦Premi {} su un altro oggetto per aggiungerlo.
+Top¦Classement¦Clasificación¦Classifica
+Official Wynncraft API · updates every 10 minutes¦API officielle de Wynncraft · mise à jour toutes les 10 minutes¦API oficial de Wynncraft · se actualiza cada 10 minutos¦API ufficiale di Wynncraft · aggiornata ogni 10 minuti
+(hidden)¦(masqué)¦(oculto)¦(nascosto)
+Some details are private.¦Certains détails sont privés.¦Algunos detalles son privados.¦Alcuni dettagli sono privati.
+Deaths¦Morts¦Muertes¦Morti
+Professions¦Métiers¦Profesiones¦Professioni
+Chat sound¦Son du chat¦Sonido del chat¦Suono della chat
+Sound when someone writes my name¦Son quand quelqu'un écrit mon nom¦Sonido cuando alguien escribe mi nombre¦Suono quando qualcuno scrive il mio nome
+Also on these words (only chat you receive anyway):¦Aussi pour ces mots (seulement le chat que tu reçois déjà) :¦También con estas palabras (solo el chat que ya recibes):¦Anche con queste parole (solo la chat che ricevi comunque):
+Unknown entry.¦Entrée inconnue.¦Entrada desconocida.¦Voce sconosciuta.
+Level¦Niveau¦Nivel¦Livello
+Damage per second¦Dégâts par seconde¦Daño por segundo¦Danni al secondo
+Powder slots¦Emplacements de poudre¦Huecos de polvo¦Slot per polveri
+Skill point bonus¦Bonus de points de compétence¦Bonificación de puntos de habilidad¦Bonus punti abilità
+§7Only normal gear can be pinned.¦§7Seul l'équipement normal peut être épinglé.¦§7Solo se puede fijar equipo normal.¦§7Si può fissare solo l'equipaggiamento normale.
+§6📌 Pinned §f¦§6📌 Épinglé : §f¦§6📌 Fijado: §f¦§6📌 Fissato: §f
+, compare in the hub under My Gear)¦, comparaison dans le Hub sous Mon équipement)¦, compara en el Hub en Mi equipo)¦, confronta nell'Hub sotto Il mio equipaggiamento)
+§7Unpinned §f¦§7Retiré : §f¦§7Quitado: §f¦§7Rimosso: §f
+Combat level¦Niveau de combat¦Nivel de combate¦Livello di combattimento
+Content done¦Contenu terminé¦Contenido completado¦Contenuti completati
+Best character¦Meilleur personnage¦Mejor personaje¦Miglior personaggio
+Raid: Colossus¦Raid : Colosse¦Raid: Coloso¦Raid: Colosso
+Raid: Nameless Anomaly¦Raid : Anomalie sans nom¦Raid: Anomalía sin nombre¦Raid: Anomalia senza nome
+Guilds: level¦Guildes : niveau¦Gremios: nivel¦Gilde: livello
+Guilds: territories¦Guildes : territoires¦Gremios: territorios¦Gilde: territori
+Guilds: wars¦Guildes : guerres¦Gremios: guerras¦Gilde: guerre
+Guilds: raids¦Guildes : raids¦Gremios: raids¦Gilde: raid
+Woodcutting¦Bûcheronnage¦Tala¦Taglialegna
+Mining¦Minage¦Minería¦Estrazione
+Fishing¦Pêche¦Pesca¦Pesca
+Alchemism¦Alchimie¦Alquimia¦Alchimia
+Armouring¦Armurerie¦Armería¦Armatura
+Cooking¦Cuisine¦Cocina¦Cucina
+Jeweling¦Joaillerie¦Joyería¦Gioielleria
+Scribing¦Scribe¦Escribano¦Scrittura
+Tailoring¦Couture¦Sastrería¦Sartoria
+Weaponsmithing¦Forge d'armes¦Forja de armas¦Forgiatura armi
+Woodworking¦Menuiserie¦Carpintería¦Falegnameria
+pathfinder for Wynncraft¦guide pour Wynncraft¦guía para Wynncraft¦guida per Wynncraft
+Not on a character¦Aucun personnage choisi¦Ningún personaje elegido¦Nessun personaggio scelto
+Start¦Accueil¦Inicio¦Inizio
+Welcome to WynnPath¦Bienvenue dans WynnPath¦Bienvenido a WynnPath¦Benvenuto in WynnPath
+Join a character on Wynncraft. Then this page shows your next build step, a farm spot for your level and your saved comparisons.¦Choisis un personnage sur Wynncraft. Cette page montre alors ta prochaine étape de build, un lieu de farm pour ton niveau et tes comparaisons enregistrées.¦Elige un personaje en Wynncraft. Entonces esta página muestra tu siguiente paso de build, un lugar de farmeo para tu nivel y tus comparaciones guardadas.¦Scegli un personaggio su Wynncraft. Questa pagina mostrerà il prossimo passo della build, un posto di farming per il tuo livello e i confronti salvati.
+ pages¦ pages¦ páginas¦ pagine
+Mount feed¦Nourriture de monture¦Comida de montura¦Cibo della cavalcatura
+no timer¦pas de minuteur¦sin temporizador¦nessun timer
+trough empty¦mangeoire vide¦comedero vacío¦mangiatoia vuota
+left ¦reste ¦quedan ¦restano 
+Your next step¦Ta prochaine étape¦Tu siguiente paso¦Il tuo prossimo passo
+You follow no build yet. Pick one that fits your class and level.¦Tu ne suis encore aucun build. Choisis-en un adapté à ta classe et ton niveau.¦Aún no sigues ningún build. Elige uno que encaje con tu clase y nivel.¦Non segui ancora nessuna build. Scegline una adatta alla tua classe e al tuo livello.
+Choose a build¦Choisir un build¦Elegir un build¦Scegli una build
+You have every part for this level.¦Tu as toutes les pièces pour ce niveau.¦Tienes todas las piezas para este nivel.¦Hai tutti i pezzi per questo livello.
+ parts missing (red).¦ pièces manquantes (rouge).¦ piezas faltan (rojo).¦ pezzi mancanti (rosso).
+Open build¦Ouvrir le build¦Abrir build¦Apri build
+Farm tip for you¦Conseil de farm pour toi¦Consejo de farmeo para ti¦Consiglio di farming per te
+No grind spot known for your level.¦Aucun lieu de grind connu pour ton niveau.¦No se conoce ningún lugar de grindeo para tu nivel.¦Nessun posto di grinding noto per il tuo livello.
+ blocks¦ blocs¦ bloques¦ blocchi
+Set waypoint¦Placer un repère¦Poner punto de ruta¦Imposta waypoint
+Compare¦Comparer¦Comparar¦Confronta
+Full comparison¦Comparaison complète¦Comparación completa¦Confronto completo
+One unlocked ability is not part of this build ({}). Click again within a minute to continue from your current tree, or reset it at an NPC first for the exact build.¦Une capacité débloquée ne fait pas partie de ce build ({}). Clique encore dans la minute pour continuer depuis ton arbre actuel, ou réinitialise-le d'abord chez un PNJ pour le build exact.¦Una habilidad desbloqueada no forma parte de este build ({}). Pulsa otra vez en menos de un minuto para seguir desde tu árbol actual, o reinícialo antes en un PNJ para el build exacto.¦Un'abilità sbloccata non fa parte di questa build ({}). Clicca di nuovo entro un minuto per continuare dal tuo albero attuale, oppure resettalo prima da un PNG per la build esatta.
+Farm spots¦Lieux de farm¦Lugares de farmeo¦Posti di farming
+§aClick: remove waypoint¦§aClic : retirer le repère¦§aClic: quitar punto de ruta¦§aClic: rimuovi waypoint
+§aClick: set waypoint¦§aClic : placer comme repère¦§aClic: poner como punto de ruta¦§aClic: imposta come waypoint
+No bomb on your world¦Aucune bombe sur ton monde¦Ninguna bomba en tu mundo¦Nessuna bomba nel tuo mondo
+ · +{} more¦ · +{} de plus¦ · +{} más¦ · +{} altre
+Bomb clock¦Horloge des bombes¦Reloj de bombas¦Orologio delle bombe
+Only bombs announced in your own chat.¦Seulement les bombes annoncées dans ton propre chat.¦Solo bombas anunciadas en tu propio chat.¦Solo bombe annunciate nella tua chat.
+Bomb clock on screen (bombs on your world)¦Horloge des bombes à l'écran (bombes sur ton monde)¦Reloj de bombas en pantalla (bombas en tu mundo)¦Orologio delle bombe a schermo (bombe nel tuo mondo)
+Map images are still loading…¦Les images de la carte chargent encore…¦Las imágenes del mapa aún se están cargando…¦Le immagini della mappa si stanno ancora caricando…
+Map¦Carte¦Mapa¦Mappa
+Back¦Retour¦Volver¦Indietro
+Me¦Moi¦Yo¦Io
+My spots¦Mes lieux¦Mis lugares¦I miei posti
+Boss altars¦Autels de boss¦Altares de jefe¦Altari dei boss
+Grind spots¦Lieux de grind¦Lugares de grindeo¦Posti di grind
+Mob hotspots¦Zones de mobs¦Zonas de mobs¦Zone di mob
+Raids¦Raids¦Raids¦Raid
+Dungeons¦Donjons¦Mazmorras¦Dungeon
+Ultimate discoveries¦Découvertes ultimes¦Descubrimientos definitivos¦Scoperte supreme
+Fast travel¦Voyage rapide¦Viaje rápido¦Viaggio rapido
+Blacksmith, identifier, market¦Forgeron, identificateur, marché¦Herrero, identificador, mercado¦Fabbro, identificatore, mercato
+Caves¦Grottes¦Cuevas¦Grotte
+Quests¦Quêtes¦Misiones¦Missioni
+Material spots¦Lieux de matériaux¦Lugares de materiales¦Posti di materiali
+Crafting stations¦Stations d'artisanat¦Estaciones de artesanía¦Stazioni di artigianato
+Merchants¦Marchands¦Mercaderes¦Mercanti
+Territory names¦Noms des territoires¦Nombres de territorios¦Nomi dei territori
+§7Click: hide¦§7Clic : masquer¦§7Clic: ocultar¦§7Clic: nascondi
+§7Click: show¦§7Clic : afficher¦§7Clic: mostrar¦§7Clic: mostra
+Map point¦Point de carte¦Punto del mapa¦Punto mappa
+now¦maintenant¦ahora¦adesso
+The clipboard is empty.¦Le presse-papiers est vide.¦El portapapeles está vacío.¦Gli appunti sono vuoti.
+Only a link was copied. Copy the item list instead (on the build page: copy for sharing), then click again.¦Seul un lien a été copié. Copie plutôt la liste des objets (sur la page du build : copier pour partager), puis clique à nouveau.¦Solo se copió un enlace. Copia la lista de objetos (en la página del build: copiar para compartir) y vuelve a pulsar.¦È stato copiato solo un link. Copia invece la lista degli oggetti (nella pagina della build: copia per condividere), poi clicca di nuovo.
+No weapon found, so the class is unclear.¦Aucune arme trouvée, la classe est donc incertaine.¦No se encontró ningún arma, así que la clase no está clara.¦Nessuna arma trovata, quindi la classe non è chiara.
+Build imported: {} items¦Build importé : {} objets¦Build importado: {} objetos¦Build importata: {} oggetti
+, unknown: ¦, inconnus : ¦, desconocidos: ¦, sconosciuti: 
+Paste build¦Coller un build¦Pegar build¦Incolla build
+Copy a build's item list (one item per line, e.g. on a build planner page: copy for sharing), then click here.¦Copie la liste des objets d'un build (un objet par ligne, p. ex. sur une page de planification : copier pour partager), puis clique ici.¦Copia la lista de objetos de un build (un objeto por línea, p. ej. en una página de planificación: copiar para compartir) y pulsa aquí.¦Copia la lista degli oggetti di una build (un oggetto per riga, ad es. in una pagina di pianificazione: copia per condividere), poi clicca qui.
+Read on your computer only, nothing is sent.¦Lu uniquement sur ton ordinateur, rien n'est envoyé.¦Se lee solo en tu ordenador, no se envía nada.¦Letto solo sul tuo computer, non viene inviato nulla.
+✖ Remove¦✖ Retirer¦✖ Quitar¦✖ Rimuovi
+Annihilation clock on screen (chat notice and official API)¦Horloge d'Annihilation à l'écran (annonce du chat et API officielle)¦Reloj de Annihilation en pantalla (aviso del chat y API oficial)¦Orologio di Annihilation a schermo (annuncio in chat e API ufficiale)
+Mark legacy items (no longer obtainable, gold corners)¦Marquer les anciens objets (plus obtenables, coins dorés)¦Marcar objetos antiguos (ya no obtenibles, esquinas doradas)¦Segna gli oggetti vecchi (non più ottenibili, angoli dorati)
+Classic tooltip (plain text, no symbols)¦Infobulle classique (texte simple, sans symboles)¦Descripción clásica (texto simple, sin símbolos)¦Tooltip classico (testo semplice, senza simboli)
+Legacy item: removed from the game, a collector's piece¦Ancien objet : retiré du jeu, une pièce de collection¦Objeto antiguo: eliminado del juego, una pieza de colección¦Oggetto vecchio: rimosso dal gioco, un pezzo da collezione
+Legacy item: can no longer be obtained, think twice before selling¦Ancien objet : plus obtenable, réfléchis avant de le vendre¦Objeto antiguo: ya no se puede conseguir, piénsalo antes de venderlo¦Oggetto vecchio: non più ottenibile, pensaci prima di venderlo
+Bank overview¦Vue de la banque¦Vista del banco¦Vista della banca
+Search all pages¦Chercher partout¦Buscar en todas¦Cerca ovunque
+Change item size¦Changer la taille des objets¦Cambiar el tamaño de los objetos¦Cambia la dimensione degli oggetti
+Hide the overview¦Masquer la vue¦Ocultar la vista¦Nascondi la vista
+Page ¦Page ¦Página ¦Pagina 
+Not on any remembered page.¦Sur aucune page mémorisée.¦En ninguna página recordada.¦In nessuna pagina ricordata.
+This page is open right now.¦Cette page est ouverte en ce moment.¦Esta página está abierta ahora.¦Questa pagina è aperta ora.
+Not opened yet.¦Pas encore ouverte.¦Aún sin abrir.¦Non ancora aperta.
+Click: rename¦Clic : renommer¦Clic: renombrar¦Clic: rinomina
+Open this page once.¦Ouvre cette page une fois.¦Abre esta página una vez.¦Apri questa pagina una volta.
+Name, Enter¦Nom, Entrée¦Nombre, Intro¦Nome, Invio
+Pages seen: ¦Pages vues : ¦Páginas vistas: ¦Pagine viste: 
+Slots used: ¦Emplacements occupés : ¦Espacios ocupados: ¦Spazi occupati: 
+Take and store items only in the open page (green). Turn pages yourself.¦Prends et dépose les objets seulement dans la page ouverte (verte). Tourne les pages toi-même.¦Coge y guarda objetos solo en la página abierta (verde). Pasa las páginas tú mismo.¦Prendi e deposita oggetti solo nella pagina aperta (verde). Le pagine le giri tu.
+Hits: ¦Résultats : ¦Resultados: ¦Risultati: 
+p. ¦p. ¦p. ¦p. 
+e.g. 12 Aeolipile, then Enter¦ex. 12 Aeolipile, puis Entrée¦p. ej. 12 Aeolipile y luego Intro¦es. 12 Aeolipile, poi Invio
+Search the history¦Chercher dans l'historique¦Buscar en el historial¦Cerca nella cronologia
+Hide lines with these words¦Masquer les lignes avec ces mots¦Ocultar líneas con estas palabras¦Nascondi le righe con queste parole
+Tools¦Outils¦Herramientas¦Strumenti
+Bank overview next to the open bank¦Vue de la banque à côté de la banque ouverte¦Vista del banco junto al banco abierto¦Vista della banca accanto alla banca aperta
+Potion¦Potion¦Poción¦Pozione
+No HUD line is switched on.¦Aucune ligne n'est activée.¦No hay ninguna línea activada.¦Nessuna riga è attiva.
+Drag the block to where you want it.¦Fais glisser le bloc où tu veux.¦Arrastra el bloque adonde quieras.¦Trascina il blocco dove vuoi.
+Done¦Terminé¦Hecho¦Fatto
+Shopping list¦Liste de courses¦Lista de la compra¦Lista della spesa
+No raid counted yet. Finish one and it shows up here with time, average and best run.¦Aucun raid compté pour l'instant. Termines-en un et il apparaîtra ici avec temps, moyenne et meilleur passage.¦Aún no hay raids contadas. Termina una y aparecerá aquí con tiempo, media y mejor marca.¦Ancora nessun raid contato. Finiscine uno e comparirà qui con tempo, media e record.
+Failed¦Échoués¦Fallidas¦Falliti
+Best¦Meilleur¦Mejor¦Migliore
+Last¦Dernier¦Última¦Ultimo
+Since the game started: ¦Depuis le lancement du jeu : ¦Desde que abriste el juego: ¦Dall'avvio del gioco: 
+ per hour¦ par heure¦ por hora¦ all'ora
+Raids without a mythic aspect: ¦Raids sans aspect mythique : ¦Raids sin aspecto mítico: ¦Raid senza aspetto mitico: 
+Raids without a mythic tome: ¦Raids sans tome mythique : ¦Raids sin tomo mítico: ¦Raid senza tomo mitico: 
+Join a character first.¦Choisis d'abord un personnage.¦Entra primero con un personaje.¦Entra prima con un personaggio.
+Lv ¦Niv. ¦Nv. ¦Liv. 
+ XP per minute¦ XP par minute¦ XP por minuto¦ XP al minuto
+Next level in about ¦Niveau suivant dans environ ¦Siguiente nivel en unos ¦Prossimo livello tra circa 
+Levels to your goal: ¦Niveaux jusqu'à ton objectif : ¦Niveles hasta tu meta: ¦Livelli al tuo obiettivo: 
++ sets a goal¦+ fixe un objectif¦+ fija una meta¦+ imposta un obiettivo
+Write what you need, for example "12 Aeolipile". WynnPath counts what already lies in your storage and inventory.¦Écris ce qu'il te faut, par exemple « 12 Aeolipile ». WynnPath compte ce qui se trouve déjà dans ton stockage et ton inventaire.¦Escribe lo que necesitas, por ejemplo «12 Aeolipile». WynnPath cuenta lo que ya hay en tu almacén y tu inventario.¦Scrivi cosa ti serve, per esempio "12 Aeolipile". WynnPath conta quello che è già nel deposito e nell'inventario.
+You have none of it yet.¦Tu n'en as pas encore.¦Aún no tienes ninguno.¦Non ne hai ancora.
+Add missing build parts¦Ajouter les pièces de build manquantes¦Añadir piezas que faltan del build¦Aggiungi i pezzi mancanti della build
+Follow a build first.¦Suis d'abord un build.¦Sigue primero un build.¦Segui prima una build.
+ parts added to the shopping list.¦ pièces ajoutées à la liste de courses.¦ piezas añadidas a la lista de la compra.¦ pezzi aggiunti alla lista della spesa.
+Remove finished¦Retirer les terminés¦Quitar los completos¦Rimuovi i completati
+Your own lines on screen. Potions and totems are also shown by Wynntils, switch them on here only if you turned that off there.¦Tes propres lignes à l'écran. Wynntils affiche aussi les potions et les totems : active-les ici seulement si tu les as désactivés là-bas.¦Tus propias líneas en pantalla. Wynntils también muestra pociones y tótems: actívalos aquí solo si los has desactivado allí.¦Le tue righe a schermo. Anche Wynntils mostra pozioni e totem: attivali qui solo se li hai disattivati lì.
+Move the block¦Déplacer le bloc¦Mover el bloque¦Sposta il blocco
+Sound on private messages¦Son pour les messages privés¦Sonido en mensajes privados¦Suono per i messaggi privati
+Hide the same line within 30 seconds¦Masquer la même ligne pendant 30 secondes¦Ocultar la misma línea durante 30 segundos¦Nascondi la stessa riga per 30 secondi
+Chat history (click copies the line). Hidden so far: ¦Historique du chat (un clic copie la ligne). Masquées : ¦Historial del chat (un clic copia la línea). Ocultas: ¦Cronologia chat (un clic copia la riga). Nascoste: 
+Nothing yet.¦Rien pour l'instant.¦Nada todavía.¦Ancora niente.
+Line copied.¦Ligne copiée.¦Línea copiada.¦Riga copiata.
+Raid time and room¦Temps et salle du raid¦Tiempo y sala de la raid¦Tempo e stanza del raid
+Lowest durability¦Durabilité la plus basse¦Durabilidad más baja¦Durabilità più bassa
+Profession after gathering or crafting¦Métier après récolte ou fabrication¦Profesión tras recolectar o fabricar¦Professione dopo raccolta o creazione
+Potions, scrolls and effects¦Potions, parchemins et effets¦Pociones, pergaminos y efectos¦Pozioni, pergamene ed effetti
+Shaman totems¦Totems de chaman¦Tótems de chamán¦Totem dello sciamano
+FPS and ping¦FPS et ping¦FPS y ping¦FPS e ping
+What the overview shows¦Ce que l'aperçu affiche¦Qué muestra la vista general¦Cosa mostra la panoramica
+Hide empty pages¦Masquer les pages vides¦Ocultar páginas vacías¦Nascondi le pagine vuote
+Hide pages never opened¦Masquer les pages jamais ouvertes¦Ocultar páginas nunca abiertas¦Nascondi le pagine mai aperte
+Search without the open page¦Chercher sans la page ouverte¦Buscar sin la página abierta¦Cerca senza la pagina aperta
+All pages are hidden.¦Toutes les pages sont masquées.¦Todas las páginas están ocultas.¦Tutte le pagine sono nascoste.
+Crafter bags¦Sacs d'artisan¦Bolsas de artesano¦Borse da artigiano
+Click: search all pages¦Clic : chercher dans toutes les pages¦Clic: buscar en todas las páginas¦Clic: cerca in tutte le pagine
+Your name¦Ton nom¦Tu nombre¦Il tuo nome
+Search raid or party member¦Chercher un raid ou un coéquipier¦Buscar raid o compañero¦Cerca raid o compagno
+Leave out effects with these words¦Ignorer les effets contenant ces mots¦Omitir efectos con estas palabras¦Ignora gli effetti con queste parole
+No season found.¦Aucune saison trouvée.¦Ninguna temporada encontrada.¦Nessuna stagione trovata.
+ (guild raids)¦ (raids de guilde)¦ (raids de gremio)¦ (raid di gilda)
+Corrupted: ¦Corrompus : ¦Corruptas: ¦Corrotti: 
+In browser¦Navigateur¦Navegador¦Nel browser
+Raids one by one¦Raids en détail¦Raids en detalle¦Raid in dettaglio
+Guild raids: ¦Raids de guilde : ¦Raids de gremio: ¦Raid di gilda: 
+Dungeons one by one¦Donjons en détail¦Mazmorras en detalle¦Dungeon in dettaglio
+Places in the leaderboards¦Places dans les classements¦Puestos en las clasificaciones¦Posizioni nelle classifiche
+Quests done¦Quêtes terminées¦Misiones completadas¦Missioni completate
+Still open¦Encore à faire¦Pendientes¦Ancora da fare
+Only quests with a start point on the official map; a few are missing there.¦Seulement les quêtes ayant un point de départ sur la carte officielle ; quelques-unes y manquent.¦Solo misiones con punto de inicio en el mapa oficial; allí faltan algunas.¦Solo missioni con punto di inizio sulla mappa ufficiale; alcune lì mancano.
+Contributed XP: ¦XP apportée : ¦XP aportada: ¦XP contribuita: 
+In the guild since: ¦Dans la guilde depuis : ¦En el gremio desde: ¦Nella gilda dal: 
+Last seen: ¦Vu pour la dernière fois : ¦Visto por última vez: ¦Visto l'ultima volta: 
+Click: open the record¦Clic : ouvrir la fiche¦Clic: abrir la ficha¦Clic: apri la scheda
+Nobody is online right now.¦Personne n'est en ligne pour l'instant.¦Ahora mismo no hay nadie en línea.¦Al momento nessuno è online.
+Colour-blind mode (blue and orange instead of green and red)¦Mode daltonien (bleu et orange au lieu de vert et rouge)¦Modo daltónico (azul y naranja en lugar de verde y rojo)¦Modalità daltonici (blu e arancione invece di verde e rosso)
+Drag each block to where you want it. Right-click: back to its old place.¦Glisse chaque bloc où tu veux. Clic droit : retour à sa place d'origine.¦Arrastra cada bloque donde quieras. Clic derecho: vuelve a su sitio.¦Trascina ogni blocco dove vuoi. Clic destro: torna al suo posto.
+Reset all¦Tout réinitialiser¦Restablecer todo¦Ripristina tutto
+Notice¦Annonce¦Aviso¦Avviso
+Keyword, broken item, ending effect¦Mot-clé, objet cassé, effet qui se termine¦Palabra clave, objeto roto, efecto que termina¦Parola chiave, oggetto rotto, effetto in scadenza
+New best time!¦Nouveau record !¦¡Nuevo récord!¦Nuovo record!
+All time¦Toujours¦Siempre¦Sempre
+24 hours¦24 heures¦24 horas¦24 ore
+ days¦ jours¦ días¦ giorni
+Done and failed¦Réussis et échoués¦Completadas y falladas¦Riusciti e falliti
+Really?¦Vraiment ?¦¿Seguro?¦Davvero?
+Start again¦Recommencer¦Empezar de nuevo¦Ricomincia
+This session: ¦Cette session : ¦Esta sesión: ¦Questa sessione: 
+Raid (click: rooms)¦Raid (clic : salles)¦Raid (clic: salas)¦Raid (clic: stanze)
+Runs: ¦Parties : ¦Partidas: ¦Tentativi: 
+(click opens one)¦(clic pour ouvrir)¦(clic para abrir)¦(clic per aprire)
+failed ¦échoué ¦fallada ¦fallito 
+Room times are remembered from the next run on.¦Les temps par salle sont retenus à partir du prochain raid.¦Los tiempos por sala se guardan desde la próxima raid.¦I tempi delle stanze vengono salvati dal prossimo raid.
+best ¦meilleur ¦mejor ¦migliore 
+Reset best times¦Effacer les records¦Borrar récords¦Azzera i record
+No room times for this run.¦Pas de temps par salle pour ce raid.¦Sin tiempos por sala en esta raid.¦Nessun tempo delle stanze per questo raid.
+Party unknown or alone.¦Groupe inconnu ou en solo.¦Grupo desconocido o en solitario.¦Gruppo sconosciuto o da solo.
+With: ¦Avec : ¦Con: ¦Con: 
+Delete this run¦Supprimer ce raid¦Borrar esta raid¦Elimina questo raid
+Blocks on screen¦Blocs à l'écran¦Bloques en pantalla¦Blocchi sullo schermo
+Move the blocks¦Déplacer les blocs¦Mover los bloques¦Sposta i blocchi
+Effects: shortest time first¦Effets : le plus court d'abord¦Efectos: primero el más corto¦Effetti: prima il più breve
+Potions and totems are also shown by Wynntils, switch them on here only if you turned that off there.¦Wynntils affiche aussi les potions et les totems ; active-les ici seulement si tu les as désactivés là-bas.¦Wynntils también muestra pociones y tótems; actívalos aquí solo si los desactivaste allí.¦Anche Wynntils mostra pozioni e totem; attivali qui solo se li hai disattivati lì.
+Warnings¦Alertes¦Avisos¦Avvisi
+Potion, scroll or food ends in ¦Potion, parchemin ou repas se termine dans ¦Poción, pergamino o comida termina en ¦Pozione, pergamena o cibo finisce tra 
+My totem ends in ¦Mon totem se termine dans ¦Mi tótem termina en ¦Il mio totem finisce tra 
+Durability below ¦Durabilité sous ¦Durabilidad por debajo de ¦Durabilità sotto 
+Durability also with sound and a big BROKEN notice¦Durabilité aussi avec son et grande annonce « CASSÉ »¦Durabilidad también con sonido y gran aviso «ROTO»¦Durabilità anche con suono e grande avviso «ROTTO»
+Keyword notice¦Annonce de mot-clé¦Aviso de palabra clave¦Avviso parola chiave
+Show my name and my keywords big on screen¦Afficher mon nom et mes mots-clés en grand¦Mostrar mi nombre y mis palabras clave en grande¦Mostra in grande il mio nome e le mie parole chiave
+Colour: ¦Couleur : ¦Color: ¦Colore: 
+Sound: ¦Son : ¦Sonido: ¦Suono: 
+Try it¦Essayer¦Probar¦Prova
+Keyword¦Mot-clé¦Palabra clave¦Parola chiave
+This is how a hit looks.¦Voilà à quoi ressemble une alerte.¦Así se ve un acierto.¦Ecco come appare un avviso.
+Your keywords are in the settings. "raid=Raid starts!" shows your own text for the word raid.¦Tes mots-clés sont dans les réglages. « raid=Le raid commence ! » affiche ton propre texte pour le mot raid.¦Tus palabras clave están en los ajustes. «raid=¡Empieza la raid!» muestra tu propio texto para la palabra raid.¦Le tue parole chiave sono nelle impostazioni. «raid=Inizia il raid!» mostra il tuo testo per la parola raid.
+Right-click a player name in chat: open the record¦Clic droit sur un nom dans le chat : ouvrir la fiche¦Clic derecho en un nombre del chat: abrir la ficha¦Clic destro su un nome in chat: apri la scheda
+ends in ¦se termine dans ¦termina en ¦finisce tra 
+BROKEN¦CASSÉ¦ROTO¦ROTTO
+ has no durability left.¦ n'a plus de durabilité.¦ no tiene durabilidad.¦ non ha più durabilità.
+Raids this session and per hour¦Raids de la session et par heure¦Raids de la sesión y por hora¦Raid della sessione e all'ora
+Low durability¦Durabilité faible¦Durabilidad baja¦Durabilità bassa
+Guilds: season¦Guildes : saison¦Gremios: temporada¦Gilde: stagione
+Best character: professions¦Meilleur personnage : métiers¦Mejor personaje: profesiones¦Miglior personaggio: professioni
+Best character: total¦Meilleur personnage : total¦Mejor personaje: total¦Miglior personaggio: totale
+Content, all characters¦Contenu, tous les personnages¦Contenido, todos los personajes¦Contenuti, tutti i personaggi
+Raid rating: Grootslangs¦Score de raid : Grootslangs¦Puntuación de raid: Grootslangs¦Punteggio raid: Grootslangs
+Raid rating: Orphion¦Score de raid : Orphion¦Puntuación de raid: Orphion¦Punteggio raid: Orphion
+Raid rating: Colossus¦Score de raid : Colosse¦Puntuación de raid: Coloso¦Punteggio raid: Colosso
+Raid rating: Nameless¦Score de raid : Nameless¦Puntuación de raid: Nameless¦Punteggio raid: Nameless
+Raid rating: Fruma¦Score de raid : Fruma¦Puntuación de raid: Fruma¦Punteggio raid: Fruma
+Guild rating: Grootslangs¦Score de guilde : Grootslangs¦Puntuación de gremio: Grootslangs¦Punteggio gilda: Grootslangs
+Guild rating: Orphion¦Score de guilde : Orphion¦Puntuación de gremio: Orphion¦Punteggio gilda: Orphion
+Guild rating: Colossus¦Score de guilde : Colosse¦Puntuación de gremio: Coloso¦Punteggio gilda: Colosso
+Guild rating: Nameless¦Score de guilde : Nameless¦Puntuación de gremio: Nameless¦Punteggio gilda: Nameless
+Guild rating: Fruma¦Score de guilde : Fruma¦Puntuación de gremio: Fruma¦Punteggio gilda: Fruma
+Mode: Ironman¦Mode : Ironman¦Modo: Ironman¦Modalità: Ironman
+Mode: Ultimate Ironman¦Mode : Ultimate Ironman¦Modo: Ultimate Ironman¦Modalità: Ultimate Ironman
+Mode: Hardcore¦Mode : Hardcore¦Modo: Hardcore¦Modalità: Hardcore
+Mode: Hunted¦Mode : Hunted¦Modo: Hunted¦Modalità: Hunted
+Mode: Craftsman¦Mode : Craftsman¦Modo: Craftsman¦Modalità: Craftsman
+Mode: HIC¦Mode : HIC¦Modo: HIC¦Modalità: HIC
+Mode: HICH¦Mode : HICH¦Modo: HICH¦Modalità: HICH
+Mode: HUIC¦Mode : HUIC¦Modo: HUIC¦Modalità: HUIC
+Mode: HUICH¦Mode : HUICH¦Modo: HUICH¦Modalità: HUICH
+Rank¦Rang¦Rango¦Grado
+Contribution¦Contribution¦Contribución¦Contributo
+World¦Monde¦Mundo¦Mondo
+no sound¦aucun¦ninguno¦nessuno
+Pling¦Pling¦Pling¦Pling
+Bell¦Cloche¦Campana¦Campana
+Orb¦Orbe¦Orbe¦Sfera
+Anvil¦Enclume¦Yunque¦Incudine
+fade¦Fondu¦Fundido¦Dissolvenza
+pulse¦Pulsation¦Pulso¦Pulsazione
+still¦Fixe¦Fijo¦Fisso
+theme¦Design¦Diseño¦Design
+red¦Rouge¦Rojo¦Rosso
+blue¦Bleu¦Azul¦Blu
+pink¦Rose¦Rosa¦Rosa
+white¦Blanc¦Blanco¦Bianco
+Map key (M) opens the WynnPath map instead of the Wynntils map¦La touche carte (M) ouvre la carte WynnPath au lieu de celle de Wynntils¦La tecla del mapa (M) abre el mapa de WynnPath en vez del de Wynntils¦Il tasto mappa (M) apre la mappa WynnPath invece di quella di Wynntils
+WynnPath map¦Carte WynnPath¦Mapa de WynnPath¦Mappa WynnPath
+§aClick: zoom in¦§aClic : zoomer¦§aClic: acercar¦§aClic: ingrandisci
+§aClick: show on the map¦§aClic : montrer sur la carte¦§aClic: mostrar en el mapa¦§aClic: mostra sulla mappa
+Cities¦Villes¦Ciudades¦Città
+close all¦tout fermer¦cerrar todo¦chiudi tutto
+City list: open a city and click a place to set the waypoint.¦Liste des villes : ouvrez une ville et cliquez sur un lieu pour placer le repère.¦Lista de ciudades: abre una ciudad y haz clic en un lugar para fijar el punto de ruta.¦Elenco città: apri una città e clicca un luogo per impostare il punto di riferimento.
+Open this place on the Wynntils map.¦Ouvrir cet endroit sur la carte de Wynntils.¦Abrir este lugar en el mapa de Wynntils.¦Apri questo punto sulla mappa di Wynntils.
+City names¦Noms des villes¦Nombres de ciudades¦Nomi delle città
+Territories (names and borders)¦Territoires (noms et limites)¦Territorios (nombres y límites)¦Territori (nomi e confini)
+Points¦Points¦Puntos¦Punti
+Tomes & aspects¦Tomes et aspects¦Tomos y aspectos¦Tomi e aspetti
+Find items¦Objets¦Buscar objetos¦Cerca oggetti
+Level of this build. Hold Shift for steps of 10.¦Niveau de ce build. Maintenez Maj pour avancer de 10.¦Nivel de este build. Mantén Mayús para pasos de 10.¦Livello di questa build. Tieni premuto Maiusc per passi di 10.
+My character¦Mon personnage¦Mi personaje¦Il mio personaggio
++ My character¦+ Mon personnage¦+ Mi personaje¦+ Il mio personaggio
+Click to choose¦Cliquez pour choisir¦Clic para elegir¦Clicca per scegliere
+ (click: remove)¦ (clic : retirer)¦ (clic: quitar)¦ (clic: rimuovi)
+Empty powder slot. Click: use the powder chosen below.¦Emplacement de poudre vide. Clic : utiliser la poudre choisie en bas.¦Hueco de polvo vacío. Clic: usar el polvo elegido abajo.¦Slot polvere vuoto. Clic: usa la polvere scelta sotto.
+Powder¦Poudre¦Polvo¦Polvere
+Powder: ¦Poudre : ¦Polvo: ¦Polvere: 
+My tree¦Mon arbre¦Mi árbol¦Il mio albero
+Save tree¦Enregistrer l'arbre¦Guardar árbol¦Salva albero
+Clear¦Vider¦Vaciar¦Svuota
+Click: use this tree. ×: delete it.¦Clic : utiliser cet arbre. × : le supprimer.¦Clic: usar este árbol. ×: borrarlo.¦Clic: usa questo albero. ×: eliminalo.
+§7Click: take it back¦§7Clic : annuler¦§7Clic: quitar¦§7Clic: annulla
+§aClick: unlock¦§aClic : débloquer¦§aClic: desbloquear¦§aClic: sblocca
+ points¦ points¦ puntos¦ punti
+Distribute for me¦Répartir pour moi¦Repartir por mí¦Distribuisci per me
+First what your gear needs, then where the attack marked on the right gains most. Click an attack to change the target.¦D'abord ce que l'équipement exige, puis là où l'attaque marquée à droite gagne le plus. Cliquez sur une attaque pour changer la cible.¦Primero lo que pide el equipo, luego donde más gana el ataque marcado a la derecha. Haz clic en un ataque para cambiar el objetivo.¦Prima ciò che serve all'equipaggiamento, poi dove l'attacco segnato a destra guadagna di più. Clicca un attacco per cambiare obiettivo.
+Set by hand. Hold Shift for steps of 10. ≥ is what your gear needs.¦Réglé à la main. Maj pour avancer de 10. ≥ : ce que l'équipement exige.¦A mano. Mayús para pasos de 10. ≥ es lo que pide tu equipo.¦Impostato a mano. Maiusc per passi di 10. ≥ è ciò che serve all'equipaggiamento.
+Aspects¦Aspects¦Aspectos¦Aspetti
+Click: next tier, then off. Aspects are shown, but not part of the damage numbers.¦Clic : palier suivant, puis désactivé. Les aspects sont affichés, mais pas comptés dans les dégâts.¦Clic: siguiente nivel, luego quitar. Los aspectos se muestran, pero no cuentan en el daño.¦Clic: grado successivo, poi spento. Gli aspetti sono mostrati, ma non contano nei danni.
+Tier ¦Palier ¦Nivel ¦Grado 
+ · average roll¦ · jet moyen¦ · tirada media¦ · tiro medio
+Switch on what is active in the fight. Strength boosts do not add up, the highest counts.¦Activez ce qui est actif au combat. Les bonus de force ne s'additionnent pas, le plus haut compte.¦Activa lo que esté activo en el combate. Los bonos de fuerza no se suman, cuenta el mayor.¦Attiva ciò che è attivo in combattimento. I bonus di forza non si sommano, conta il più alto.
+Adds to your Strength bonus.¦S'ajoute au bonus de Force.¦Se suma al bono de Fuerza.¦Si aggiunge al bonus di Forza.
+The enemy takes more damage.¦L'ennemi subit plus de dégâts.¦El enemigo recibe más daño.¦Il nemico subisce più danni.
+Multiplies the damage.¦Multiplie les dégâts.¦Multiplica el daño.¦Moltiplica i danni.
+Only for: ¦Seulement pour : ¦Solo para: ¦Solo per: 
+All types¦Tous les types¦Todos los tipos¦Tutti i tipi
+All rarities¦Toutes les raretés¦Todas las rarezas¦Tutte le rarità
+Up to Lv ¦Jusqu'au niv. ¦Hasta nv. ¦Fino al liv. 
+§8Click: put it into the build¦§8Clic : l'ajouter au build¦§8Clic: ponerlo en el build¦§8Clic: inseriscilo nella build
+ found¦ trouvés¦ encontrados¦ trovati
+ · for: ¦ · pour : ¦ · para: ¦ · per: 
+Search terms, separated by commas¦Termes de recherche, séparés par des virgules¦Términos de búsqueda, separados por comas¦Termini di ricerca, separati da virgole
+§fName, major ID, set or mob¦§fNom, ID majeure, set ou monstre¦§fNombre, ID mayor, set o monstruo¦§fNome, ID maggiore, set o mostro
+§fA stat in English: §7mana regen¦§fUne statistique en anglais : §7mana regen¦§fUn valor en inglés: §7mana regen¦§fUn valore in inglese: §7mana regen
+§fWith a limit: §7thunder damage > 20, 3rd spell cost < 0¦§fAvec une limite : §7thunder damage > 20, 3rd spell cost < 0¦§fCon un límite: §7thunder damage > 20, 3rd spell cost < 0¦§fCon un limite: §7thunder damage > 20, 3rd spell cost < 0
+§fLevel range: §780-100¦§fNiveaux : §780-100¦§fRango de nivel: §780-100¦§fIntervallo di livello: §780-100
+§8The list is sorted by the first stat you name.¦§8La liste est triée selon la première statistique citée.¦§8La lista se ordena por el primer valor que nombres.¦§8L'elenco è ordinato secondo il primo valore indicato.
+Another class: open a new tab for it.¦Autre classe : ouvrez un nouvel onglet.¦Otra clase: abre una pestaña nueva.¦Altra classe: apri una nuova scheda.
+Added: ¦Ajouté : ¦Añadido: ¦Aggiunto: 
+All professions¦Tous les métiers¦Todas las profesiones¦Tutte le professioni
+All stars¦Toutes les étoiles¦Todas las estrellas¦Tutte le stelle
+Effective health¦Vie effective¦Vida efectiva¦Vita effettiva
+Crit chance¦Chance de critique¦Prob. de crítico¦Prob. critico
+Mana costs¦Coûts en mana¦Costes de maná¦Costi di mana
+Damage per hit¦Dégâts par coup¦Daño por golpe¦Danni per colpo
+Pick a weapon to see damage.¦Choisissez une arme pour voir les dégâts.¦Elige un arma para ver el daño.¦Scegli un'arma per vedere i danni.
+Average rolls. Major IDs, aspects and enemy defences are not included.¦Jets moyens. Sans ID majeures, aspects ni défenses ennemies.¦Tiradas medias. Sin ID mayores, aspectos ni defensas enemigas.¦Tiri medi. Senza ID maggiori, aspetti e difese dei nemici.
+Normal: ¦Normal : ¦Normal: ¦Normale: 
+Critical: ¦Critique : ¦Crítico: ¦Critico: 
+Average: ¦Moyenne : ¦Media: ¦Media: 
+Per second: ¦Par seconde : ¦Por segundo: ¦Al secondo: 
+Neutral¦Neutre¦Neutral¦Neutro
+Click: distribute skill points for this attack¦Clic : répartir les points pour cette attaque¦Clic: repartir los puntos para este ataque¦Clic: distribuisci i punti per questo attacco
+Health ¦Vie ¦Vida ¦Vita 
+Powder slots: ¦Emplacements de poudre : ¦Huecos de polvo: ¦Slot polvere: 
+Crafting level ¦Niveau d'artisanat ¦Nivel de artesanía ¦Livello di artigianato 
+ to ¦ à ¦ a ¦ a 
+Duration¦Durée¦Duración¦Durata
+Charges¦Charges¦Cargas¦Cariche
+From: ¦De : ¦De: ¦Da: 
+strength of ingredients to the left¦efficacité des ingrédients à gauche¦eficacia de los ingredientes a la izquierda¦efficacia degli ingredienti a sinistra
+strength of ingredients to the right¦efficacité des ingrédients à droite¦eficacia de los ingredientes a la derecha¦efficacia degli ingredienti a destra
+strength of ingredients above¦efficacité des ingrédients au-dessus¦eficacia de los ingredientes de arriba¦efficacia degli ingredienti sopra
+strength of ingredients below¦efficacité des ingrédients au-dessous¦eficacia de los ingredientes de abajo¦efficacia degli ingredienti sotto
+strength of touching ingredients¦efficacité des ingrédients adjacents¦eficacia de los ingredientes contiguos¦efficacia degli ingredienti adiacenti
+strength of ingredients not touching¦efficacité des ingrédients non adjacents¦eficacia de los ingredientes no contiguos¦efficacia degli ingredienti non adiacenti
+New build¦Nouveau build¦Nuevo build¦Nuova build
+Blocked by {}¦Bloqué par {}¦Bloqueado por {}¦Bloccato da {}
+Needs {} first¦Exige d'abord {}¦Primero necesita {}¦Richiede prima {}
+Not connected to your tree yet¦Pas encore relié à votre arbre¦Aún no conectado a tu árbol¦Non ancora collegato al tuo albero
+Needs {} abilities of {}¦Exige {} capacités de {}¦Necesita {} habilidades de {}¦Richiede {} abilità di {}
+Not enough ability points at this level¦Pas assez de points de capacité à ce niveau¦No hay suficientes puntos de habilidad a este nivel¦Punti abilità insufficienti a questo livello
+All aspect slots of this level are in use¦Tous les emplacements d'aspect de ce niveau sont pris¦Todos los huecos de aspecto de este nivel están ocupados¦Tutti gli slot aspetto di questo livello sono occupati
+Only one mythic aspect at a time¦Un seul aspect mythique à la fois¦Solo un aspecto mítico a la vez¦Un solo aspetto mitico alla volta
+Open in editor¦Ouvrir dans l'éditeur¦Abrir en el editor¦Apri nell'editor
+✎ Open in editor¦✎ Ouvrir dans l'éditeur¦✎ Abrir en el editor¦✎ Apri nell'editor
+Saved¦Enregistré¦Guardado¦Salvato
+No abilities unlocked.¦Aucune capacité débloquée.¦Ninguna habilidad desbloqueada.¦Nessuna abilità sbloccata.
+Loading…¦Chargement…¦Cargando…¦Caricamento…
+Editor¦Éditeur¦Editor¦Editor
+Build editor¦Éditeur de builds¦Editor de builds¦Editor di build
+Choose every item, powder, ability, tome and boost yourself and see the damage at once. Also a look-up for all items and ingredients.¦Choisissez vous-même objets, poudres, capacités, tomes et bonus et voyez aussitôt les dégâts. Avec un index de tous les objets et ingrédients.¦Elige tú cada objeto, polvo, habilidad, tomo y bono y ve el daño al momento. Con un índice de todos los objetos e ingredientes.¦Scegli tu ogni oggetto, polvere, abilità, tomo e bonus e vedi subito i danni. Con un indice di tutti gli oggetti e ingredienti.
+Done¦Terminé¦Listo¦Fatto
+Rename¦Renommer¦Renombrar¦Rinomina
+All editor tabs are in use. Close one first.¦Tous les onglets de l'éditeur sont pris. Fermez-en un d'abord.¦Todas las pestañas del editor están en uso. Cierra una primero.¦Tutte le schede dell'editor sono in uso. Chiudine prima una.
+Name of this build¦Nom de ce build¦Nombre de este build¦Nome di questa build
+Ability tree¦Arbre de capacités¦Árbol de habilidades¦Albero delle abilità
+Worn gear next to the compass menu¦Équipement porté à côté du menu boussole¦Equipo puesto junto al menú de la brújula¦Equipaggiamento indossato accanto al menu bussola
+Courage VII (powder special)¦Courage VII (spécial de poudre)¦Courage VII (especial de polvo)¦Courage VII (speciale polvere)
+Curse VII (powder special)¦Curse VII (spécial de poudre)¦Curse VII (especial de polvo)¦Curse VII (speciale polvere)
+Wind Prison VII (next hit)¦Wind Prison VII (prochain coup)¦Wind Prison VII (próximo golpe)¦Wind Prison VII (prossimo colpo)
+Party: Fortitude¦Groupe : Fortitude¦Grupo: Fortitude¦Gruppo: Fortitude
+Party: Vengeful Spirit¦Groupe : Vengeful Spirit¦Grupo: Vengeful Spirit¦Gruppo: Vengeful Spirit
+Party: Judgement¦Groupe : Judgement¦Grupo: Judgement¦Gruppo: Judgement
+Party: Emboldening Cry¦Groupe : Emboldening Cry¦Grupo: Emboldening Cry¦Gruppo: Emboldening Cry
+Initiator (next hit)¦Initiator (prochain coup)¦Initiator (próximo golpe)¦Initiator (prossimo colpo)
+Decimator (full)¦Decimator (plein)¦Decimator (lleno)¦Decimator (pieno)
+Patient Hunter (full)¦Patient Hunter (plein)¦Patient Hunter (lleno)¦Patient Hunter (pieno)
+Enraged Blow (full)¦Enraged Blow (plein)¦Enraged Blow (lleno)¦Enraged Blow (pieno)
+Backstab from behind¦Backstab par-derrière¦Backstab por la espalda¦Backstab da dietro
+Surprise Strike (next hit)¦Surprise Strike (prochain coup)¦Surprise Strike (próximo golpe)¦Surprise Strike (prossimo colpo)
+per arrow¦par flèche¦por flecha¦per freccia
+{} needs level {}¦{} exige le niveau {}¦{} necesita el nivel {}¦{} richiede il livello {}
+Tree uses {} of {} ability points¦L'arbre utilise {} points de capacité sur {}¦El árbol usa {} de {} puntos de habilidad¦L'albero usa {} punti abilità su {}
+More aspects than slots at this level¦Plus d'aspects que d'emplacements à ce niveau¦Más aspectos que huecos a este nivel¦Più aspetti che slot a questo livello
+This gear cannot be worn together: a skill would need more than 100 points.¦Cet équipement ne peut pas être porté ensemble : une compétence exigerait plus de 100 points.¦Este equipo no se puede llevar junto: una aptitud necesitaría más de 100 puntos.¦Questo equipaggiamento non si può indossare insieme: un'abilità richiederebbe più di 100 punti.
+Needs {} skill points, you have {}¦Exige {} points de compétence, vous en avez {}¦Necesita {} puntos de aptitud, tienes {}¦Richiede {} punti abilità, ne hai {}
+{}: {} points missing¦{} : il manque {} points¦{}: faltan {} puntos¦{}: mancano {} punti
+{} of {} skill points used¦{} points de compétence utilisés sur {}¦{} de {} puntos de aptitud usados¦{} punti abilità usati su {}
+All {} tabs are in use. Close one first.¦Les {} onglets sont pris. Fermez-en un d'abord.¦Las {} pestañas están en uso. Cierra una primero.¦Tutte le {} schede sono in uso. Chiudine prima una.
+e.g. mana regen > 5, thunder damage¦p. ex. mana regen > 5, thunder damage¦p. ej. mana regen > 5, thunder damage¦es. mana regen > 5, thunder damage
+Save to my builds¦Ajouter à mes builds¦Guardar en mis builds¦Salva nelle mie build
+Paste¦Coller¦Pegar¦Incolla
+Copy¦Copier¦Copiar¦Copia
+Adds it to the build list, where you can follow it.¦L'ajoute à la liste des builds, où vous pouvez le suivre.¦Lo añade a la lista de builds, donde puedes seguirlo.¦Lo aggiunge all'elenco delle build, dove puoi seguirla.
+Opens a build from copied text: a WynnPath build or an item list, one item per line.¦Ouvre un build depuis un texte copié : un build WynnPath ou une liste d'objets, un par ligne.¦Abre un build desde un texto copiado: un build de WynnPath o una lista de objetos, uno por línea.¦Apre una build da un testo copiato: una build WynnPath o un elenco di oggetti, uno per riga.
+Copies this build as text, to share or keep.¦Copie ce build en texte, à partager ou à garder.¦Copia este build como texto, para compartir o guardar.¦Copia questa build come testo, da condividere o conservare.
+Copied.¦Copié.¦Copiado.¦Copiato.
+Pick a weapon first.¦Choisissez d'abord une arme.¦Elige primero un arma.¦Scegli prima un'arma.
+Saved: Builds, filter Mine¦Enregistré : Builds, filtre Mes builds¦Guardado: Builds, filtro Míos¦Salvato: Build, filtro Mie
+No build in the clipboard.¦Aucun build dans le presse-papiers.¦No hay ningún build en el portapapeles.¦Nessuna build negli appunti.
+Tree¦Arbre¦Árbol¦Albero
+off¦désactivé¦apagado¦spento
+filled¦rempli¦relleno¦pieno
+frame¦cadre¦marco¦cornice
+corner¦coin¦esquina¦angolo
+bar¦barre¦barra¦barra
+Price and compare card next to items¦Carte de prix et de comparaison à côté des objets¦Tarjeta de precio y comparación junto a los objetos¦Scheda di prezzo e confronto accanto agli oggetti
+Rate rolls¦Évaluer les jets¦Valorar las tiradas¦Valuta i tiri
+Weight of the rolls comes from¦Poids des jets selon¦El peso de las tiradas viene de¦Peso dei tiri secondo
+Show the weight of each roll¦Afficher le poids de chaque jet¦Mostrar el peso de cada tirada¦Mostra il peso di ogni tiro
+Show possible range instead of percent¦Afficher la plage possible au lieu du pourcentage¦Mostrar el rango posible en vez del porcentaje¦Mostra l'intervallo possibile invece della percentuale
+Item background by roll rating¦Fond d'objet selon la qualité des jets¦Fondo del objeto según las tiradas¦Sfondo dell'oggetto secondo i tiri
+Strength of that background¦Opacité de ce fond¦Opacidad de ese fondo¦Opacità di quello sfondo
+Mount colour as item background¦Couleur de la monture en fond d'objet¦Color de la montura como fondo del objeto¦Colore della cavalcatura come sfondo
+Reveal rolls one by one at the identifier¦Révéler les jets un par un chez l'identificateur¦Mostrar las tiradas una a una en el identificador¦Rivela i tiri uno alla volta dall'identificatore
+Not so serious advice at the identifier¦Conseil pas très sérieux chez l'identificateur¦Consejo poco serio en el identificador¦Consiglio poco serio dall'identificatore
+Mark legacy items¦Marquer les anciens objets¦Marcar objetos antiguos¦Segna gli oggetti vecchi
+Classic tooltip without symbols¦Infobulle classique sans symboles¦Descripción clásica sin símbolos¦Descrizione classica senza simboli
+Prepare points and tree on level up¦Préparer points et arbre à chaque niveau¦Preparar puntos y árbol al subir de nivel¦Prepara punti e albero al salire di livello
+Overview in the inventory¦Aperçu dans l'inventaire¦Resumen en el inventario¦Riepilogo nell'inventario
+Overview on the right side¦Aperçu à droite¦Resumen a la derecha¦Riepilogo a destra
+Map key opens the WynnPath map¦La touche carte ouvre la carte WynnPath¦La tecla del mapa abre el mapa de WynnPath¦Il tasto mappa apre la mappa WynnPath
+Farm spots as symbols on the map¦Lieux de farm en symboles sur la carte¦Zonas de farmeo como símbolos en el mapa¦Luoghi di farm come simboli sulla mappa
+Farm areas of all levels¦Zones de farm de tous les niveaux¦Zonas de farmeo de todos los niveles¦Aree di farm di tutti i livelli
+Overview of all bank pages¦Aperçu de toutes les pages de la banque¦Resumen de todas las páginas del banco¦Riepilogo di tutte le pagine della banca
+Leave the open page out of the search¦Exclure la page ouverte de la recherche¦Excluir la página abierta de la búsqueda¦Escludi la pagina aperta dalla ricerca
+Warn when gear is about to break¦Avertir avant que l'équipement ne casse¦Avisar antes de que se rompa el equipo¦Avvisa prima che l'equipaggiamento si rompa
+Warn below¦Avertir en dessous de¦Avisar por debajo de¦Avvisa sotto
+Large banner and sound when broken¦Grande bannière et son quand c'est cassé¦Cartel grande y sonido al romperse¦Grande avviso e suono quando si rompe
+Warn before potions and food end¦Avertir avant la fin des potions et de la nourriture¦Avisar antes de que acaben pociones y comida¦Avvisa prima che finiscano pozioni e cibo
+Warn this long before¦Avertir autant de temps avant¦Avisar con esta antelación¦Avvisa con questo anticipo
+Warn before your totem ends¦Avertir avant la fin de votre totem¦Avisar antes de que acabe tu tótem¦Avvisa prima che finisca il tuo totem
+Totem: warn before¦Totem : avertir avant¦Tótem: avisar antes¦Totem: avvisa prima
+Bomb clock (own world)¦Minuteur de bombes (votre monde)¦Reloj de bombas (tu mundo)¦Timer bombe (il tuo mondo)
+Annihilation clock¦Minuteur Annihilation¦Reloj de Annihilation¦Timer Annihilation
+Sound when someone writes your name¦Son quand quelqu'un écrit votre nom¦Sonido cuando alguien escribe tu nombre¦Suono quando qualcuno scrive il tuo nome
+Sound for private messages¦Son pour les messages privés¦Sonido en mensajes privados¦Suono per i messaggi privati
+Hide repeated lines¦Masquer les lignes répétées¦Ocultar líneas repetidas¦Nascondi righe ripetute
+Right-click a name opens the record¦Clic droit sur un nom : ouvrir la fiche¦Clic derecho en un nombre abre la ficha¦Clic destro su un nome apre la scheda
+Large notice for keywords¦Grand message pour les mots-clés¦Aviso grande para palabras clave¦Avviso grande per parole chiave
+Colour of the notice¦Couleur du message¦Color del aviso¦Colore dell'avviso
+Movement of the notice¦Animation du message¦Movimiento del aviso¦Movimento dell'avviso
+Sound of the notice¦Son du message¦Sonido del aviso¦Suono dell'avviso
+Colour-blind mode (blue and orange)¦Mode daltonien (bleu et orange)¦Modo daltónico (azul y naranja)¦Modalità daltonici (blu e arancione)
+Items¦Objets¦Objetos¦Oggetti
+Build¦Build¦Build¦Build
+Chat¦Chat¦Chat¦Chat
+General¦Général¦General¦Generale
+mythic only¦mythiques seulement¦solo míticos¦solo mitici
+all gear¦tout l'équipement¦todo el equipo¦tutto l'equipaggiamento
+your build¦votre build¦tu build¦la tua build
+all equal¦tous égaux¦todos iguales¦tutti uguali
+damage only¦dégâts seulement¦solo daño¦solo danni
+survival¦survie¦supervivencia¦sopravvivenza
+mana¦mana¦maná¦mana
+Search settings...¦Chercher une option...¦Buscar ajuste...¦Cerca opzione...
+All options¦Toutes les options¦Todas las opciones¦Tutte le opzioni
+Prices, design, chat words¦Prix, style, mots du chat¦Precios, diseño, palabras del chat¦Prezzi, stile, parole della chat
+Really all off?¦Vraiment tout couper ?¦¿Seguro, todo apagado?¦Davvero tutto spento?
+All off¦Tout couper¦Apagar todo¦Spegni tutto
+Reset¦Réinitialiser¦Restablecer¦Ripristina
+Both buttons only change what the search shows.¦Les deux boutons ne changent que ce que la recherche affiche.¦Los dos botones solo cambian lo que muestra la búsqueda.¦I due pulsanti cambiano solo ciò che la ricerca mostra.
+Price and compare card¦Carte de prix et de comparaison¦Tarjeta de precio y comparación¦Scheda di prezzo e confronto
+Without its own place it moves out of the way of the tooltip.¦Sans place fixe, elle évite l'infobulle.¦Sin lugar propio, se aparta de la descripción.¦Senza un posto fisso evita la descrizione.
+Nothing found.¦Rien trouvé.¦Nada encontrado.¦Nessun risultato.
+Rolls ¦Jets ¦Tiradas ¦Tiri 
+The next roll is always the good one. Surely.¦Le prochain jet est toujours le bon. C'est sûr.¦La próxima tirada siempre es la buena. Seguro.¦Il prossimo tiro è sempre quello buono. Sicuro.
+Your emeralds are not gone, they just live with someone else now.¦Vos émeraudes ne sont pas perdues, elles habitent juste ailleurs.¦Tus esmeraldas no se han ido, solo viven con otra persona.¦I tuoi smeraldi non sono spariti, vivono solo da qualcun altro.
+A calm hand rolls the same as a shaky one.¦Une main calme tire comme une main tremblante.¦Una mano tranquila tira igual que una temblorosa.¦Una mano calma tira come una tremante.
+Three bad rolls in a row say nothing about the fourth.¦Trois mauvais jets ne disent rien du quatrième.¦Tres malas tiradas no dicen nada de la cuarta.¦Tre tiri cattivi non dicono nulla del quarto.
+Buying a good roll is often cheaper than chasing one.¦Acheter un bon jet coûte souvent moins que de le chercher.¦Comprar una buena tirada suele ser más barato que perseguirla.¦Comprare un buon tiro costa spesso meno che inseguirlo.
+Set a limit before you start. Then stick to it.¦Fixez une limite avant de commencer. Et tenez-la.¦Ponte un límite antes de empezar. Y cúmplelo.¦Fissa un limite prima di iniziare. E rispettalo.
+92% is not "almost 100%". It is 92%.¦92 % n'est pas « presque 100 % ». C'est 92 %.¦92 % no es «casi 100 %». Es 92 %.¦92% non è «quasi 100%». È 92%.
+The identifier has a nice house. Guess why.¦L'identificateur a une belle maison. Devinez pourquoi.¦El identificador tiene una casa bonita. Adivina por qué.¦L'identificatore ha una bella casa. Indovina perché.
+ does not fit this profession¦ ne convient pas à ce métier¦ no encaja con esta profesión¦ non è adatto a questa professione
+ needs a recipe of level ¦ demande une recette de niveau ¦ necesita una receta de nivel ¦ richiede una ricetta di livello 
+No duration left with these ingredients¦Plus aucune durée avec ces ingrédients¦No queda duración con estos ingredientes¦Nessuna durata rimasta con questi ingredienti
+No durability left with these ingredients¦Plus aucune durabilité avec ces ingrédients¦No queda durabilidad con estos ingredientes¦Nessuna durabilità rimasta con questi ingredienti
+Damage ¦Dégâts ¦Daño ¦Danno 
+Heals ¦Soigne ¦Cura ¦Cura 
+Duration ¦Durée ¦Duración ¦Durata 
+Charges ¦Charges ¦Cargas ¦Cariche 
+Durability ¦Durabilité ¦Durabilidad ¦Durabilità 
+Name of this recipe¦Nom de cette recette¦Nombre de esta receta¦Nome di questa ricetta
+e.g. mana regen > 0¦p. ex. mana regen > 0¦p. ej. mana regen > 0¦es. mana regen > 0
+Result¦Résultat¦Resultado¦Risultato
+My recipes¦Mes recettes¦Mis recetas¦Le mie ricette
+Save¦Enregistrer¦Guardar¦Salva
+Empty¦Vider¦Vaciar¦Svuota
+Saved: My recipes¦Enregistré : Mes recettes¦Guardado: Mis recetas¦Salvato: Le mie ricette
+No recipe in the clipboard.¦Aucune recette dans le presse-papiers.¦No hay ninguna receta en el portapapeles.¦Nessuna ricetta negli appunti.
+The game rolls the attack speed. Damage per second stays the same.¦Le jeu tire la vitesse d’attaque au sort. Les dégâts par seconde restent les mêmes.¦El juego sortea la velocidad de ataque. El daño por segundo no cambia.¦Il gioco sorteggia la velocità d’attacco. Il danno al secondo resta uguale.
++ ingredient¦+ ingrédient¦+ ingrediente¦+ ingrediente
+Click, then choose an ingredient on the right.¦Clique, puis choisis un ingrédient à droite.¦Haz clic y elige un ingrediente a la derecha.¦Clicca, poi scegli un ingrediente a destra.
+Strength in this place: ¦Efficacité à cette place : ¦Efecto en este lugar: ¦Effetto in questo posto: 
+To the shopping list¦Vers la liste de courses¦A la lista de compras¦Alla lista della spesa
+Added to the shopping list.¦Ajouté à la liste de courses.¦Añadido a la lista de compras.¦Aggiunto alla lista della spesa.
+Click: material tier 1 to 3¦Clic : niveau du matériau 1 à 3¦Clic: nivel del material de 1 a 3¦Clic: livello del materiale da 1 a 3
+You have: ¦Tu as : ¦Tienes: ¦Hai: 
+Without ingredients the item has no stats. Click one of the six places on the left.¦Sans ingrédients, l’objet n’a aucune valeur. Clique sur une des six places à gauche.¦Sin ingredientes el objeto no tiene valores. Haz clic en uno de los seis lugares de la izquierda.¦Senza ingredienti l’oggetto non ha valori. Clicca uno dei sei posti a sinistra.
+Point at a value to see how likely each roll is. Below half durability the values shrink.¦Pointe une valeur pour voir la probabilité de chaque tirage. Sous la moitié de la durabilité, les valeurs baissent.¦Señala un valor para ver la probabilidad de cada tirada. Por debajo de media durabilidad los valores bajan.¦Punta un valore per vedere la probabilità di ogni tiro. Sotto metà durabilità i valori calano.
+On average ¦En moyenne ¦De media ¦In media 
+place ¦place ¦lugar ¦posto 
+Nothing saved yet. Save keeps the recipe here, and gear also shows up in the build editor.¦Rien d’enregistré. « Enregistrer » garde la recette ici, et l’équipement apparaît aussi dans l’éditeur de builds.¦Nada guardado aún. «Guardar» deja la receta aquí, y el equipo aparece también en el editor de builds.¦Ancora niente di salvato. «Salva» tiene qui la ricetta, e l’equipaggiamento appare anche nell’editor di build.
+Delete (hold Shift)¦Supprimer (maintenir Maj)¦Borrar (mantén Mayús)¦Elimina (tieni Maiusc)
+Hold Shift to delete.¦Maintiens Maj pour supprimer.¦Mantén Mayús para borrar.¦Tieni Maiusc per eliminare.
+Profession XP bombs and XP weekends multiply the XP. Choose the total factor.¦Les bombes d’XP de métier et les week-ends d’XP multiplient l’XP. Choisis le facteur total.¦Las bombas de XP de profesión y los fines de semana de XP multiplican la XP. Elige el factor total.¦Le bombe XP professione e i weekend XP moltiplicano gli XP. Scegli il fattore totale.
+Half materials: yes¦Moitié des matériaux : oui¦Mitad de materiales: sí¦Metà materiali: sì
+Half materials: no¦Moitié des matériaux : non¦Mitad de materiales: no¦Metà materiali: no
+A profession speed bomb halves the materials per craft.¦Une bombe de vitesse de métier divise par deux les matériaux par fabrication.¦Una bomba de velocidad de profesión reduce a la mitad los materiales por fabricación.¦Una bomba velocità professione dimezza i materiali per creazione.
+E each¦E pièce¦E c/u¦E l’uno
+Price of one material in emeralds, for the total cost.¦Prix d’un matériau en émeraudes, pour le coût total.¦Precio de un material en esmeraldas, para el coste total.¦Prezzo di un materiale in smeraldi, per il costo totale.
+Click: show this recipe¦Clic : afficher cette recette¦Clic: mostrar esta receta¦Clic: mostra questa ricetta
+Crafts: ¦Fabrications : ¦Fabricaciones: ¦Creazioni: 
+Cost: ¦Coût : ¦Coste: ¦Costo: 
+Your last craft gave ¦Ta dernière fabrication a donné ¦Tu última fabricación dio ¦La tua ultima creazione ha dato 
+Base XP from the official recipe data. Ingredients and a small random part change it in game.¦XP de base des données officielles des recettes. Les ingrédients et un peu de hasard la modifient en jeu.¦XP base de los datos oficiales de recetas. Los ingredientes y algo de azar la cambian en el juego.¦XP base dai dati ufficiali delle ricette. Ingredienti e un po’ di caso li cambiano in gioco.
+The build list needs a normal weapon.¦La liste de builds demande une arme normale.¦La lista de builds necesita un arma normal.¦La lista di build richiede un’arma normale.
+Saved without the crafted pieces¦Enregistré sans les pièces fabriquées¦Guardado sin las piezas fabricadas¦Salvato senza i pezzi creati
+after the highest level (counted by WynnPath)¦après le niveau maximal (compté par WynnPath)¦tras el nivel máximo (contado por WynnPath)¦dopo il livello massimo (contati da WynnPath)
+Recipes for level ¦Recettes pour le niveau ¦Recetas para el nivel ¦Ricette per il livello 
+: materials are on the shopping list.¦ : les matériaux sont sur la liste de courses.¦: los materiales están en la lista de compras.¦: i materiali sono nella lista della spesa.
+Places not recognised, no preview.¦Places non reconnues, pas d’aperçu.¦Lugares no reconocidos, sin vista previa.¦Posti non riconosciuti, nessuna anteprima.
+without ingredients¦sans ingrédients¦sin ingredientes¦senza ingredienti
+Click: put the materials on the shopping list¦Clic : mettre les matériaux sur la liste de courses¦Clic: poner los materiales en la lista de compras¦Clic: metti i materiali nella lista della spesa
+Crafting and XP calculator¦Calculateur de fabrication et d’XP¦Calculadora de fabricación y XP¦Calcolatore di creazione e XP
+Crafted, your own recipe¦Fabriqué, ta propre recette¦Fabricado, tu propia receta¦Creato, la tua ricetta
+Recipes for your level next to the crafting table¦Recettes de ton niveau à côté de la table de fabrication¦Recetas de tu nivel junto a la mesa de fabricación¦Ricette del tuo livello accanto al tavolo di creazione
+Lowest recipes first¦Recettes les plus basses d’abord¦Primero las recetas más bajas¦Prima le ricette più basse
+Preview of what the ingredients in the table give¦Aperçu du résultat des ingrédients posés sur la table¦Vista previa de lo que dan los ingredientes de la mesa¦Anteprima di ciò che danno gli ingredienti nel tavolo
+Crafting¦Fabrication¦Fabricación¦Creazione
+Search¦Rechercher¦Buscar¦Cerca
+Collection¦Collection¦Colección¦Collezione
+ aspects owned¦ aspects possédés¦ aspectos en posesión¦ aspetti posseduti
+ tiers reached¦ paliers atteints¦ niveles alcanzados¦ livelli raggiunti
+No own aspects known. Open your aspect menu once and page through it; Wynntils remembers the tiers.¦Aucun aspect connu. Ouvre une fois ton menu d'aspects et parcours les pages ; Wynntils retient les paliers.¦No se conoce ningún aspecto tuyo. Abre una vez tu menú de aspectos y pasa las páginas; Wynntils recuerda los niveles.¦Nessun aspetto noto. Apri una volta il menu degli aspetti e sfoglia le pagine; Wynntils ricorda i livelli.
+not owned¦non possédé¦no lo tienes¦non posseduto
+maxed¦au maximum¦al máximo¦al massimo
+tier ¦palier ¦nivel ¦livello 
+next tier needs ¦le palier suivant demande ¦el siguiente nivel necesita ¦il prossimo livello richiede 
+Stars are your own rating (click the same star again to remove it). They also show in the tooltip of an aspect.¦Les étoiles sont ta propre note (reclique sur la même étoile pour l'enlever). Elles apparaissent aussi dans l'infobulle d'un aspect.¦Las estrellas son tu propia nota (vuelve a pulsar la misma para quitarla). También salen en la descripción del aspecto.¦Le stelle sono il tuo voto (clicca di nuovo la stessa per toglierla). Compaiono anche nel tooltip dell'aspetto.
+Yours: tier ¦Le tien : palier ¦El tuyo: nivel ¦Il tuo: livello 
+New for your collection¦Nouveau pour ta collection¦Nuevo para tu colección¦Nuovo per la tua collezione
+Open your tome menu once to see what you wear. Bank and bookshelf count once their pages were open.¦Ouvre une fois ton menu de tomes pour voir ceux que tu portes. La banque et la bibliothèque comptent dès que leurs pages ont été ouvertes.¦Abre una vez tu menú de tomos para ver los que llevas. El banco y la estantería cuentan cuando sus páginas se han abierto.¦Apri una volta il menu dei tomi per vedere quelli che indossi. Banca e libreria contano dopo che le loro pagine sono state aperte.
+worn¦porté¦puesto¦indossato
+ active¦ actif¦ activo¦ attivo
+again in ¦de nouveau dans ¦otra vez en ¦di nuovo tra 
+Hunted mode: others can attack you outside towns¦Mode Chassé : on peut t'attaquer hors des villes¦Modo Perseguido: pueden atacarte fuera de las ciudades¦Modalità Braccato: fuori dalle città possono attaccarti
+Your aspects and tomes¦Tes aspects et tes tomes¦Tus aspectos y tomos¦I tuoi aspetti e tomi
+My mounts and feeding plan¦Mes montures et plan de nourrissage¦Mis monturas y plan de comida¦Le mie cavalcature e piano dei pasti
+Time Trials¦Contre-la-montre¦Contrarreloj¦Prove a tempo
+Fill the Feeder in your Enclosure, then start the reminder here. WynnPath tells you in chat when the feeder should be empty. It only counts time and touches nothing in the game.¦Remplis la mangeoire de ton enclos, puis lance le rappel ici. WynnPath te dit dans le chat quand elle devrait être vide. Il compte seulement le temps et ne touche à rien dans le jeu.¦Llena el comedero de tu recinto y activa aquí el aviso. WynnPath te dice en el chat cuándo debería estar vacío. Solo cuenta el tiempo y no toca nada en el juego.¦Riempi la mangiatoia del recinto, poi avvia qui il promemoria. WynnPath ti avvisa in chat quando dovrebbe essere vuota. Conta solo il tempo e non tocca nulla nel gioco.
+Hunted¦Chassé¦Perseguido¦Braccato
+(out of sight)¦(hors de vue)¦(fuera de vista)¦(fuori vista)
+My mounts¦Mes montures¦Mis monturas¦Le mie cavalcature
+Values¦Valeurs¦Valores¦Valori
+Feeding plan¦Plan de nourrissage¦Plan de comida¦Piano dei pasti
+Breeding¦Élevage¦Cría¦Allevamento
+Food¦Nourriture¦Comida¦Cibo
+No mount seen yet. Take the whistle, flute or ocarina into your inventory or open the Feeder in your Enclosure; WynnPath then reads the values from the tooltip.¦Aucune monture vue. Prends le sifflet, la flûte ou l'ocarina dans ton inventaire ou ouvre la mangeoire de ton enclos ; WynnPath lit alors les valeurs dans l'infobulle.¦Aún no se ha visto ninguna montura. Lleva el silbato, la flauta o la ocarina en tu inventario o abre el comedero de tu recinto; WynnPath lee entonces los valores de la descripción.¦Nessuna cavalcatura vista. Metti il fischietto, il flauto o l'ocarina nell'inventario oppure apri la mangiatoia del recinto; WynnPath legge allora i valori dal tooltip.
+Hide again¦Masquer à nouveau¦Ocultar de nuevo¦Nascondi di nuovo
+Hidden: ¦Masquées : ¦Ocultas: ¦Nascoste: 
+Pin¦Épingler¦Fijar¦Fissa
+Show again¦Réafficher¦Mostrar de nuevo¦Mostra di nuovo
+Hide¦Masquer¦Ocultar¦Nascondi
+Potential ¦Potentiel ¦Potencial ¦Potenziale 
+average limit ¦limite moyenne ¦límite medio ¦limite medio 
+energy ¦énergie ¦energía ¦energia 
+Current level / limit / maximum¦Niveau actuel / limite / maximum¦Nivel actual / límite / máximo¦Livello attuale / limite / massimo
+Click: focus for the plan¦Clic : priorité pour le plan¦Clic: prioridad para el plan¦Clic: priorità per il piano
+~ The inventory tooltip hides the maximums; these are estimated. Open the Feeder once for the real ones.¦~ L'infobulle de l'inventaire cache les maximums ; ceux-ci sont estimés. Ouvre une fois la mangeoire pour les vrais.¦~ La descripción del inventario oculta los máximos; estos son estimados. Abre una vez el comedero para ver los reales.¦~ Il tooltip dell'inventario nasconde i massimi; questi sono stimati. Apri una volta la mangiatoia per quelli veri.
+Riding raises the level up to the limit, food raises the limit up to the maximum, breeding raises the maximum. Potential = all eight maximums added up.¦Monter augmente le niveau jusqu'à la limite, la nourriture augmente la limite jusqu'au maximum, l'élevage augmente le maximum. Potentiel = somme des huit maximums.¦Montar sube el nivel hasta el límite, la comida sube el límite hasta el máximo, la cría sube el máximo. Potencial = suma de los ocho máximos.¦Cavalcare alza il livello fino al limite, il cibo alza il limite fino al massimo, l'allevamento alza il massimo. Potenziale = somma degli otto massimi.
+Forget this mount¦Oublier cette monture¦Olvidar esta montura¦Dimentica questa cavalcatura
+Goal: ready to breed¦Objectif : prête pour l'élevage¦Objetivo: lista para criar¦Obiettivo: pronta per l'allevamento
+Goal: all limits full¦Objectif : toutes les limites pleines¦Objetivo: todos los límites llenos¦Obiettivo: tutti i limiti pieni
+Goal: focus stats full¦Objectif : valeurs prioritaires pleines¦Objetivo: valores prioritarios llenos¦Obiettivo: valori prioritari pieni
+no¦non¦no¦no
+Goal reached, nothing left to feed.¦Objectif atteint, plus rien à donner.¦Objetivo alcanzado, no queda nada que dar.¦Obiettivo raggiunto, non serve altro cibo.
+No food helps here.¦Aucune nourriture n'aide ici.¦Ninguna comida ayuda aquí.¦Nessun cibo aiuta qui.
+ feedings, about ¦ rations, environ ¦ raciones, unas ¦ razioni, circa 
+ of feeding time¦ de repas¦ de tiempo de comida¦ di tempo per i pasti
+ (goal not reachable)¦ (objectif inaccessible)¦ (objetivo inalcanzable)¦ (obiettivo non raggiungibile)
+Food to the shopping list¦Nourriture vers la liste d'achats¦Comida a la lista de compra¦Cibo nella lista della spesa
+Ride until one stat reaches level ¦Monte jusqu'à ce qu'une valeur atteigne le niveau ¦Monta hasta que un valor llegue al nivel ¦Cavalca finché un valore raggiunge il livello 
+The plan always takes the food that gives the most per minute. A good way, but not proven to be the shortest. Time Trials and powerups come on top.¦Le plan prend toujours la nourriture qui rapporte le plus par minute. Un bon chemin, mais pas forcément le plus court. Contre-la-montre et bonus s'ajoutent.¦El plan toma siempre la comida que más da por minuto. Un buen camino, pero no está probado que sea el más corto. Contrarreloj y potenciadores se suman.¦Il piano prende sempre il cibo che rende di più al minuto. Una buona strada, ma non è detto sia la più breve. Prove a tempo e potenziamenti si aggiungono.
+Tick off today's bonus¦Cocher le bonus du jour¦Marcar el bono de hoy¦Segna il bonus di oggi
+Green: raises a limit you still need. The bonus counts once per mount and day from rank B on. Click marks the start. When the day resets is not documented; the ticks use your own date.¦Vert : augmente une limite utile. Le bonus compte une fois par monture et par jour dès le rang B. Un clic marque le départ. L'heure de remise à zéro n'est pas documentée ; les coches suivent ta date.¦Verde: sube un límite que aún necesitas. El bono cuenta una vez por montura y día desde el rango B. Un clic marca la salida. No está documentado cuándo cambia el día; las marcas usan tu fecha.¦Verde: alza un limite che ti serve. Il bonus conta una volta per cavalcatura e giorno dal grado B. Un clic segna la partenza. Non è documentato quando cambia il giorno; i segni usano la tua data.
+Needs: ¦Demande : ¦Necesita: ¦Richiede: 
+Daily bonus: ¦Bonus du jour : ¦Bono diario: ¦Bonus giornaliero: 
+ limit¦ de limite¦ de límite¦ al limite
+No start position known¦Point de départ inconnu¦Salida desconocida¦Partenza sconosciuta
+ is ready to breed.¦ est prête pour l'élevage.¦ está lista para criar.¦ è pronta per l'allevamento.
+ needs ¦ a besoin de ¦ necesita ¦ ha bisogno di 
+ more limit points (average 20).¦ points de limite en plus (moyenne 20).¦ puntos de límite más (media 20).¦ punti limite in più (media 20).
+Better wait: ¦Mieux vaut attendre : ¦Mejor espera: ¦Meglio aspettare: 
+ limit points are still free. The foal's potential follows the limits, not the maximums.¦ points de limite sont encore libres. Le potentiel du petit dépend des limites, pas des maximums.¦ puntos de límite siguen libres. El potencial de la cría depende de los límites, no de los máximos.¦ punti limite sono ancora liberi. Il potenziale del piccolo segue i limiti, non i massimi.
+Partners¦Partenaires¦Parejas¦Partner
+No second mount of this kind seen.¦Aucune autre monture de ce type vue.¦No se ha visto otra montura de este tipo.¦Nessun'altra cavalcatura di questo tipo vista.
+limits together Ø ¦limites ensemble Ø ¦límites juntos Ø ¦limiti insieme Ø 
+gap ¦écart ¦diferencia ¦scarto 
+The first mount needs an average limit of at least 20 (not rounded). Breeding takes 6 hours and uses up both parents.¦La première monture demande une limite moyenne d'au moins 20 (sans arrondi). L'élevage dure 6 heures et consomme les deux parents.¦La primera montura necesita un límite medio de al menos 20 (sin redondear). La cría dura 6 horas y consume a ambos padres.¦La prima cavalcatura richiede un limite medio di almeno 20 (non arrotondato). L'allevamento dura 6 ore e consuma entrambi i genitori.
+Limit and potential of the foal: average of the parents' limits plus a bonus of unknown size. The parents' maximums do not count.¦Limite et potentiel du petit : moyenne des limites des parents plus un bonus de taille inconnue. Les maximums des parents ne comptent pas.¦Límite y potencial de la cría: media de los límites de los padres más un bono de tamaño desconocido. Los máximos de los padres no cuentan.¦Limite e potenziale del piccolo: media dei limiti dei genitori più un bonus di entità sconosciuta. I massimi dei genitori non contano.
+So feed both to the maximum first and pair mounts whose limits are close together.¦Nourris donc d'abord les deux au maximum et associe des montures aux limites proches.¦Así que alimenta primero a ambas al máximo y junta monturas con límites parecidos.¦Quindi nutri prima entrambe al massimo e abbina cavalcature con limiti vicini.
+The current level comes from the better trained parent: training one of the two is enough.¦Le niveau actuel vient du parent le mieux entraîné : il suffit d'en entraîner un.¦El nivel actual viene del padre mejor entrenado: basta con entrenar a uno.¦Il livello attuale viene dal genitore più allenato: basta allenarne uno.
+Colours are mixed at random from both parents.¦Les couleurs des deux parents sont mélangées au hasard.¦Los colores de ambos padres se mezclan al azar.¦I colori dei due genitori si mescolano a caso.
+Feeding time: ¦Durée du repas : ¦Tiempo de comida: ¦Durata del pasto: 
+Mount food: ¦Nourriture de monture : ¦Comida de montura: ¦Cibo per cavalcature: 
+limit¦limite¦límite¦limite
+ to all limits¦ à toutes les limites¦ a todos los límites¦ a tutti i limiti
+ to all levels¦ à tous les niveaux¦ a todos los niveles¦ a tutti i livelli
+ to all maximums¦ à tous les maximums¦ a todos los máximos¦ a tutti i massimi
+ energy¦ énergie¦ energía¦ energia
+: needs one stat at ¦ : demande une valeur à ¦: necesita un valor en ¦: richiede un valore a 
+: nothing left to gain¦ : plus rien à gagner¦: nada más que ganar¦: niente più da guadagnare
+ points count¦ points comptent¦ puntos cuentan¦ punti contano
+Ride to level ¦Monter jusqu'au niveau ¦Montar hasta nivel ¦Cavalca fino al livello 
+Goal reached¦Objectif atteint¦Objetivo alcanzado¦Obiettivo raggiunto
+Ready to breed¦Prête pour l'élevage¦Lista para criar¦Pronta per l'allevamento
+Loot from my chests: ¦Butin de mes coffres : ¦Botín de mis cofres: ¦Bottino dei miei forzieri: 
+WynnPath counts what lies in a raid chest while you have it open.¦WynnPath compte le contenu d'un coffre de raid tant que tu l'as ouvert.¦WynnPath cuenta lo que hay en un cofre de raid mientras lo tienes abierto.¦WynnPath conta il contenuto di un forziere raid mentre lo tieni aperto.
+Owned¦Possédés¦En posesión¦Posseduti
+Missing¦Manquants¦Faltan¦Mancanti
+Not maxed¦Pas au maximum¦No al máximo¦Non al massimo
+Rated¦Notés¦Valorados¦Valutati
+Mount food values in the tooltip¦Valeur de nourriture de monture dans l'infobulle¦Valor de comida de montura en la descripción¦Valore del cibo per cavalcature nel tooltip
+Hint when you join with a hunted character¦Rappel à la connexion avec un personnage Chassé¦Aviso al entrar con un personaje Perseguido¦Avviso all'accesso con un personaggio Braccato
+ emeralds¦ émeraudes¦ esmeraldas¦ smeraldi
+ guild tomes¦ tomes de guilde¦ tomos de gremio¦ tomi di gilda
+ private guild bank slots¦ places privées de banque de guilde¦ espacios privados del banco del gremio¦ spazi privati della banca di gilda
+ public guild bank slots¦ places publiques de banque de guilde¦ espacios públicos del banco del gremio¦ spazi pubblici della banca di gilda
+ territories at the end¦ territoires à la fin¦ territorios al final¦ territori alla fine
+ towers destroyed)¦ tours détruites)¦ torres destruidas)¦ torri distrutte)
+Announced attacks on screen¦Attaques annoncées à l'écran¦Ataques anunciados en pantalla¦Attacchi annunciati sullo schermo
+Announced attacks¦Attaques annoncées¦Ataques anunciados¦Attacchi annunciati
+Badge: ¦Badge : ¦Insignia: ¦Distintivo: 
+By place at the end: top 200, 25, 15 and 5 give 10% guild XP each for the next season; top 100, 10, 3, 2 and 1 a badge; top 80 and 50 a seasonal badge; top 20 the banner structure; top 1 the crown.¦Selon la place finale : top 200, 25, 15 et 5 donnent chacun 10 % d'XP de guilde pour la saison suivante ; top 100, 10, 3, 2 et 1 un badge ; top 80 et 50 un badge de saison ; top 20 la structure de bannière ; la première place la couronne.¦Según el puesto final: top 200, 25, 15 y 5 dan cada uno 10 % de XP de gremio para la próxima temporada; top 100, 10, 3, 2 y 1 una insignia; top 80 y 50 una insignia de temporada; top 20 la estructura del estandarte; el primer puesto la corona.¦In base al posto finale: top 200, 25, 15 e 5 danno ciascuno 10 % di XP di gilda per la stagione successiva; top 100, 10, 3, 2 e 1 un distintivo; top 80 e 50 un distintivo stagionale; top 20 la struttura dello stendardo; il primo posto la corona.
+Captured in the last 10 minutes: not attackable¦Capturé il y a moins de 10 minutes : inattaquable¦Capturado hace menos de 10 minutos: no se puede atacar¦Conquistato negli ultimi 10 minuti: non attaccabile
+Category¦Catégorie¦Categoría¦Categoria
+Category: ¦Catégorie : ¦Categoría: ¦Categoria: 
+Copied. Anyone with WynnPath can paste it.¦Copié. Toute personne ayant WynnPath peut le coller.¦Copiado. Cualquiera con WynnPath puede pegarlo.¦Copiato. Chiunque abbia WynnPath può incollarlo.
+Copy as text¦Copier en texte¦Copiar como texto¦Copia come testo
+Cube¦Cube¦Cubo¦Cubo
+Delete pack¦Supprimer le pack¦Borrar paquete¦Elimina pacchetto
+Distance¦Distance¦Distancia¦Distanza
+Duplicate¦Dupliquer¦Duplicar¦Duplica
+Earlier seasons¦Saisons précédentes¦Temporadas anteriores¦Stagioni precedenti
+Empty pack. Stand at a place and add it, or place a point in the world.¦Pack vide. Place-toi à un endroit et ajoute-le, ou pose un point dans le monde.¦Paquete vacío. Ponte en un lugar y añádelo, o coloca un punto en el mundo.¦Pacchetto vuoto. Mettiti in un luogo e aggiungilo, oppure posiziona un punto nel mondo.
+Enter: save · Delete: remove the point at this place · Esc: back¦Entrée : enregistrer · Suppr : enlever le point à cet endroit · Échap : retour¦Intro: guardar · Supr: quitar el punto de este lugar · Esc: volver¦Invio: salva · Canc: togli il punto in questo posto · Esc: indietro
+Estimates on the guild map¦Estimations sur la carte de guilde¦Estimaciones en el mapa del gremio¦Stime sulla mappa di gilda
+Guild cape until the season ends¦Cape de guilde jusqu'à la fin de la saison¦Capa de gremio hasta el fin de la temporada¦Mantello di gilda fino a fine stagione
+Light beam at the next attack¦Colonne de lumière à la prochaine attaque¦Haz de luz en el próximo ataque¦Raggio di luce al prossimo attacco
+Load the season of ¦Charger la saison de ¦Cargar la temporada de ¦Carica la stagione di 
+Loading from the Wynncraft API …¦Chargement depuis l'API Wynncraft …¦Cargando desde la API de Wynncraft …¦Caricamento dall'API Wynncraft …
+Move¦Déplacer¦Mover¦Sposta
+My pack¦Mon pack¦Mi paquete¦Il mio pacchetto
+My wars in 7 days: ¦Mes guerres en 7 jours : ¦Mis guerras en 7 días: ¦Le mie guerre in 7 giorni: 
+New¦Nouveau¦Nuevo¦Nuovo
+No pack yet. Create one on the left or paste one that somebody shared with you.¦Aucun pack. Crées-en un à gauche ou colle celui que quelqu'un t'a partagé.¦Aún no hay paquetes. Crea uno a la izquierda o pega uno que alguien te haya pasado.¦Nessun pacchetto. Creane uno a sinistra o incolla quello che qualcuno ti ha condiviso.
+No season rating for this guild.¦Aucun score de saison pour cette guilde.¦Este gremio no tiene puntuación de temporada.¦Nessun punteggio stagionale per questa gilda.
+No waypoint pack in the clipboard.¦Aucun pack de repères dans le presse-papiers.¦No hay ningún paquete de puntos en el portapapeles.¦Nessun pacchetto di punti negli appunti.
+Own neighbours: ¦Voisins possédés : ¦Vecinos propios: ¦Vicini propri: 
+Own waypoints in categories, also visible in the world¦Tes repères par catégories, visibles aussi dans le monde¦Puntos propios por categorías, visibles también en el mundo¦Punti propri in categorie, visibili anche nel mondo
+Pack¦Pack¦Paquete¦Pacchetto
+Packs¦Packs¦Paquetes¦Pacchetti
+Place in the world¦Poser dans le monde¦Colocar en el mundo¦Posiziona nel mondo
+Point¦Point¦Punto¦Punto
+Season ¦Saison ¦Temporada ¦Stagione 
+Season¦Saison¦Temporada¦Stagione
+Season factor ¦Facteur de saison ¦Factor de temporada ¦Fattore stagionale 
+Season rating per hour¦Score de saison par heure¦Puntuación de temporada por hora¦Punteggio stagionale all'ora
+Target¦Cible¦Destino¦Obiettivo
+Team damage/s ¦Dégâts/s équipe ¦Daño/s del equipo ¦Danni/s squadra 
+Territories: ¦Territoires : ¦Territorios: ¦Territori: 
+The factor rises during the season (usually 1.5, 2, 3, 5, 10); Wynncraft sets it by hand.¦Le facteur augmente pendant la saison (en général 1,5, 2, 3, 5, 10) ; Wynncraft le règle à la main.¦El factor sube durante la temporada (normalmente 1,5, 2, 3, 5, 10); Wynncraft lo ajusta a mano.¦Il fattore sale durante la stagione (di solito 1,5, 2, 3, 5, 10); Wynncraft lo imposta a mano.
+Through walls¦À travers les murs¦A través de muros¦Attraverso i muri
+Time Trial starts¦Départs des contre-la-montre¦Salidas de contrarreloj¦Partenze delle prove a tempo
+Time left ¦Temps restant ¦Tiempo restante ¦Tempo rimasto 
+Tower EHP ¦PV effectifs tour ¦EHP de la torre ¦EHP torre 
+Tower EHP: ¦PV effectifs de la tour : ¦EHP de la torre: ¦EHP della torre: 
+Tower and damage during a war¦Tour et dégâts pendant une guerre¦Torre y daño durante una guerra¦Torre e danni durante una guerra
+Tower damage/s ¦Dégâts/s tour ¦Daño/s de la torre ¦Danni/s torre 
+Visible¦Visible¦Visible¦Visibile
+W A S D or arrows: move · E / Q: up and down · Shift: 10 blocks¦W A S D ou flèches : déplacer · E / Q : monter et descendre · Maj : 10 blocs¦W A S D o flechas: mover · E / Q: subir y bajar · Mayús: 10 bloques¦W A S D o frecce: sposta · E / Q: su e giù · Maiusc: 10 blocchi
+Waypoint packs¦Packs de repères¦Paquetes de puntos¦Pacchetti di punti
+Waypoint¦Repère¦Punto de ruta¦Punto
+Where I stand¦Là où je suis¦Donde estoy¦Dove mi trovo
+Wynntils keeps every war you take part in; they appear here.¦Wynntils retient chaque guerre à laquelle tu participes ; elles apparaissent ici.¦Wynntils guarda cada guerra en la que participas; aparecen aquí.¦Wynntils ricorda ogni guerra a cui partecipi; compaiono qui.
+You are in no guild, or Wynntils does not know it yet.¦Tu n'es dans aucune guilde, ou Wynntils ne la connaît pas encore.¦No estás en ningún gremio, o Wynntils aún no lo conoce.¦Non sei in nessuna gilda, o Wynntils non la conosce ancora.
+capture ¦capture ¦captura ¦conquista 
+missing ¦il manque ¦faltan ¦mancano 
+no upgrades – all at 11, estimate¦sans amélioration – tout à 11, estimation¦sin mejoras – todo a 11, estimación¦senza potenziamenti – tutto a 11, stima
+Waypoint packs: visible up to¦Packs de repères : visibles jusqu'à¦Paquetes de puntos: visibles hasta¦Pacchetti di punti: visibili fino a
+Cards next to the character selection¦Cartes à côté du choix de personnage¦Tarjetas junto a la selección de personaje¦Schede accanto alla scelta del personaggio
+Cards: extra lines from the tooltip¦Cartes : lignes en plus de l'infobulle¦Tarjetas: líneas extra de la descripción¦Schede: righe in più dal tooltip
+Light beam at the next guild attack¦Colonne de lumière à la prochaine attaque de guilde¦Haz de luz en el próximo ataque del gremio¦Raggio di luce al prossimo attacco di gilda
+All storages¦Tous les coffres¦Todos los almacenes¦Tutti i depositi
+Close¦Fermer¦Cerrar¦Chiudi
+Copies a short code for the chat. Others with WynnPath right-click it to open the build.¦Copie un code court pour le chat. Les autres avec WynnPath font un clic droit dessus pour ouvrir le build.¦Copia un código corto para el chat. Otros con WynnPath hacen clic derecho en él para abrir la build.¦Copia un codice breve per la chat. Chi ha WynnPath ci fa clic destro per aprire la build.
+File: ¦Fichier : ¦Archivo: ¦File: 
+Hold the item in your hand first.¦Prends d'abord l'objet en main.¦Primero sostén el objeto en la mano.¦Prima tieni l'oggetto in mano.
+Item data¦Données de l'objet¦Datos del objeto¦Dati dell'oggetto
+Look at all pages¦Voir toutes les pages¦Ver todas las páginas¦Guarda tutte le pagine
+Message copied.¦Message copié.¦Mensaje copiado.¦Messaggio copiato.
+My storages¦Mes coffres¦Mis almacenes¦I miei depositi
+No bomb known on your world.¦Aucune bombe connue sur ton monde.¦Ninguna bomba conocida en tu mundo.¦Nessuna bomba nota nel tuo mondo.
+Nothing remembered yet. Open your bank pages once; every page you open is kept here.¦Rien de mémorisé. Ouvre une fois tes pages de banque ; chaque page ouverte reste visible ici.¦Nada guardado aún. Abre una vez tus páginas del banco; cada página abierta queda aquí.¦Ancora nulla di memorizzato. Apri una volta le pagine della banca; ogni pagina aperta resta qui.
+Open the shop¦Ouvrir la boutique¦Abrir la tienda¦Apri il negozio
+Put your own .wav files into this folder: ¦Mets tes fichiers .wav dans ce dossier : ¦Pon tus archivos .wav en esta carpeta: ¦Metti i tuoi file .wav in questa cartella: 
+Puts the text into the chat box. You send it with Enter.¦Place le texte dans le chat. Tu l'envoies avec Entrée.¦Pone el texto en el chat. Tú lo envías con Intro.¦Mette il testo nella chat. Lo invii tu con Invio.
+Search all storages¦Chercher dans tous les coffres¦Buscar en todos los almacenes¦Cerca in tutti i depositi
+Share the running bombs?¦Partager les bombes actives ?¦¿Compartir las bombas activas?¦Condividere le bombe attive?
+To the guild¦À la guilde¦Al gremio¦Alla gilda
+To the party¦Au groupe¦Al grupo¦Al gruppo
+Your bomb has ended: ¦Ta bombe est terminée : ¦Tu bomba ha terminado: ¦La tua bomba è finita: 
+own file¦fichier perso¦archivo propio¦file proprio
+Pages next to each other (0 = as many as fit)¦Pages côte à côte (0 = autant que possible)¦Páginas una al lado de otra (0 = las que quepan)¦Pagine affiancate (0 = quante ne entrano)
+Rows of pages (0 = full height)¦Rangées de pages (0 = toute la hauteur)¦Filas de páginas (0 = toda la altura)¦Righe di pagine (0 = tutta l'altezza)
+Smooth scrolling¦Défilement fluide¦Desplazamiento suave¦Scorrimento fluido
+Stack repeated lines with a counter¦Empiler les lignes répétées avec un compteur¦Apilar líneas repetidas con contador¦Impila le righe ripetute con un contatore
+Stack: at most this far apart¦Empiler : écart maximal¦Apilar: separación máxima¦Impila: distanza massima
+Right-click a player or guild opens the record¦Clic droit sur un joueur ou une guilde ouvre la fiche¦Clic derecho en un jugador o gremio abre la ficha¦Clic destro su giocatore o gilda apre la scheda
+Right-click a message copies it¦Clic droit sur un message le copie¦Clic derecho en un mensaje lo copia¦Clic destro su un messaggio lo copia
+Make links clickable, also broken ones¦Rendre les liens cliquables, même coupés¦Hacer clicables los enlaces, también los cortados¦Rendi cliccabili i link, anche spezzati
+Cover ||spoilers|| in guild chat¦Masquer les ||spoilers|| dans le chat de guilde¦Tapar ||spoilers|| en el chat del gremio¦Copri gli ||spoiler|| nella chat di gilda
+Show real names instead of nicknames¦Afficher les vrais noms au lieu des surnoms¦Mostrar nombres reales en vez de apodos¦Mostra i nomi reali al posto dei soprannomi
+Offer to share bombs when someone asks¦Proposer de partager les bombes quand on le demande¦Ofrecer compartir bombas cuando alguien pregunta¦Proponi di condividere le bombe quando qualcuno chiede
+Offer the shop when your bomb ends¦Proposer la boutique quand ta bombe se termine¦Ofrecer la tienda cuando termina tu bomba¦Proponi il negozio quando finisce la tua bomba
+Hide the scoreboard on the right¦Masquer le tableau à droite¦Ocultar el marcador de la derecha¦Nascondi il tabellone a destra
+GUI scale in windows (0 = like the game)¦Taille de l'interface dans les fenêtres (0 = comme le jeu)¦Escala de interfaz en ventanas (0 = como el juego)¦Scala interfaccia nelle finestre (0 = come il gioco)
+Skip the front view when switching the camera¦Sauter la vue de face en changeant de caméra¦Saltar la vista frontal al cambiar la cámara¦Salta la vista frontale cambiando visuale
+Show my own name tag in third person¦Afficher mon propre nom à la troisième personne¦Mostrar mi nombre en tercera persona¦Mostra il mio nome in terza persona
+Normal¦Normal¦Normal¦Normale
+Mine¦Les miens¦Míos¦Miei
+Raid: Grootslangs¦Raid : Grootslangs¦Raid: Grootslangs¦Raid: Grootslangs
+Raid: Orphion¦Raid : Orphion¦Raid: Orphion¦Raid: Orphion
+Raid: Fruma¦Raid : Fruma¦Raid: Fruma¦Raid: Fruma
+Blood Sorrow, Curse, Provoke, Radiance¦Blood Sorrow, Curse, Provoke, Radiance¦Blood Sorrow, Curse, Provoke, Radiance¦Blood Sorrow, Curse, Provoke, Radiance
+Hunted mode (PvP)¦Mode Chassé (PvP)¦Modo Cazado (PvP)¦Modalità Braccato (PvP)
+Server speed (TPS)¦Vitesse du serveur (TPS)¦Velocidad del servidor (TPS)¦Velocità del server (TPS)
+Guild: announced attacks¦Guilde : attaques annoncées¦Gremio: ataques anunciados¦Gilda: attacchi annunciati
+Guild war: tower and damage¦Guerre de guilde : tour et dégâts¦Guerra de gremios: torre y daño¦Guerra di gilda: torre e danni
+Emeralds¦Émeraudes¦Esmeraldas¦Smeraldi
+Tomes¦Tomes¦Tomos¦Tomi
+Powders¦Poudres¦Polvos¦Polveri
+Pouches¦Bourses¦Bolsas¦Borse
+Amplifiers¦Amplificateurs¦Amplificadores¦Amplificatori
+Other¦Autre¦Otros¦Altro
+fabled¦fabuleux¦fabuloso¦favoloso
+Wyvern¦Wyverne¦Guiverno¦Viverna
+Rolled before a change; outside today's range:¦Obtenu avant un changement ; hors de la plage actuelle :¦Obtenido antes de un cambio; fuera del rango actual:¦Ottenuto prima di una modifica; fuori dall'intervallo attuale:
+All storages in one window, chat tools, achievements, two puzzles for waiting times.¦Tous les coffres dans une fenêtre, outils de chat, succès, deux casse-têtes pour patienter.¦Todos los almacenes en una ventana, herramientas de chat, logros, dos rompecabezas para la espera.¦Tutti i depositi in una finestra, strumenti chat, obiettivi, due rompicapi per le attese.
+Annihilation as a bar at the top¦Annihilation en barre en haut¦Annihilation como barra arriba¦Annihilation come barra in alto
+Announced dates come from the chat and the official API. The estimate uses the gap between earlier dates (about 3 days 7 hours) and can be wrong.¦Les dates annoncées viennent du chat et de l'API officielle. L'estimation utilise l'écart entre les dates passées (environ 3 jours 7 heures) et peut être fausse.¦Las fechas anunciadas vienen del chat y de la API oficial. La estimación usa el intervalo entre fechas anteriores (unos 3 días y 7 horas) y puede fallar.¦Le date annunciate vengono dalla chat e dall'API ufficiale. La stima usa l'intervallo tra date precedenti (circa 3 giorni e 7 ore) e può essere sbagliata.
+Around the game¦Autour du jeu¦Alrededor del juego¦Intorno al gioco
+Asks the official Wynncraft API for your own record.¦Demande ta propre fiche à l'API officielle de Wynncraft.¦Pide tu propia ficha a la API oficial de Wynncraft.¦Chiede la tua scheda all'API ufficiale di Wynncraft.
+Build editor with damage, powders, abilities, tomes and a short code for the chat.¦Éditeur de builds avec dégâts, poudres, capacités, tomes et un code court pour le chat.¦Editor de builds con daño, polvos, habilidades, tomos y un código corto para el chat.¦Editor di build con danni, polveri, abilità, tomi e un codice breve per la chat.
+Builds and items¦Builds et objets¦Builds y objetos¦Build e oggetti
+Click a field, then type 1 to 9. N: notes. Mistakes: ¦Clique une case, puis tape 1 à 9. N : notes. Erreurs : ¦Haz clic en una casilla y escribe de 1 a 9. N: notas. Errores: ¦Clicca una casella, poi digita da 1 a 9. N: note. Errori: 
+Crafting calculator, feeding plan for mounts, raid loot, aspect collection.¦Calculateur d'artisanat, plan de nourriture des montures, butin de raid, collection d'aspects.¦Calculadora de creación, plan de comida para monturas, botín de raids, colección de aspectos.¦Calcolatore di creazione, piano cibo per le cavalcature, bottino dei raid, collezione di aspetti.
+Easy¦Facile¦Fácil¦Facile
+From the official map and the wiki; very new or removed quests can be wrong here.¦D'après la carte officielle et le wiki ; les quêtes très récentes ou supprimées peuvent être fausses ici.¦Del mapa oficial y la wiki; las misiones muy nuevas o eliminadas pueden estar mal aquí.¦Dalla mappa ufficiale e dal wiki; missioni nuovissime o rimosse possono essere errate qui.
+Guild and events¦Guilde et événements¦Gremio y eventos¦Gilda ed eventi
+Hard¦Difficile¦Difícil¦Difficile
+Item copied as a picture.¦Objet copié en image.¦Objeto copiado como imagen.¦Oggetto copiato come immagine.
+Item rolls are rated by what your build needs. Ctrl+C copies the item under the mouse as a picture.¦Les jets sont notés selon les besoins de ton build. Ctrl+C copie l'objet sous la souris en image.¦Las tiradas se valoran según lo que necesita tu build. Ctrl+C copia el objeto bajo el ratón como imagen.¦I valori sono giudicati in base alla tua build. Ctrl+C copia l'oggetto sotto il mouse come immagine.
+Loading …¦Chargement …¦Cargando …¦Caricamento …
+Map and waypoints¦Carte et repères¦Mapa y puntos¦Mappa e punti
+Medium¦Moyen¦Medio¦Medio
+Meeting point: ¦Point de rendez-vous : ¦Punto de encuentro: ¦Punto d'incontro: 
+Mistakes: ¦Erreurs : ¦Errores: ¦Errori: 
+Moves: ¦Coups : ¦Movimientos: ¦Mosse: 
+My achievements¦Mes succès¦Mis logros¦I miei obiettivi
+New game¦Nouvelle partie¦Nueva partida¦Nuova partita
+New in WynnPath ¦Nouveau dans WynnPath ¦Nuevo en WynnPath ¦Novità in WynnPath 
+Next date unknown¦Prochaine date inconnue¦Próxima fecha desconocida¦Prossima data sconosciuta
+Next, estimated: about ¦Prochaine, estimée : environ ¦Próxima, estimada: aprox. ¦Prossima, stimata: circa 
+Notes¦Notes¦Notas¦Note
+Numbers¦Chiffres¦Números¦Numeri
+Own map on M with a town menu on the left; one click sets a waypoint.¦Carte propre sur M avec un menu des villes à gauche ; un clic place un repère.¦Mapa propio en M con un menú de ciudades a la izquierda; un clic pone un punto.¦Mappa propria su M con un menu delle città a sinistra; un clic mette un punto.
+Picture saved: ¦Image enregistrée : ¦Imagen guardada: ¦Immagine salvata: 
+Press “Update numbers” above.¦Clique sur « Actualiser » en haut.¦Pulsa «Actualizar datos» arriba.¦Premi «Aggiorna numeri» in alto.
+Put out every rune. A click switches the rune and its four neighbours.¦Éteins toutes les runes. Un clic change la rune et ses quatre voisines.¦Apaga todas las runas. Un clic cambia la runa y sus cuatro vecinas.¦Spegni tutte le rune. Un clic cambia la runa e le quattro vicine.
+Puzzles¦Casse-têtes¦Rompecabezas¦Rompicapi
+Raids, professions, mounts¦Raids, métiers, montures¦Raids, profesiones, monturas¦Raid, professioni, cavalcature
+Runes¦Runes¦Runas¦Rune
+Show on the map¦Voir sur la carte¦Ver en el mapa¦Mostra sulla mappa
+Solved! ¦Résolu ! ¦¡Resuelto! ¦Risolto! 
+Sound before: ¦Son avant : ¦Sonido antes: ¦Suono prima: 
+The command /wynnpath opens everything. Switches are in the hub under Settings.¦La commande /wynnpath ouvre tout. Les réglages sont dans le hub sous Options.¦El comando /wynnpath lo abre todo. Los ajustes están en el hub, en Opciones.¦Il comando /wynnpath apre tutto. Gli interruttori sono nell'hub sotto Opzioni.
+The picture could not be made.¦L'image n'a pas pu être créée.¦No se pudo crear la imagen.¦Impossibile creare l'immagine.
+Update numbers¦Actualiser¦Actualizar datos¦Aggiorna numeri
+War timers, season calculator, Annihilation bar with sound and estimated next date.¦Minuteurs de guerre, calculateur de saison, barre d'Annihilation avec son et prochaine date estimée.¦Temporizadores de guerra, calculadora de temporada, barra de Annihilation con sonido y próxima fecha estimada.¦Timer di guerra, calcolatore di stagione, barra Annihilation con suono e prossima data stimata.
+Waypoint packs: make your own, share them, visible in the world.¦Packs de repères : crée les tiens, partage-les, visibles dans le monde.¦Paquetes de puntos: crea los tuyos, compártelos, visibles en el mundo.¦Pacchetti di punti: crea i tuoi, condividili, visibili nel mondo.
+What is new¦Nouveautés¦Novedades¦Novità
+starts in ¦commence dans ¦empieza en ¦inizia tra 
+today ¦aujourd'hui ¦hoy ¦oggi 
+Bronze¦Bronze¦Bronce¦Bronzo
+Silver¦Argent¦Plata¦Argento
+Gold¦Or¦Oro¦Oro
+Emerald¦Émeraude¦Esmeralda¦Smeraldo
+Diamond¦Diamant¦Diamante¦Diamante
+corners¦coins¦esquinas¦angoli
+background¦fond¦fondo¦sfondo
+dot¦point¦punto¦punto
+Purple¦Violet¦Morado¦Viola
+Cyan¦Cyan¦Cian¦Ciano
+Pink¦Rose¦Rosa¦Rosa
+White¦Blanc¦Blanco¦Bianco
+Gold to pink¦Or vers rose¦De oro a rosa¦Da oro a rosa
+Cyan to purple¦Cyan vers violet¦De cian a morado¦Da ciano a viola
+Rainbow¦Arc-en-ciel¦Arcoíris¦Arcobaleno
+Legacy items: shape of the mark¦Objets anciens : forme de la marque¦Objetos antiguos: forma de la marca¦Oggetti vecchi: forma del segno
+Legacy items: colour of the mark¦Objets anciens : couleur de la marque¦Objetos antiguos: color de la marca¦Oggetti vecchi: colore del segno
+Legacy items: show their Minecraft enchantments¦Objets anciens : montrer leurs enchantements Minecraft¦Objetos antiguos: mostrar sus encantamientos de Minecraft¦Oggetti vecchi: mostra gli incantesimi di Minecraft
+Hint when a roll is outside today's range¦Signaler un jet hors de la plage actuelle¦Avisar si una tirada está fuera del rango actual¦Segnala un valore fuori dall'intervallo attuale
+Annihilation: sound before (0 = off)¦Annihilation : son avant (0 = désactivé)¦Annihilation: sonido antes (0 = no)¦Annihilation: suono prima (0 = no)
+Own background in the main menu (config/wynnpath/title.png)¦Fond personnel dans le menu principal (config/wynnpath/title.png)¦Fondo propio en el menú principal (config/wynnpath/title.png)¦Sfondo personale nel menu principale (config/wynnpath/title.png)
+Stats button of the Wynntils player window opens the WynnPath record¦Le bouton stats de la fenêtre joueur Wynntils ouvre la fiche WynnPath¦El botón de estadísticas de la ventana de jugador de Wynntils abre la ficha de WynnPath¦Il pulsante statistiche della finestra giocatore Wynntils apre la scheda WynnPath
+Armour: ¦Armure : ¦Armadura: ¦Armatura: 
+As an ingredient, powder has half its usual effect.¦Comme ingrédient, une poudre n'a que la moitié de son effet.¦Como ingrediente, el polvo tiene la mitad de su efecto.¦Come ingrediente, la polvere ha metà del suo effetto.
+Powder counts half as an ingredient; its effect is on the left. Rounding can be off by 1, and the places next to it do not change it here (not confirmed).¦La poudre compte à moitié comme ingrédient ; son effet est à gauche. L'arrondi peut différer de 1, et les cases voisines ne la changent pas ici (non confirmé).¦El polvo cuenta la mitad como ingrediente; su efecto está a la izquierda. El redondeo puede fallar por 1 y las casillas vecinas no lo cambian aquí (sin confirmar).¦La polvere vale metà come ingrediente; il suo effetto è a sinistra. L'arrotondamento può sbagliare di 1 e le caselle vicine qui non la cambiano (non confermato).
+The game rolls the attack speed. Faster weapons gain more from powder.¦Le jeu tire la vitesse d'attaque au sort. Les armes rapides profitent plus de la poudre.¦El juego sortea la velocidad de ataque. Las armas rápidas aprovechan más el polvo.¦Il gioco sorteggia la velocità d'attacco. Le armi veloci sfruttano di più la polvere.
+of neutral damage converted¦des dégâts neutres convertis¦del daño neutral convertido¦dei danni neutrali convertiti
+Ability tree is set.¦L'arbre de capacités est en place.¦El árbol de habilidades está puesto.¦L'albero delle abilità è impostato.
+Cave entrances from the Wynncraft Wiki¦Entrées de grottes d'après le wiki Wynncraft¦Entradas de cuevas según la wiki de Wynncraft¦Ingressi delle grotte dalla wiki di Wynncraft
+Click again within a minute to go on.¦Clique à nouveau dans la minute pour continuer.¦Haz clic otra vez en menos de un minuto para seguir.¦Clicca di nuovo entro un minuto per continuare.
+Health ≥ ¦Vie ≥ ¦Vida ≥ ¦Vita ≥ 
+If points are already spent, the tree is reset and rebuilt. That uses §e3 Ability Shards§f. Free by hand: §a{}§f.¦Si des points sont déjà dépensés, l'arbre est réinitialisé et refait. Cela coûte §e3 Ability Shards§f. Gratuit à la main : §a{}§f.¦Si ya hay puntos gastados, el árbol se reinicia y se rehace. Eso cuesta §e3 Ability Shards§f. Gratis a mano: §a{}§f.¦Se ci sono già punti spesi, l'albero viene azzerato e rifatto. Costa §e3 Ability Shards§f. Gratis a mano: §a{}§f.
+Maze¦Labyrinthe¦Laberinto¦Labirinto
+Minimum health compared to your gear now. Click to change, then recalculate.¦Vie minimale par rapport à ton équipement actuel. Clique pour changer, puis recalcule.¦Vida mínima respecto a tu equipo actual. Haz clic para cambiarla y vuelve a calcular.¦Vita minima rispetto al tuo equipaggiamento attuale. Clicca per cambiarla, poi ricalcola.
+Parkour and mazes¦Parkour et labyrinthes¦Parkour y laberintos¦Parkour e labirinti
+Setting your tree automatically costs 3 Ability Shards, you carry {}. Free by hand: open the tree and click §a{}§f.¦Régler l'arbre automatiquement coûte 3 Ability Shards, tu en as {}. Gratuit à la main : ouvre l'arbre et clique sur §a{}§f.¦Ajustar el árbol automáticamente cuesta 3 Ability Shards, llevas {}. Gratis a mano: abre el árbol y haz clic en §a{}§f.¦Impostare l'albero automaticamente costa 3 Ability Shards, ne hai {}. Gratis a mano: apri l'albero e clicca §a{}§f.
+The tree was not changed: a quest for the Ability Shards is still missing.¦L'arbre n'a pas changé : il te manque une quête pour les Ability Shards.¦El árbol no ha cambiado: te falta una misión para los Ability Shards.¦L'albero non è cambiato: ti manca una missione per gli Ability Shards.
+The tree was not changed: you need 3 Ability Shards in your inventory.¦L'arbre n'a pas changé : il te faut 3 Ability Shards dans l'inventaire.¦El árbol no ha cambiado: necesitas 3 Ability Shards en el inventario.¦L'albero non è cambiato: ti servono 3 Ability Shards nell'inventario.
+Unlocked, but not part of this build: {}. They stay unlocked.¦Débloqué, mais hors de ce build : {}. Cela reste débloqué.¦Desbloqueado, pero fuera de esta build: {}. Se queda desbloqueado.¦Sbloccato, ma non parte di questa build: {}. Resta sbloccato.
+Weapon powder: ¦Poudre sur l'arme : ¦Polvo en el arma: ¦Polvere sull'arma: 
+Guild data is still loading…¦Données de guilde en chargement…¦Cargando datos de gremios…¦Dati delle gilde in caricamento…
+No guild¦Aucune guilde¦Sin gremio¦Nessuna gilda
+held for ¦tenu depuis ¦en su poder desde hace ¦in possesso da 
+Defence: ¦Défense : ¦Defensa: ¦Difesa: 
+Treasury: ¦Trésor : ¦Tesoro: ¦Tesoro: 
+Attack in ¦Attaque dans ¦Ataque en ¦Attacco tra 
+Saved in Wynntils¦Enregistré dans Wynntils¦Guardado en Wynntils¦Salvato in Wynntils
+Also here:¦Aussi ici :¦También aquí:¦Anche qui:
+Guilds¦Guildes¦Gremios¦Gilde
+Guild view¦Vue des guildes¦Vista de gremios¦Vista gilde
+Who owns which territory, trade routes and attacks¦Qui possède quel territoire, routes commerciales et attaques¦Quién posee cada territorio, rutas comerciales y ataques¦Chi possiede quale territorio, rotte commerciali e attacchi
+E¦E¦E¦E
+Map keys (M and J) open the WynnPath map¦Les touches de carte (M et J) ouvrent la carte WynnPath¦Las teclas de mapa (M y J) abren el mapa de WynnPath¦I tasti mappa (M e J) aprono la mappa WynnPath
+Small map in WynnPath style¦Petite carte au style WynnPath¦Mapa pequeño al estilo WynnPath¦Mappa piccola in stile WynnPath
+All on-screen displays in WynnPath style¦Tous les affichages à l’écran au style WynnPath¦Todos los indicadores en pantalla al estilo WynnPath¦Tutti gli indicatori a schermo in stile WynnPath
+NE¦NE¦NE¦NE
+SE¦SE¦SE¦SE
+Missions¦Missions¦Misiones¦Missioni
+Trials¦Épreuves¦Pruebas¦Prove
+Next tasks¦Prochaines tâches¦Próximas tareas¦Prossimi compiti
+Beacons¦Balises¦Balizas¦Fari
+Tower¦Tour¦Torre¦Torre
+Green¦Vert¦Verde¦Verde
+Yellow¦Jaune¦Amarillo¦Giallo
+Blue¦Bleu¦Azul¦Blu
+Gray¦Gris¦Gris¦Grigio
+Orange¦Orange¦Naranja¦Arancione
+Red¦Rouge¦Rojo¦Rosso
+Dark gray¦Gris foncé¦Gris oscuro¦Grigio scuro
+Aqua¦Bleu clair¦Celeste¦Azzurro
+Violet¦Violet¦Violeta¦Viola chiaro
+Crimson¦Cramoisi¦Carmesí¦Cremisi
+ · {} active, next ends in {}¦ · {} actives, fin dans {}¦ · {} activas, termina en {}¦ · {} attivi, fine tra {}
+ · {} left¦ · encore {}¦ · quedan {}¦ · ancora {}
+Time trial¦Contre-la-montre¦Contrarreloj¦Prova a tempo
+Last: ¦Dernier : ¦Último: ¦Ultimo: 
+Trades¦Échanges¦Comercio¦Scambi
+Waiting in the trade market¦En attente au marché¦Esperando en el mercado¦In attesa al mercato
+Nothing to collect¦Rien à récupérer¦Nada que recoger¦Niente da ritirare
+finished sales: collect the emeralds¦ventes terminées : récupère les émeraudes¦ventas terminadas: recoge las esmeraldas¦vendite concluse: ritira gli smeraldi
+finished purchases: collect the items¦achats terminés : récupère les objets¦compras terminadas: recoge los objetos¦acquisti conclusi: ritira gli oggetti
+items sold while you were away¦objets vendus pendant ton absence¦objetos vendidos mientras no estabas¦oggetti venduti mentre eri via
+Read from your chat messages. Opening your trades in the trade market clears the marks. The chat does not name the amount, so there is no sum here.¦Lu dans tes messages de chat. Ouvrir tes offres au marché efface les marques. Le chat n'indique pas le montant, il n'y a donc pas de total ici.¦Leído de tus mensajes del chat. Al abrir tus ofertas en el mercado se borran las marcas. El chat no indica el importe, por eso no hay suma aquí.¦Letto dai tuoi messaggi in chat. Aprendo le tue offerte al mercato i segni spariscono. La chat non indica l'importo, quindi qui non c'è un totale.
+History¦Historique¦Historial¦Cronologia
+Really clear?¦Vraiment effacer ?¦¿Borrar de verdad?¦Svuotare davvero?
+Sold¦Vendu¦Vendido¦Venduto
+Bought¦Acheté¦Comprado¦Comprato
+Wynntils windows, buttons and item marks in WynnPath style¦Fenêtres, boutons et marques d'objets de Wynntils au style WynnPath¦Ventanas, botones y marcas de objetos de Wynntils al estilo WynnPath¦Finestre, pulsanti e segni degli oggetti di Wynntils in stile WynnPath
+Displays, windows and item marks share one look. Switch it off under Settings, Map.¦Affichages, fenêtres et marques d'objets partagent un même style. À désactiver dans Options, Carte.¦Pantallas, ventanas y marcas de objetos comparten un mismo estilo. Se desactiva en Opciones, Mapa.¦Schermate, finestre e segni degli oggetti hanno un solo stile. Si disattiva in Opzioni, Mappa.
+Unnamed cave¦Grotte sans nom¦Cueva sin nombre¦Grotta senza nome
+Cave¦Grotte¦Cueva¦Grotta
+short¦courte¦corta¦corta
+long¦longue¦larga¦lunga
+medium length¦longueur moyenne¦longitud media¦lunghezza media
+easy¦facile¦fácil¦facile
+hard¦difficile¦difícil¦difficile
+medium¦moyen¦media¦media
+name assumed¦nom supposé¦nombre supuesto¦nome presunto
+Adventure journal¦Journal d'aventure¦Diario de aventuras¦Diario d'avventura
+{} XP to level {}¦{} XP jusqu'au niveau {}¦{} XP hasta el nivel {}¦{} XP al livello {}
+Up¦Haut¦Subir¦Su
+Down¦Bas¦Bajar¦Giù
+Point at an entry to see details here. Click it to track it.¦Pointez une entrée pour voir les détails ici. Cliquez pour la suivre.¦Apunta a una entrada para ver los detalles aquí. Haz clic para seguirla.¦Punta una voce per vedere qui i dettagli. Clicca per seguirla.
+You are tracking this¦Vous suivez ceci¦Lo estás siguiendo¦La stai seguendo
+Left: set waypoint¦Gauche : placer un repère¦Izquierdo: poner punto de ruta¦Sinistro: imposta punto di rotta
+Left: stop tracking¦Gauche : ne plus suivre¦Izquierdo: dejar de seguir¦Sinistro: smetti di seguire
+Left: track¦Gauche : suivre¦Izquierdo: seguir¦Sinistro: segui
+Middle: show on map¦Milieu : voir sur la carte¦Central: ver en el mapa¦Centrale: mostra sulla mappa
+Right: open wiki¦Droit : ouvrir le wiki¦Derecho: abrir la wiki¦Destro: apri la wiki
+Shift + right: fast travel¦Maj + droit : voyage rapide¦Mayús + derecho: viaje rápido¦Maiusc + destro: viaggio rapido
+Rewards¦Récompenses¦Recompensas¦Ricompense
+Started¦Commencé¦Empezado¦Iniziato
+Can be started¦Peut être commencé¦Se puede empezar¦Si può iniziare
+Still locked¦Encore verrouillé¦Aún bloqueado¦Ancora bloccato
+Completed¦Terminé¦Completado¦Completato
+Recommended¦Recommandé¦Recomendado¦Consigliato
+Story quest¦Quête principale¦Misión principal¦Missione principale
+World event¦Événement mondial¦Evento mundial¦Evento mondiale
+Secret discovery¦Découverte secrète¦Descubrimiento secreto¦Scoperta segreta
+World discovery¦Découverte du monde¦Descubrimiento del mundo¦Scoperta del mondo
+Territorial discovery¦Découverte de territoire¦Descubrimiento de territorio¦Scoperta di territorio
+Boss altar¦Autel de boss¦Altar de jefe¦Altare del boss
+Lootrun camp¦Camp de lootrun¦Campamento de lootrun¦Campo lootrun
+Mount enclosure¦Enclos à montures¦Recinto de monturas¦Recinto delle cavalcature
+very near¦très proche¦muy cerca¦molto vicino
+near¦proche¦cerca¦vicino
+some way off¦à quelque distance¦a cierta distancia¦a una certa distanza
+far away¦loin¦lejos¦lontano
+Loses about {} health per second¦Perd environ {} points de vie par seconde¦Pierde unos {} de vida por segundo¦Perde circa {} di vita al secondo
+Main attacks cost health¦Les attaques principales coûtent de la vie¦Los ataques principales cuestan vida¦Gli attacchi principali costano vita
+Very little health: {}¦Très peu de vie : {}¦Muy poca vida: {}¦Pochissima vita: {}
+Slows you down by {}%¦Vous ralentit de {} %¦Te ralentiza un {} %¦Ti rallenta del {}%
+§7You are tracking this¦§7Vous suivez ceci¦§7Lo estás siguiendo¦§7La stai seguendo
