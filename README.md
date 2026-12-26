@@ -55,6 +55,26 @@ Documents for developers are in German: [PROJEKT.md](PROJEKT.md) (structure, rul
 [PRUEFLISTE.md](PRUEFLISTE.md) (what to check in the game), [wissen/](wissen/README.md) (research with sources).
 Please open an issue before you start on something, and read the rules in PROJEKT.md, section 3, first.
 
+## Do not trust us, check it yourself
+You do not know us, so do not run anything here just because we say it is safe.
+
+| Question | Where to look |
+|---|---|
+| Who does the mod talk to? | Search `src` for `HttpClient`: only `Lookup`, `Anni` (both `api.wynncraft.com`) and `Prices` (`wynnventory.com`, only with your own key) |
+| Which files does it write? | Search for `Files.` and `ImageIO.write`: its own settings and storage book in `config`, and item pictures (clipboard on Windows, `screenshots` elsewhere) |
+| Does it touch my account? | Search for `getAccessToken` or `getSessionId`: no hits, the mod never reads your login |
+| Does it start programs or load code? | Search for `ProcessBuilder`, `Runtime.getRuntime`, `URLClassLoader`: no hits |
+| What does the build script do? | Read `build.py` first, it is under 100 lines and only calls the Java compiler |
+
+**Safest way:** download the source here, read it, build the mod yourself and use only your own file. If you were given a finished
+JAR, compare it with your own build before you use it. The tool only reads both files:
+
+```powershell
+python -I tools/compare_jar.py downloaded.jar wynnpath-0.30.0.jar
+```
+
+`SAME CONTENT` means it was made from the source you see here. Get Fabric API and Wynntils only from their official pages.
+
 ## Limits
 Damage numbers and "better or worse" are estimates; major IDs and aspects are not fully calculated. Farm levels are
 approximate. Some boss altars have no documented height, the tooltip says so.
