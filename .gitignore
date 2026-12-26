@@ -1,5 +1,6 @@
 alte-versionen/
 *.jar
+!gradle/wrapper/gradle-wrapper.jar
 __pycache__/
 build-cache/
 .gradle/
