@@ -7,7 +7,7 @@ import com.wynntils.models.marker.type.MarkerInfo;
 import com.wynntils.utils.render.Texture;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.world.phys.Vec2;
 import net.minecraft.world.phys.Vec3;
 import org.slf4j.LoggerFactory;
@@ -96,7 +96,7 @@ public final class WorldSigns {
         return Store.state.ownHud && !broken;
     }
 
-    public static void draw(GuiGraphicsExtractor g, Object marker, Window window, int maxDistance, float scale,
+    public static void draw(GuiGraphics g, Object marker, Window window, int maxDistance, float scale,
                             Function<Vec3, Vec2> edge) {
         MarkerInfo m;
         Vec3 at;
@@ -144,7 +144,7 @@ public final class WorldSigns {
     }
 
     /** Symbol um den Ursprung, darunter das Schild. */
-    private static void sign(GuiGraphicsExtractor g, Font font, MarkerInfo m, String name, String far) {
+    private static void sign(GuiGraphics g, Font font, MarkerInfo m, String name, String far) {
         int half = MapScreen.BIG / 2;
         MapIcons.Icon icon = icon(m.texture());
         int color = Beams.color(m);
@@ -160,12 +160,12 @@ public final class WorldSigns {
         int h = named ? 22 : 12;
         g.fill(-w / 2, y, w - w / 2, y + h, 0xB0100E14);
         g.fill(-w / 2, y + h, w - w / 2, y + h + 1, color);
-        if (named) g.text(font, name, -font.width(name) / 2, y + 2, 0xFFFFE27A, true);
-        g.text(font, far, -font.width(far) / 2, y + h - 10, 0xFFE8E4F0, true);
+        if (named) g.drawString(font, name, -font.width(name) / 2, y + 2, 0xFFFFE27A, true);
+        g.drawString(font, far, -font.width(far) / 2, y + h - 10, 0xFFE8E4F0, true);
     }
 
     /** Pfeilspitze neben der Kachel, wenn das Ziel außerhalb des Bildes liegt. */
-    private static void pointer(GuiGraphicsExtractor g, float angle) {
+    private static void pointer(GuiGraphics g, float angle) {
         g.pose().pushMatrix();
         g.pose().rotate(angle);
         for (int i = 0; i < 6; i++) g.fill(16 + i, i - 7, 18 + i, 7 - i, 0xFF000000);

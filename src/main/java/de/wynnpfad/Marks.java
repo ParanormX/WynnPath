@@ -4,7 +4,7 @@ import com.google.gson.Gson;
 import com.wynntils.mc.event.RenderLevelEvent;
 import com.wynntils.utils.mc.McUtils;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.world.level.ClipContext;
 import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.Vec3;
@@ -241,11 +241,11 @@ public final class Marks {
     @SubscribeEvent
     public void onRender(RenderLevelEvent.Post event) {
         if (Store.state.packs.isEmpty() && preview == null) return;
-        var camera = event.getCameraRenderState();
-        eye = camera.pos;
+        var camera = event.getCamera();
+        eye = camera.position();
         view = new Matrix4f(event.getProjectionMatrix())
-                .rotateX((float) Math.toRadians(camera.xRot))
-                .rotateY((float) Math.toRadians(camera.yRot + 180));
+                .rotateX((float) Math.toRadians(camera.xRot()))
+                .rotateY((float) Math.toRadians(camera.yRot() + 180));
     }
 
     /** Weltpunkt → Bildschirm {x, y}; null hinter der Kamera. */
@@ -287,7 +287,7 @@ public final class Marks {
         return hit.getType() == HitResult.Type.MISS || hit.getLocation().distanceTo(mid) < 1.8;
     }
 
-    static void draw(GuiGraphicsExtractor g, Font font, int w, int h) {
+    static void draw(GuiGraphics g, Font font, int w, int h) {
         if (view == null || McUtils.player() == null || Store.state.packs.isEmpty() && preview == null) return;
         look();
         for (int i = near.size() - 1; i >= 0; i--) {
@@ -299,7 +299,7 @@ public final class Marks {
 
     private static final int[][] EDGES = {{0, 1}, {1, 3}, {3, 2}, {2, 0}, {4, 5}, {5, 7}, {7, 6}, {6, 4}, {0, 4}, {1, 5}, {2, 6}, {3, 7}};
 
-    private static void point(GuiGraphicsExtractor g, Font font, Point p, int color, int w, int h, int alpha) {
+    private static void point(GuiGraphics g, Font font, Point p, int color, int w, int h, int alpha) {
         if (p.block) {
             float[][] c = new float[8][];
             for (int i = 0; i < 8; i++) c[i] = project(p.x + (i & 1), p.y + (i >> 2), p.z + (i >> 1 & 1), w, h);
@@ -315,11 +315,11 @@ public final class Marks {
         int x = Math.round(at[0]) - tw / 2;
         int y = Math.round(at[1]) - 9;
         g.fill(x - 2, y - 1, x + tw + 2, y + 9, 0x80000000);
-        g.text(font, text, x, y, 0xFF000000 | color, false);
+        g.drawString(font, text, x, y, 0xFF000000 | color, false);
     }
 
     /** Dünne Linie als gedrehtes Rechteck; außerhalb des Bildes gekürzt. */
-    private static void line(GuiGraphicsExtractor g, float[] a, float[] b, int color, int w, int h) {
+    private static void line(GuiGraphics g, float[] a, float[] b, int color, int w, int h) {
         float dx = b[0] - a[0];
         float dy = b[1] - a[1];
         float length = (float) Math.sqrt(dx * dx + dy * dy);

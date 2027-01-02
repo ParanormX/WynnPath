@@ -2,7 +2,7 @@ package de.wynnpfad;
 
 import com.wynntils.utils.mc.McUtils;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -57,7 +57,7 @@ public final class Notice {
             default -> null;
         };
         if (sound == null) return;
-        McUtils.mc().getSoundManager().play(SimpleSoundInstance.forUI(sound, which == 4 ? 1f : 1.4f, 0.6f));
+        McUtils.mc().getSoundManager().play(SimpleSoundInstance.forUI(sound.value(), which == 4 ? 1f : 1.4f, 0.6f));
     }
 
     /** Deckkraft 0 bis 1 nach Alter: kurz ein, kurz aus. */
@@ -71,7 +71,7 @@ public final class Notice {
     }
 
     /** Zeichnet die laufende Einblendung (oder ein Beispiel) und gibt {x, y, Breite, Höhe} zurück. */
-    static int[] draw(GuiGraphicsExtractor g, Font font, int screenW, int screenH, boolean sample) {
+    static int[] draw(GuiGraphics g, Font font, int screenW, int screenH, boolean sample) {
         String head = sample ? Lang.t("Notice", "Einblendung") : title;
         String line = sample ? Lang.t("Keyword, broken item, ending effect", "Stichwort, kaputtes Item, Effekt endet")
                 : sub;

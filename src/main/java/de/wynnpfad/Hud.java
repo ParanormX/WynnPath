@@ -6,7 +6,7 @@ import com.wynntils.models.profession.type.ProfessionType;
 import com.wynntils.models.statuseffects.type.StatusEffect;
 import com.wynntils.utils.mc.McUtils;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 
 import java.util.ArrayList;
 import java.util.Comparator;
@@ -54,7 +54,7 @@ public final class Hud {
         Store.changed();
     }
 
-    static void draw(GuiGraphicsExtractor g, Font font, int screenW, int screenH) {
+    static void draw(GuiGraphics g, Font font, int screenW, int screenH) {
         if (!Game.playing() || McUtils.screen() instanceof HudScreen) return;
         if (!(McUtils.screen() instanceof MarkPlace)) Marks.draw(g, font, screenW, screenH);
         Notice.draw(g, font, screenW, screenH, false);
@@ -99,7 +99,7 @@ public final class Hud {
      * Zeichnet alle Blöcke und gibt je Block {x, y, Breite, Höhe} zurück. Blöcke ohne eigenen Platz stehen
      * untereinander an der gemeinsamen Stelle.
      */
-    static Map<String, int[]> drawBlocks(GuiGraphicsExtractor g, Font font, Map<String, List<String>> all,
+    static Map<String, int[]> drawBlocks(GuiGraphics g, Font font, Map<String, List<String>> all,
                                          int screenW, int screenH) {
         Map<String, int[]> out = new LinkedHashMap<>();
         int stackY = screenH * Store.state.hudY / 1000;
@@ -124,7 +124,7 @@ public final class Hud {
         return out;
     }
 
-    private static void drawBlock(GuiGraphicsExtractor g, Font font, List<String> text, int x, int y, int w, int h,
+    private static void drawBlock(GuiGraphics g, Font font, List<String> text, int x, int y, int w, int h,
                                   int screenW) {
         // In der rechten Bildschirmhälfte rechtsbündig
         boolean right = x + w / 2 > screenW / 2;
@@ -132,7 +132,7 @@ public final class Hud {
         g.fill(right ? x + w + 2 : x - 3, y - 2, right ? x + w + 3 : x - 2, y + h, Ui.GOLD);
         for (int i = 0; i < text.size(); i++) {
             String line = text.get(i);
-            g.text(font, line, right ? x + w - font.width(line) : x, y + i * 11, 0xFFFFFFFF, true);
+            g.drawString(font, line, right ? x + w - font.width(line) : x, y + i * 11, 0xFFFFFFFF, true);
         }
     }
 

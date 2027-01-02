@@ -1,7 +1,7 @@
 package de.wynnpfad;
 
 import com.wynntils.utils.mc.McUtils;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.MouseButtonEvent;
@@ -64,7 +64,7 @@ public final class VaultScreen extends Screen {
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor g) {
+    public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
         // eigener Hintergrund in extractRenderState
     }
 
@@ -99,8 +99,8 @@ public final class VaultScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor g) {
-        frame.start(g.mouseX(), g.mouseY());
+    public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+        frame.start(mouseX, mouseY);
         g.fillGradient(0, 0, width, height, 0xF00D0C11, 0xF018151D);
         Ui.panel(g, 0, 0, width, 27);
         Ui.text(g, font, Lang.t("My storages", "Meine Lager"), 10, 10, Ui.GOLD);
@@ -138,11 +138,11 @@ public final class VaultScreen extends Screen {
         } else {
             drawPages(g, keys, q, x + 4, TOP + 2, w - 8, bottom - TOP - 4);
         }
-        super.extractRenderState(g);
+        super.render(g, mouseX, mouseY, partialTick);
         frame.drawTooltip(g, font);
     }
 
-    private int pick(GuiGraphicsExtractor g, int x, int y, int w, String name, String id, int count) {
+    private int pick(GuiGraphics g, int x, int y, int w, String name, String id, int count) {
         String n = String.valueOf(count);
         Ui.row(g, x, y, w, 14, Ui.EDGE, store.equals(id), frame.hover(x, y, w, 14));
         Ui.text(g, font, Ui.cut(font, name, w - font.width(n) - 14), x + 6, y + 3, store.equals(id) ? Ui.ON_TEXT : Ui.TEXT);
@@ -154,7 +154,7 @@ public final class VaultScreen extends Screen {
         return y + 16;
     }
 
-    private void drawPages(GuiGraphicsExtractor g, List<String> keys, String q, int x, int y, int w, int h) {
+    private void drawPages(GuiGraphics g, List<String> keys, String q, int x, int y, int w, int h) {
         int cell = Math.max(9, Store.state.bankCell);
         shown = Glide.step(shown, scroll);
         g.enableScissor(x, y, x + w, y + h);
@@ -187,7 +187,7 @@ public final class VaultScreen extends Screen {
         }
     }
 
-    private void tile(GuiGraphicsExtractor g, String key, BankBook.Page p, String q, int x, int y, int w, int h, int cell) {
+    private void tile(GuiGraphics g, String key, BankBook.Page p, String q, int x, int y, int w, int h, int cell) {
         g.fill(x, y, x + w, y + h, 0xFF000000);
         g.fill(x + 1, y + 1, x + w - 1, y + h - 1, 0xFF35303B);
         Ui.text(g, font, Ui.cut(font, BankView.title(key), w - 8), x + 4, y + 3, Ui.GOLD);
@@ -206,11 +206,11 @@ public final class VaultScreen extends Screen {
             g.pose().pushMatrix();
             g.pose().translate(cx, cy);
             g.pose().scale(cell / 18f, cell / 18f);
-            g.item(stack, 1, 1);
-            g.itemDecorations(font, stack, 1, 1);
+            g.renderItem(stack, 1, 1);
+            g.renderItemDecorations(font, stack, 1, 1);
             g.pose().popMatrix();
             if (!q.isEmpty() && !hit) g.fill(cx, cy, cx + cell - 1, cy + cell - 1, 0xB0100E13);
-            if (hit) g.outline(cx, cy, cell - 1, cell - 1, Ui.GOLD);
+            if (hit) g.renderOutline(cx, cy, cell - 1, cell - 1, Ui.GOLD);
             if (frame.hover(cx, cy, cell, cell)) g.setTooltipForNextFrame(font, stack, frame.mouseX, frame.mouseY);
         }
     }
@@ -218,7 +218,7 @@ public final class VaultScreen extends Screen {
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean doubled) {
         if (super.mouseClicked(event, doubled)) return true;
-        return event.isLeftMouse() && frame.press(event.x(), event.y());
+        return event.button() == 0 && frame.press(event.x(), event.y());
     }
 
     @Override

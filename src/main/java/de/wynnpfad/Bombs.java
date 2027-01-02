@@ -1,7 +1,7 @@
 package de.wynnpfad;
 
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -154,7 +154,7 @@ public final class Bombs {
     }
 
     /** Bomben- und Annihilation-Uhr, nur solange etwas läuft. */
-    static void hud(GuiGraphicsExtractor g, Font font, int screenW, int screenH) {
+    static void hud(GuiGraphics g, Font font, int screenW, int screenH) {
         if (Game.playing() && !(com.wynntils.utils.mc.McUtils.screen() instanceof HudScreen)) {
             draw(g, font, screenW, screenH, false);
             Anni.bar(g, font, screenW, screenH, false);
@@ -162,7 +162,7 @@ public final class Bombs {
     }
 
     /** Zeichnet die Uhr (oder ein Beispiel) an ihrem Platz; gibt {x, y, Breite, Höhe} zurück. */
-    static int[] draw(GuiGraphicsExtractor g, Font font, int screenW, int screenH, boolean sample) {
+    static int[] draw(GuiGraphics g, Font font, int screenW, int screenH, boolean sample) {
         List<Row> rows = sample ? List.of(new Row("tnt", "Combat XP · 12 min", Ui.BAR)) : rows();
         if (rows.isEmpty()) return null;
         int w = 0;
@@ -176,7 +176,7 @@ public final class Bombs {
             int x = right ? at[0] + w - rw : at[0];
             g.fill(x, y - 2, x + rw, y + 10, 0x90000000);
             Ui.bigItem(g, Ui.icon(r.icon()), x + 2, y - 1, 0.625f);
-            g.text(font, r.text(), x + 15, y, r.color(), true);
+            g.drawString(font, r.text(), x + 15, y, r.color(), true);
             y += 13;
         }
         return new int[]{at[0], at[1], w, h};

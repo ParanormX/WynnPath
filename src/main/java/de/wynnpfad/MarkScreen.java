@@ -1,7 +1,7 @@
 package de.wynnpfad;
 
 import com.wynntils.utils.mc.McUtils;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.MouseButtonEvent;
@@ -79,12 +79,12 @@ public final class MarkScreen extends Screen {
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor g) {
+    public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
         // eigener Hintergrund in extractRenderState
     }
 
     /** Knopf, der erst beim zweiten Klick innerhalb von vier Sekunden wirkt. */
-    private int sure(GuiGraphicsExtractor g, String label, Object what, int x, int y, Runnable action) {
+    private int sure(GuiGraphics g, String label, Object what, int x, int y, Runnable action) {
         boolean ready = what.equals(armed) && System.currentTimeMillis() - armedAt < 4000;
         return Ui.button(g, font, frame, ready ? Lang.t("Really?", "Wirklich?") : label, x, y, ready, () -> {
             if (ready) {
@@ -99,8 +99,8 @@ public final class MarkScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor g) {
-        frame.start(g.mouseX(), g.mouseY());
+    public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+        frame.start(mouseX, mouseY);
         g.fillGradient(0, 0, width, height, 0xF00D0C11, 0xF018151D);
         Ui.panel(g, 0, 0, width, 27);
         String title = Lang.t("Waypoint packs", "Wegpunkt-Pakete");
@@ -120,11 +120,11 @@ public final class MarkScreen extends Screen {
         } else {
             drawPack(g, x, w, bottom);
         }
-        super.extractRenderState(g);
+        super.render(g, mouseX, mouseY, partialTick);
         frame.drawTooltip(g, font);
     }
 
-    private void drawPacks(GuiGraphicsExtractor g, int x, int y, int w, int bottom) {
+    private void drawPacks(GuiGraphics g, int x, int y, int w, int bottom) {
         int by = bottom - 18;
         int bx = x + Ui.button(g, font, frame, "+ " + Lang.t("New", "Neu"), x, by, false, () -> open(Marks.create(
                 Marks.freeName(Store.state.packs.stream().map(p -> p.name).toList(), Lang.t("My pack", "Mein Paket"))))) + 3;
@@ -171,7 +171,7 @@ public final class MarkScreen extends Screen {
         say(Lang.t("Added: ", "Hinzugefügt: ") + in.name + " (" + in.points.size() + ")");
     }
 
-    private void drawPack(GuiGraphicsExtractor g, int x, int w, int bottom) {
+    private void drawPack(GuiGraphics g, int x, int w, int bottom) {
         int bx = x + Math.max(80, Math.min(170, width - x - 150)) + 8;
         if (chosen != null) {
             bx += Ui.button(g, font, frame, Lang.t("Done", "Fertig"), bx, TOP + 3, true, () -> choose(null)) + 3;
@@ -236,7 +236,7 @@ public final class MarkScreen extends Screen {
         return p;
     }
 
-    private int drawGroup(GuiGraphicsExtractor g, Marks.Group group, int x, int y, int w) {
+    private int drawGroup(GuiGraphics g, Marks.Group group, int x, int y, int w) {
         Ui.row(g, x - 2, y, w + 4, 17, 0xFF000000 | group.color, group == chosen, frame.hover(x - 2, y, w + 4, 17));
         frame.click(x - 2, y, w + 4, 17, () -> choose(group == chosen ? null : group));
         int bx = x + w - 20;
@@ -252,7 +252,7 @@ public final class MarkScreen extends Screen {
         });
         bx -= 18;
         g.fill(bx, y + 3, bx + 12, y + 14, 0xFF000000 | group.color);
-        g.outline(bx, y + 3, 12, 11, 0xFFFFFFFF);
+        g.renderOutline(bx, y + 3, 12, 11, 0xFFFFFFFF);
         frame.click(bx, y + 3, 12, 11, () -> {
             int i = 0;
             while (i < Marks.COLORS.length && Marks.COLORS[i] != group.color) i++;
@@ -264,7 +264,7 @@ public final class MarkScreen extends Screen {
         return y + 19;
     }
 
-    private int drawPoint(GuiGraphicsExtractor g, Marks.Point p, int x, int y, int w) {
+    private int drawPoint(GuiGraphics g, Marks.Point p, int x, int y, int w) {
         boolean open = p == chosen;
         int h = open ? 52 : 15;
         int color = 0xFF000000 | Marks.color(pack, p);
@@ -309,7 +309,7 @@ public final class MarkScreen extends Screen {
         return s;
     }
 
-    private int flag(GuiGraphicsExtractor g, String label, boolean on, int x, int y, Runnable flip) {
+    private int flag(GuiGraphics g, String label, boolean on, int x, int y, Runnable flip) {
         return Ui.button(g, font, frame, label, x, y, on, () -> {
             flip.run();
             Store.changed();
@@ -320,7 +320,7 @@ public final class MarkScreen extends Screen {
     public boolean mouseClicked(MouseButtonEvent event, boolean doubled) {
         if (super.mouseClicked(event, doubled)) return true;
         setFocused(null);
-        return event.isLeftMouse() && frame.press(event.x(), event.y());
+        return event.button() == 0 && frame.press(event.x(), event.y());
     }
 
     @Override

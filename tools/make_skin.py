@@ -679,8 +679,11 @@ ITEMS = {
 def main():
     windows()
     parts()
+    icons = {k for k in MADE if '_ICON' in k}
+    before_symbols = set(MADE)
     symbols()
     badges()
+    icons |= set(MADE) - before_symbols
     bars()
     double = set(MADE) & set(ITEMS)
     assert not double, double
@@ -695,9 +698,9 @@ def main():
     for name, sheet in MADE.items():
         sheet.im.save(os.path.join(OUT, name.lower() + '.png'), optimize=True)
     with open(os.path.join(ASSETS, 'skin.json'), 'w', encoding='utf8', newline='\n') as f:
-        json.dump({'own': sorted(MADE), 'items': dict(sorted(ITEMS.items()))}, f, indent=0)
+        json.dump({'own': sorted(MADE), 'icons': sorted(icons), 'items': dict(sorted(ITEMS.items()))}, f, indent=0)
         f.write('\n')
-    print(len(MADE), 'eigene Bilder,', len(ITEMS), 'Item-Bilder')
+    print(len(MADE), 'eigene Bilder (', len(icons), 'Symbole),', len(ITEMS), 'Item-Bilder')
     if len(sys.argv) > 1:
         preview(sys.argv[1])
 

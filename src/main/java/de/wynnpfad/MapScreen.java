@@ -5,8 +5,8 @@ import com.wynntils.core.components.Services;
 import com.wynntils.services.map.MapTexture;
 import com.wynntils.utils.mc.McUtils;
 import com.wynntils.utils.type.BoundingBox;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.gui.GuiPipeline;
+import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.KeyEvent;
 import net.minecraft.client.input.MouseButtonEvent;
@@ -199,13 +199,13 @@ public final class MapScreen extends Screen {
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor g) {
+    public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
         // eigener Hintergrund in extractRenderState
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor g) {
-        frame.start(g.mouseX(), g.mouseY());
+    public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+        frame.start(mouseX, mouseY);
         g.fillGradient(0, 0, width, height, 0xF00D0C11, 0xF018151D);
         int l = mapLeft();
         int t = mapTop();
@@ -259,7 +259,7 @@ public final class MapScreen extends Screen {
     }
 
     /** Geländebild aus dem Kartendienst, pro Teilbild einmal mit passender Skalierung. */
-    private boolean drawTiles(GuiGraphicsExtractor g, int l, int t, int r, int b) {
+    private boolean drawTiles(GuiGraphics g, int l, int t, int r, int b) {
         List<MapTexture> parts;
         try {
             parts = Services.Map.getMapsForBoundingBox(new BoundingBox((float) worldX(l), (float) worldZ(t),
@@ -279,7 +279,7 @@ public final class MapScreen extends Screen {
             g.pose().pushMatrix();
             g.pose().translate(sx, sz);
             g.pose().scale(scaleX, scaleZ);
-            g.blit(GuiPipeline.TEXTURED, part.identifier(), 0, 0, 0f, 0f, texW, texH, texW, texH);
+            g.blit(RenderPipelines.GUI_TEXTURED, part.identifier(), 0, 0, 0f, 0f, texW, texH, texW, texH);
             g.pose().popMatrix();
         }
         // leicht abdunkeln, damit Symbole und Namen lesbar bleiben
@@ -305,7 +305,7 @@ public final class MapScreen extends Screen {
     private int[] jump;
 
     /** Rand des Annihilation-Gebiets: vor und während des Ereignisses und wenn man danach sucht. */
-    private void drawEvent(GuiGraphicsExtractor g, int l, int t, int r, int b) {
+    private void drawEvent(GuiGraphics g, int l, int t, int r, int b) {
         if (jump == null && Anni.at(System.currentTimeMillis()) == 0) return;
         float radius = Anni.RADIUS * zoom;
         int cx = px(Anni.CENTER[0]);
@@ -327,7 +327,7 @@ public final class MapScreen extends Screen {
     private final GuildLayer guilds = new GuildLayer();
 
     /** Gruppe, Freunde und Gilde, wie in Wynntils eingestellt. */
-    private void drawFriends(GuiGraphicsExtractor g, int l, int t, int r, int b) {
+    private void drawFriends(GuiGraphics g, int l, int t, int r, int b) {
         for (var user : MiniMap.friends()) {
             int x = px(Math.round(user.getX()));
             int y = pz(Math.round(user.getZ()));
@@ -340,7 +340,7 @@ public final class MapScreen extends Screen {
         }
     }
 
-    private void drawTerritories(GuiGraphicsExtractor g, int l, int t, int r, int b) {
+    private void drawTerritories(GuiGraphics g, int l, int t, int r, int b) {
         for (Territory terr : data().territories) {
             int ix1 = px(terr.x1);
             int iz1 = pz(terr.z1);
@@ -355,7 +355,7 @@ public final class MapScreen extends Screen {
             if (on("cities") && cityNames().contains(terr.n)) continue;
             int w = font.width(terr.n);
             if (ix2 - ix1 > w + 6 && iz2 - iz1 > 14) {
-                g.text(font, terr.n, (ix1 + ix2 - w) / 2, (iz1 + iz2) / 2 - 4, 0xD0FFF3C8, true);
+                g.drawString(font, terr.n, (ix1 + ix2 - w) / 2, (iz1 + iz2) / 2 - 4, 0xD0FFF3C8, true);
             }
         }
     }
@@ -722,7 +722,7 @@ public final class MapScreen extends Screen {
      * Symbol eines Ortes: ein freies Item mit Kontur, ohne Kasten. Unter dem Mauszeiger wird es größer (hover).
      * bar = Farbe des Strichs darunter (Level eines Farm-Orts) oder 0.
      */
-    static void symbol(GuiGraphicsExtractor g, MapIcons.Icon icon, int x, int y, int size, int bar, boolean hover) {
+    static void symbol(GuiGraphics g, MapIcons.Icon icon, int x, int y, int size, int bar, boolean hover) {
         float scale = size >= BIG ? 1f : small();
         if (hover) scale *= 1.25f;
         float edge = 16 * scale;
@@ -733,7 +733,7 @@ public final class MapScreen extends Screen {
     }
 
     /** Kleiner runder Punkt mit dunklem Rand. */
-    static void dot(GuiGraphicsExtractor g, int x, int y, int size, int color) {
+    static void dot(GuiGraphics g, int x, int y, int size, int color) {
         g.fill(x, y - 1, x + size, y + size + 1, 0xFF000000);
         g.fill(x - 1, y, x + size + 1, y + size, 0xFF000000);
         g.fill(x + 1, y, x + size - 1, y + size, color);
@@ -747,7 +747,7 @@ public final class MapScreen extends Screen {
         return dots == gui ? 0.75f : (float) dots / gui;
     }
 
-    private void drawMarkers(GuiGraphicsExtractor g, int l, int t, int r, int b) {
+    private void drawMarkers(GuiGraphics g, int l, int t, int r, int b) {
         Pin over = null;
         // Erst die Punkte, dann die Kacheln; rückwärts, damit wichtige Arten oben liegen
         for (int pass = 0; pass < 2; pass++) {
@@ -770,8 +770,8 @@ public final class MapScreen extends Screen {
                         int w = font.width(n);
                         int nx = size >= BIG ? x + size - w : x + size - 2;
                         int ny = size >= BIG ? y + size - 6 : y + size - 4;
-                        for (int[] d : new int[][]{{-1, 0}, {1, 0}, {0, -1}, {0, 1}}) g.text(font, n, nx + d[0], ny + d[1], 0xFF000000, false);
-                        g.text(font, n, nx, ny, 0xFFFFE27A, false);
+                        for (int[] d : new int[][]{{-1, 0}, {1, 0}, {0, -1}, {0, 1}}) g.drawString(font, n, nx + d[0], ny + d[1], 0xFF000000, false);
+                        g.drawString(font, n, nx, ny, 0xFFFFE27A, false);
                     }
                 }
                 if (x + size / 2 < l || x + size / 2 >= r) continue;
@@ -848,7 +848,7 @@ public final class MapScreen extends Screen {
     }
 
     /** Städtenamen über den Symbolen, auf dunklem Grund; bei wenig Platz gewinnen die größeren Städte. */
-    private void drawCityNames(GuiGraphicsExtractor g, int l, int t, int r, int b) {
+    private void drawCityNames(GuiGraphics g, int l, int t, int r, int b) {
         List<int[]> taken = new ArrayList<>();
         for (City c : bySize()) {
             int w = font.width(c.n);
@@ -863,8 +863,8 @@ public final class MapScreen extends Screen {
             taken.add(new int[]{x, w, y});
             if (x + w < l || x > r || y + 12 < t || y > b) continue;
             g.fill(x - 4, y - 3, x + w + 4, y + 10, 0xC8000000);
-            g.outline(x - 4, y - 3, w + 8, 13, 0xFFE8B830);
-            g.text(font, c.n, x, y, 0xFFFFE27A, true);
+            g.renderOutline(x - 4, y - 3, w + 8, 13, 0xFFE8B830);
+            g.drawString(font, c.n, x, y, 0xFFFFE27A, true);
         }
     }
 
@@ -885,7 +885,7 @@ public final class MapScreen extends Screen {
     }
 
     /** Ein Ziel mit pulsierendem Ring: Quest mit ihrem Symbol, Wegpunkt mit Wegstern; außerhalb des Bildes am Rand. */
-    private void drawTarget(GuiGraphicsExtractor g, Goal s, int l, int t, int r, int b) {
+    private void drawTarget(GuiGraphics g, Goal s, int l, int t, int r, int b) {
         int size = Waypoint.SIZE * 2;
         int tx = Math.round(screenX(s.x()));
         int tz = Math.round(screenZ(s.z()));
@@ -896,9 +896,9 @@ public final class MapScreen extends Screen {
         double beat = System.currentTimeMillis() % 1200 / 1200.0;
         int ring = half - 4 + (int) (beat * 10);
         int fade = (int) (230 * (1 - beat)) << 24;
-        for (int i = 0; i < 2; i++) g.outline(x - ring - i, y - ring - i, 2 * (ring + i), 2 * (ring + i), fade | 0xFFE27A);
+        for (int i = 0; i < 2; i++) g.renderOutline(x - ring - i, y - ring - i, 2 * (ring + i), 2 * (ring + i), fade | 0xFFE27A);
         g.fill(x - half + 1, y - half + 1, x + half - 1, y + half - 1, 0xB0000000);
-        g.outline(x - half + 1, y - half + 1, 2 * half - 2, 2 * half - 2, 0xFFFFE27A);
+        g.renderOutline(x - half + 1, y - half + 1, 2 * half - 2, 2 * half - 2, 0xFFFFE27A);
         if (s.quest()) MapIcons.draw(g, s.icon().image(), x - 16, y - 16, 2f);
         else Ui.sprite(g, Waypoint.TEXTURE, x - Waypoint.SIZE, y - Waypoint.SIZE, Waypoint.SIZE, 2f);
         String label = s.name() + (outside ? distance(s.x(), s.z()) : "");
@@ -954,7 +954,7 @@ public final class MapScreen extends Screen {
 
     private static final java.util.Map<City, java.util.Map<String, List<Marker>>> SORTED = new java.util.HashMap<>();
 
-    private void drawCities(GuiGraphicsExtractor g, int t, int b) {
+    private void drawCities(GuiGraphics g, int t, int b) {
         int x = 6;
         Ui.panel(g, 2, t - 4, MENU + 2, b - t + 8);
         Ui.text(g, font, Lang.t("Cities", "Städte") + " (" + data().cities.size() + ")", x + 2, t + 2, Ui.GOLD);
@@ -1005,7 +1005,7 @@ public final class MapScreen extends Screen {
     }
 
     /** Eine Zeile der Städteliste: Symbol, Name, Entfernung; Klick setzt den Wegpunkt. */
-    private void drawPlace(GuiGraphicsExtractor g, Marker m, int x, int y, int w) {
+    private void drawPlace(GuiGraphics g, Marker m, int x, int y, int w) {
         Point p = point(m);
         boolean marked = Spots.isMarked(spotOf(p));
         boolean hover = frame.hover(x, y, w, 14);
@@ -1027,7 +1027,7 @@ public final class MapScreen extends Screen {
     }
 
     /** Kleiner Pfeil: nach rechts zu, nach unten offen. */
-    private static void arrow(GuiGraphicsExtractor g, int x, int y, boolean down) {
+    private static void arrow(GuiGraphics g, int x, int y, boolean down) {
         for (int i = 0; i < 4; i++) {
             if (down) g.fill(x + i, y + 1 + i, x + 7 - i, y + 2 + i, 0xFFFFE27A);
             else g.fill(x + 1 + i, y + i, x + 2 + i, y + 7 - i, 0xFFFFE27A);
@@ -1056,14 +1056,14 @@ public final class MapScreen extends Screen {
         return LEVEL_COLORS[Math.min(LEVEL_COLORS.length - 1, Math.max(0, (level - 1) / 20))];
     }
 
-    private void drawPlayer(GuiGraphicsExtractor g) {
+    private void drawPlayer(GuiGraphics g) {
         if (McUtils.player() == null) return;
         MiniMap.me(g, screenX(McUtils.player().getX()), screenZ(McUtils.player().getZ()),
                 (float) Math.toRadians(McUtils.player().getYRot() + 180));
     }
 
     /** Kopfleiste: Titel, Filter als Item-Plätze, Knöpfe. */
-    private void drawHeader(GuiGraphicsExtractor g) {
+    private void drawHeader(GuiGraphics g) {
         Ui.panel(g, 0, 0, width, HEAD);
         // Drei Striche: Städteliste auf und zu
         boolean menu = Store.state.mapMenu;
@@ -1117,7 +1117,7 @@ public final class MapScreen extends Screen {
         }
     }
 
-    private void drawZoom(GuiGraphicsExtractor g, int r, int b) {
+    private void drawZoom(GuiGraphics g, int r, int b) {
         // Unten rechts, damit oben alle Filter Platz haben
         int right = r - 28;
         String me = Lang.t("Me", "Ich");
@@ -1163,10 +1163,10 @@ public final class MapScreen extends Screen {
 
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean doubleClick) {
-        if (event.isLeftMouse() && frame.press(event.x(), event.y())) return true;
+        if (event.button() == 0 && frame.press(event.x(), event.y())) return true;
         boolean inMap = event.x() >= mapLeft() && event.x() < mapRight() && event.y() >= mapTop()
                 && event.y() < mapBottom();
-        if (inMap && event.isLeftMouse()) {
+        if (inMap && event.button() == 0) {
             dragging = true;
             moved = false;
             dragStartX = event.x();

@@ -5,7 +5,7 @@ import com.wynntils.utils.colors.CustomColor;
 import com.wynntils.utils.render.RenderUtils;
 import com.wynntils.utils.render.Texture;
 import de.wynnpfad.Skin;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
@@ -15,9 +15,9 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 public abstract class ItemBackMixin {
     @Redirect(method = {"onRenderSlot", "onRenderHotbarSlot"}, require = 0,
             at = @At(value = "INVOKE", target = "Lcom/wynntils/utils/render/RenderUtils;drawSprite("
-                    + "Lnet/minecraft/client/gui/GuiGraphicsExtractor;Lcom/wynntils/utils/render/Texture;"
+                    + "Lnet/minecraft/client/gui/GuiGraphics;Lcom/wynntils/utils/render/Texture;"
                     + "Lcom/wynntils/utils/colors/CustomColor;FF)V"))
-    private void wynnpfad$back(GuiGraphicsExtractor g, Texture texture, CustomColor color, float x, float y) {
+    private void wynnpfad$back(GuiGraphics g, Texture texture, CustomColor color, float x, float y) {
         boolean held = texture == Texture.HOTBAR_SELECTED_HIGHLIGHT;
         if (!Skin.back(g, color.asInt(), held, Math.round(x) + 8, Math.round(y) + 8)) {
             RenderUtils.drawSprite(g, texture, color, x, y);

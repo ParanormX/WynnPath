@@ -1,8 +1,8 @@
 package de.wynnpfad;
 
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.gui.GuiPipeline;
+import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
@@ -142,7 +142,7 @@ public final class Ui {
             tooltip = out;
         }
 
-        public void drawTooltip(GuiGraphicsExtractor g, Font font) {
+        public void drawTooltip(GuiGraphics g, Font font) {
             if (tooltip != null) g.setTooltipForNextFrame(font, tooltip, mouseX, mouseY);
         }
     }
@@ -155,7 +155,7 @@ public final class Ui {
     }
 
     /** Karte im Block-Stil: schwarzer Umriss, Steinfläche, Kanten wie ein Minecraft-Fenster. */
-    public static void panel(GuiGraphicsExtractor g, int x, int y, int w, int h) {
+    public static void panel(GuiGraphics g, int x, int y, int w, int h) {
         g.fill(x - 1, y - 1, x + w + 1, y + h + 1, 0xFF000000);
         g.fill(x, y, x + w, y + h, STONE);
         g.fill(x, y, x + w, y + 2, STONE_LIGHT);
@@ -165,13 +165,13 @@ public final class Ui {
     }
 
     /** Eingelassener Item-Platz (wie im Inventar); frame = Randfarbe oder 0 für den normalen Rand. */
-    public static void slot(GuiGraphicsExtractor g, int x, int y, int size, int frame) {
+    public static void slot(GuiGraphics g, int x, int y, int size, int frame) {
         g.fill(x, y, x + size, y + size, SLOT);
         g.fill(x, y, x + size, y + 1, 0xFF0B090D);
         g.fill(x, y, x + 1, y + size, 0xFF0B090D);
         g.fill(x, y + size - 1, x + size, y + size, STONE_LIGHT);
         g.fill(x + size - 1, y, x + size, y + size, STONE_LIGHT);
-        if (frame != 0) g.outline(x, y, size, size, frame);
+        if (frame != 0) g.renderOutline(x, y, size, size, frame);
     }
 
     public static int alpha(int color, int alpha) {
@@ -179,31 +179,31 @@ public final class Ui {
     }
 
     /** Eingeritzte Linie: dunkel, darunter hell. */
-    public static void divider(GuiGraphicsExtractor g, int x, int y, int w) {
+    public static void divider(GuiGraphics g, int x, int y, int w) {
         g.fill(x, y + 2, x + w, y + 3, STONE_DARK);
         g.fill(x, y + 3, x + w, y + 4, alpha(STONE_LIGHT, 0xA0));
     }
 
     /** Listenzeile als eingelassene Leiste; gewählt grün umrandet, beim Zeigen heller. */
-    public static void row(GuiGraphicsExtractor g, int x, int y, int w, int h, int accent, boolean active,
+    public static void row(GuiGraphics g, int x, int y, int w, int h, int accent, boolean active,
                            boolean hover) {
         g.fill(x, y, x + w, y + h, active ? ON_FACE : hover ? 0xFF2A2531 : 0xFF1D1A21);
         g.fill(x, y, x + w, y + 1, 0xFF0B090D);
         g.fill(x, y + h - 1, x + w, y + h, alpha(STONE_LIGHT, 0xC0));
-        if (active) g.outline(x, y, w, h, ON_EDGE);
+        if (active) g.renderOutline(x, y, w, h, ON_EDGE);
         g.fill(x, y, x + 2, y + h, active ? ON_EDGE : accent);
     }
 
     /** Ein Bild aus textures/gui der Mod, in Originalgröße mal scale. */
-    public static void sprite(GuiGraphicsExtractor g, Identifier id, int x, int y, int size, float scale) {
+    public static void sprite(GuiGraphics g, Identifier id, int x, int y, int size, float scale) {
         if (scale == 1f) {
-            g.blit(GuiPipeline.TEXTURED, id, x, y, 0f, 0f, size, size, size, size);
+            g.blit(RenderPipelines.GUI_TEXTURED, id, x, y, 0f, 0f, size, size, size, size);
             return;
         }
         g.pose().pushMatrix();
         g.pose().translate(x, y);
         g.pose().scale(scale, scale);
-        g.blit(GuiPipeline.TEXTURED, id, 0, 0, 0f, 0f, size, size, size, size);
+        g.blit(RenderPipelines.GUI_TEXTURED, id, 0, 0, 0f, 0f, size, size, size, size);
         g.pose().popMatrix();
     }
 
@@ -214,7 +214,7 @@ public final class Ui {
     }
 
     /** Wertung 1 bis max als gefüllte und leere Rauten (Schwierigkeit, Schaden ...). */
-    public static int pips(GuiGraphicsExtractor g, int x, int y, int value, int max, int color) {
+    public static int pips(GuiGraphics g, int x, int y, int value, int max, int color) {
         for (int i = 0; i < max; i++) {
             int c = i < value ? color : 0x40FFFFFF;
             int cx = x + i * 7 + 2;
@@ -226,28 +226,28 @@ public final class Ui {
     }
 
     /** Text in doppelter Größe. */
-    public static void big(GuiGraphicsExtractor g, Font font, String text, int x, int y, float scale, int color) {
+    public static void big(GuiGraphics g, Font font, String text, int x, int y, float scale, int color) {
         g.pose().pushMatrix();
         g.pose().translate(x, y);
         g.pose().scale(scale, scale);
-        g.text(font, text, 0, 0, color, true);
+        g.drawString(font, text, 0, 0, color, true);
         g.pose().popMatrix();
     }
 
-    public static void bigItem(GuiGraphicsExtractor g, ItemStack stack, int x, int y, float scale) {
+    public static void bigItem(GuiGraphics g, ItemStack stack, int x, int y, float scale) {
         g.pose().pushMatrix();
         g.pose().translate(x, y);
         g.pose().scale(scale, scale);
-        g.item(stack, 0, 0);
+        g.renderItem(stack, 0, 0);
         g.pose().popMatrix();
     }
 
     /** Der Knopf mit dem WynnPath-Zeichen. */
-    public static void iconButton(GuiGraphicsExtractor g, Frame frame, int x, int y, Runnable action) {
+    public static void iconButton(GuiGraphics g, Frame frame, int x, int y, Runnable action) {
         boolean hover = frame.hover(x, y, ICON_SIZE, ICON_SIZE);
-        g.blit(GuiPipeline.TEXTURED, hover ? BUTTON_HOVER : BUTTON, x, y, 0f, 0f,
+        g.blit(RenderPipelines.GUI_TEXTURED, hover ? BUTTON_HOVER : BUTTON, x, y, 0f, 0f,
                 ICON_SIZE, ICON_SIZE, ICON_SIZE, ICON_SIZE);
-        g.outline(x - 1, y - 1, ICON_SIZE + 2, ICON_SIZE + 2, GOLD);
+        g.renderOutline(x - 1, y - 1, ICON_SIZE + 2, ICON_SIZE + 2, GOLD);
         frame.click(x, y, ICON_SIZE, ICON_SIZE, action);
     }
 
@@ -256,8 +256,8 @@ public final class Ui {
         return font.plainSubstrByWidth(text, Math.max(0, width - font.width(".."))) + "..";
     }
 
-    public static void text(GuiGraphicsExtractor g, Font font, String text, int x, int y, int color) {
-        g.text(font, text, x, y, color, true);
+    public static void text(GuiGraphics g, Font font, String text, int x, int y, int color) {
+        g.drawString(font, text, x, y, color, true);
     }
 
     /** Umbrochene Zeilen, zwischengespeichert: font.split je Bild war eine der teuersten Stellen im Hub. */
@@ -280,16 +280,16 @@ public final class Ui {
     }
 
     /** Umbrochener Text; gibt das neue y zurück. */
-    public static int paragraph(GuiGraphicsExtractor g, Font font, String text, int x, int y, int w, int color) {
+    public static int paragraph(GuiGraphics g, Font font, String text, int x, int y, int w, int color) {
         for (FormattedCharSequence line : split(font, text, w)) {
-            g.text(font, line, x, y, color, true);
+            g.drawString(font, line, x, y, color, true);
             y += 10;
         }
         return y;
     }
 
     /** Knopf; gibt die Breite zurück, damit man Knöpfe aneinanderreihen kann. */
-    public static int button(GuiGraphicsExtractor g, Font font, Frame frame, String label, int x, int y,
+    public static int button(GuiGraphics g, Font font, Frame frame, String label, int x, int y,
                              boolean active, Runnable action) {
         int w = font.width(label) + 14;
         boolean hover = frame.hover(x, y, w, 15);
@@ -301,8 +301,8 @@ public final class Ui {
         g.fill(x, y, x + w, y + 15, face);
         g.fill(x, y, x + w, y + 1, top);
         g.fill(x, y + 13, x + w, y + 15, bottom);
-        if (hover && !active) g.outline(x - 1, y - 1, w + 2, 17, 0xFFE6E0F0);
-        g.text(font, label, x + 7, y + 3, 0xFFFFFFFF, true);
+        if (hover && !active) g.renderOutline(x - 1, y - 1, w + 2, 17, 0xFFE6E0F0);
+        g.drawString(font, label, x + 7, y + 3, 0xFFFFFFFF, true);
         frame.click(x, y, w, 15, action);
         return w;
     }

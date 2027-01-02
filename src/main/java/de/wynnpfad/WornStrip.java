@@ -3,7 +3,7 @@ package de.wynnpfad;
 import com.wynntils.core.components.Models;
 import com.wynntils.models.containers.containers.CharacterInfoContainer;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.world.item.ItemStack;
 
 import java.util.List;
@@ -15,7 +15,7 @@ final class WornStrip {
 
     private WornStrip() {}
 
-    static void draw(GuiGraphicsExtractor g, Font font, int left, int top, int mouseX, int mouseY) {
+    static void draw(GuiGraphics g, Font font, int left, int top, int mouseX, int mouseY) {
         if (!Store.state.wornStrip || !Game.playing()
                 || !(Models.Container.getCurrentContainer() instanceof CharacterInfoContainer)) return;
         if (System.currentTimeMillis() - readAt > 1000) {
@@ -29,7 +29,7 @@ final class WornStrip {
             ItemStack stack = worn.get(i);
             int y = top + 3 + i * 19;
             Ui.slot(g, x + 3, y, 18, 0);
-            g.item(stack, x + 4, y + 1);
+            g.renderItem(stack, x + 4, y + 1);
             if (mouseX >= x + 3 && mouseX < x + 21 && mouseY >= y && mouseY < y + 18) {
                 g.setTooltipForNextFrame(font, stack, mouseX, mouseY);
             }

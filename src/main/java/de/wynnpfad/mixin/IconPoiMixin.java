@@ -4,7 +4,7 @@ import com.wynntils.services.map.pois.IconPoi;
 import com.wynntils.utils.colors.CustomColor;
 import com.wynntils.utils.render.Texture;
 import de.wynnpfad.Waypoint;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
@@ -26,9 +26,9 @@ public abstract class IconPoiMixin {
 
     @Redirect(method = "renderAt", require = 0,
             at = @At(value = "INVOKE", target = "Lcom/wynntils/utils/render/RenderUtils;drawScalingTexturedRect("
-                    + "Lnet/minecraft/client/gui/GuiGraphicsExtractor;Lcom/wynntils/utils/render/Texture;"
+                    + "Lnet/minecraft/client/gui/GuiGraphics;Lcom/wynntils/utils/render/Texture;"
                     + "Lcom/wynntils/utils/colors/CustomColor;FFFF)V"))
-    private void wynnpfad$draw(GuiGraphicsExtractor g, Texture texture, CustomColor color, float x, float y,
+    private void wynnpfad$draw(GuiGraphics g, Texture texture, CustomColor color, float x, float y,
                                float width, float height) {
         Waypoint.draw(g, texture, color, x, y, width, height);
     }

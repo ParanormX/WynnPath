@@ -1,7 +1,7 @@
 package de.wynnpfad;
 
 import com.wynntils.utils.mc.McUtils;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.CharacterEvent;
 import net.minecraft.client.input.KeyEvent;
@@ -62,14 +62,14 @@ public final class PuzzleScreen extends Screen {
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor g) {
+    public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
         g.fill(0, 0, width, height, 0xB0000000);
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor g) {
-        super.extractRenderState(g);
-        frame.start(g.mouseX(), g.mouseY());
+    public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+        super.render(g, mouseX, mouseY, partialTick);
+        frame.start(mouseX, mouseY);
         int w = Math.min(340, width - 12);
         int x = (width - w) / 2;
         Ui.panel(g, x, 6, w, height - 12);
@@ -86,7 +86,7 @@ public final class PuzzleScreen extends Screen {
         frame.drawTooltip(g, font);
     }
 
-    private void drawRunes(GuiGraphicsExtractor g, int x, int w) {
+    private void drawRunes(GuiGraphics g, int x, int w) {
         int y = Ui.paragraph(g, font, Lang.t("Put out every rune. A click switches the rune and its four neighbours.",
                 "Lösche alle Runen. Ein Klick schaltet die Rune und ihre vier Nachbarn um."), x, 36, w, Ui.MUTED) + 4;
         int cell = Math.max(12, Math.min(34, (height - y - 44) / Puzzle.SIDE));
@@ -106,7 +106,7 @@ public final class PuzzleScreen extends Screen {
                 g.fill(cx + m - r, cy + m - (cell / 4 - r), cx + m + r + 1, cy + m - (cell / 4 - r) + 1, c);
                 g.fill(cx + m - r, cy + m + (cell / 4 - r), cx + m + r + 1, cy + m + (cell / 4 - r) + 1, c);
             }
-            if (hover) g.outline(cx, cy, cell - 2, cell - 2, 0xFFFFFFFF);
+            if (hover) g.renderOutline(cx, cy, cell - 2, cell - 2, 0xFFFFFFFF);
             if (!won) {
                 frame.click(cx, cy, cell - 2, cell - 2, () -> {
                     Puzzle.press(runes, n);
@@ -131,7 +131,7 @@ public final class PuzzleScreen extends Screen {
         return java.util.Arrays.equals(own, solved);
     }
 
-    private void drawNumbers(GuiGraphicsExtractor g, int x, int w) {
+    private void drawNumbers(GuiGraphics g, int x, int w) {
         int y = 36;
         String[] names = {Lang.t("Easy", "Leicht"), Lang.t("Medium", "Mittel"), Lang.t("Hard", "Schwer")};
         int bx = x;
@@ -235,6 +235,6 @@ public final class PuzzleScreen extends Screen {
 
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean twice) {
-        return event.isLeftMouse() && frame.press(event.x(), event.y()) || super.mouseClicked(event, twice);
+        return event.button() == 0 && frame.press(event.x(), event.y()) || super.mouseClicked(event, twice);
     }
 }

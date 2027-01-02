@@ -3,7 +3,7 @@ package de.wynnpfad;
 import com.wynntils.core.components.Models;
 import com.wynntils.models.territories.TerritoryInfo;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -43,7 +43,7 @@ final class GuildLayer {
         attacks = soon;
     }
 
-    void draw(GuiGraphicsExtractor g, Font font, Ui.Frame frame, IntUnaryOperator px, IntUnaryOperator pz, float zoom,
+    void draw(GuiGraphics g, Font font, Ui.Frame frame, IntUnaryOperator px, IntUnaryOperator pz, float zoom,
               int l, int t, int r, int b) {
         read();
         if (areas.isEmpty()) {
@@ -61,7 +61,7 @@ final class GuildLayer {
             boolean hover = frame.mouseX >= l && frame.mouseX < r && frame.hover(x1, y1, x2 - x1, y2 - y1);
             if (hover) over = a;
             g.fill(x1, y1, x2, y2, (hover ? 0x90 : 0x58) << 24 | a.color);
-            g.outline(x1, y1, x2 - x1, y2 - y1, 0xFF000000 | a.color);
+            g.renderOutline(x1, y1, x2 - x1, y2 - y1, 0xFF000000 | a.color);
         }
         // Handelswege über den Flächen: alle dünn, die des Gebiets unter der Maus hell
         for (Area a : areas.values()) {
@@ -85,8 +85,8 @@ final class GuildLayer {
             if (x2 < l || x1 > r || y2 < t || y1 > b) continue;
             Integer attack = attacks.get(a.info.getName());
             if (attack != null && System.currentTimeMillis() / 400 % 2 == 0) {
-                g.outline(x1 - 1, y1 - 1, x2 - x1 + 2, y2 - y1 + 2, 0xFFFF4040);
-                g.outline(x1, y1, x2 - x1, y2 - y1, 0xFFFF4040);
+                g.renderOutline(x1 - 1, y1 - 1, x2 - x1 + 2, y2 - y1 + 2, 0xFFFF4040);
+                g.renderOutline(x1, y1, x2 - x1, y2 - y1, 0xFFFF4040);
             }
             List<String> lines = new ArrayList<>();
             lines.add((a.info.isHeadquarters() ? "§6★ §f" : "") + a.prefix);
@@ -95,7 +95,7 @@ final class GuildLayer {
             int y = (y1 + y2) / 2 - lines.size() * 5;
             for (String line : lines) {
                 int w = font.width(line);
-                if (w <= x2 - x1 + 8 || attack != null || a.info.isHeadquarters()) g.text(font, line, (x1 + x2 - w) / 2, y, 0xFFFFFFFF, true);
+                if (w <= x2 - x1 + 8 || attack != null || a.info.isHeadquarters()) g.drawString(font, line, (x1 + x2 - w) / 2, y, 0xFFFFFFFF, true);
                 y += 10;
             }
         }
@@ -123,7 +123,7 @@ final class GuildLayer {
     }
 
     /** Gerade Linie, ein Punkt dick. */
-    private static void line(GuiGraphicsExtractor g, int x1, int y1, int x2, int y2, int color, int l, int t, int r, int b) {
+    private static void line(GuiGraphics g, int x1, int y1, int x2, int y2, int color, int l, int t, int r, int b) {
         if (Math.max(x1, x2) < l || Math.min(x1, x2) > r || Math.max(y1, y2) < t || Math.min(y1, y2) > b) return;
         g.pose().pushMatrix();
         g.pose().translate(x1, y1);

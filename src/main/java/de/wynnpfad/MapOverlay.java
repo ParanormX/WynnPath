@@ -2,7 +2,7 @@ package de.wynnpfad;
 
 import com.wynntils.screens.maps.AbstractMapScreen;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 
 import java.lang.reflect.Field;
 import java.util.List;
@@ -38,7 +38,7 @@ public final class MapOverlay {
         return field.getFloat(screen);
     }
 
-    public void draw(GuiGraphicsExtractor g, Font font, AbstractMapScreen screen, int mouseX, int mouseY) {
+    public void draw(GuiGraphics g, Font font, AbstractMapScreen screen, int mouseX, int mouseY) {
         frame.start(mouseX, mouseY);
         float mapX;
         float mapZ;
@@ -139,7 +139,7 @@ public final class MapOverlay {
     private long territoriesAt;
 
     /** Gildenkarte: Schätzwerte zum Gebiet unter der Maus, unten links. */
-    private void drawEstimate(GuiGraphicsExtractor g, Font font, float worldX, float worldZ, int left, int bottom) {
+    private void drawEstimate(GuiGraphics g, Font font, float worldX, float worldZ, int left, int bottom) {
         long now = System.currentTimeMillis();
         if (now - territoriesAt > 5000) {
             territoriesAt = now;
@@ -170,7 +170,7 @@ public final class MapOverlay {
      * Farm-Orte als kleine Item-Plätze mit Levelfarbe am Rand. Zeigen: Name, Level, Grund. Klick: als Ziel
      * (Wynntils-Wegpunkt mit Lichtsäule) setzen oder wieder entfernen. Nur feste Orte, kein Radar.
      */
-    private String drawSpots(GuiGraphicsExtractor g, Font font, float mapX, float mapZ, float centerX, float centerZ,
+    private String drawSpots(GuiGraphics g, Font font, float mapX, float mapZ, float centerX, float centerZ,
                              float zoom, int left, int top, int right, int bottom, int level, int mouseX, int mouseY,
                              String hovered) {
         int size = 12;
@@ -215,7 +215,7 @@ public final class MapOverlay {
     }
 
     /** Füllt ein konvexes Vieleck Zeile für Zeile; meldet, ob die Maus darin liegt. */
-    private static boolean fill(GuiGraphicsExtractor g, float[] xs, float[] ys, int from, int to, int color,
+    private static boolean fill(GuiGraphics g, float[] xs, float[] ys, int from, int to, int color,
                                 int mouseX, int mouseY) {
         boolean inside = false;
         for (int y = from; y < to; y += 2) {

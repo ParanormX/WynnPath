@@ -143,7 +143,7 @@ public final class Anni {
     }
 
     /** Leiste oben: füllt sich über die letzten vier Stunden und blinkt in den letzten zehn Minuten. */
-    static int[] bar(net.minecraft.client.gui.GuiGraphicsExtractor g, net.minecraft.client.gui.Font font, int screenW, int screenH, boolean sample) {
+    static int[] bar(net.minecraft.client.gui.GuiGraphics g, net.minecraft.client.gui.Font font, int screenW, int screenH, boolean sample) {
         if (!Store.state.anniHud || !Store.state.anniBar) return null;
         long now = System.currentTimeMillis();
         long at = sample ? now + 42 * 60_000L : at(now);
@@ -158,7 +158,7 @@ public final class Anni {
         g.fill(xy[0], xy[1] + 10, xy[0] + w, xy[1] + h, 0xD0000000);
         double part = Math.max(0, Math.min(1, 1 - (at - now) / (4 * 3_600_000.0)));
         g.fill(xy[0] + 1, xy[1] + 11, xy[0] + 1 + (int) Math.round((w - 2) * part), xy[1] + h - 1, color);
-        g.text(font, text, xy[0] + (w - font.width(text)) / 2, xy[1], color, true);
+        g.drawString(font, text, xy[0] + (w - font.width(text)) / 2, xy[1], color, true);
         return new int[]{xy[0], xy[1], w, h};
     }
 

@@ -6,7 +6,7 @@ import com.wynntils.models.items.items.game.MaterialItem;
 import com.wynntils.models.items.items.game.PowderItem;
 import com.wynntils.models.profession.type.ProfessionType;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.world.inventory.Slot;
@@ -45,7 +45,7 @@ final class Station {
         return Models.Container.getCurrentContainer() instanceof CraftingStationContainer c ? c.getProfessionType() : null;
     }
 
-    static void draw(GuiGraphicsExtractor g, Font font, net.minecraft.client.gui.screens.Screen screen, int left, int top,
+    static void draw(GuiGraphics g, Font font, net.minecraft.client.gui.screens.Screen screen, int left, int top,
                      int mouseX, int mouseY) {
         if (!Game.playing() || !(Store.state.stationHelp || Store.state.stationLook)
                 || !(screen instanceof AbstractContainerScreen<?> menu)) return;
@@ -198,7 +198,7 @@ final class Station {
     static boolean press(MouseButtonEvent event) {
         if (System.currentTimeMillis() - drawnAt > 250 || event.x() < AREA[0] || event.y() < AREA[1]
                 || event.x() >= AREA[0] + AREA[2] || event.y() >= AREA[1] + AREA[3]) return false;
-        if (event.isLeftMouse()) FRAME.press(event.x(), event.y());
+        if (event.button() == 0) FRAME.press(event.x(), event.y());
         return true;
     }
 }

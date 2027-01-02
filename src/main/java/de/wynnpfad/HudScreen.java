@@ -1,7 +1,7 @@
 package de.wynnpfad;
 
 import com.wynntils.utils.mc.McUtils;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.network.chat.Component;
@@ -25,8 +25,8 @@ public final class HudScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor g) {
-        frame.start(g.mouseX(), g.mouseY());
+    public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+        frame.start(mouseX, mouseY);
         g.fill(0, 0, width, height, 0x60000000);
         Map<String, int[]> now = new LinkedHashMap<>(Hud.drawBlocks(g, font, Hud.collect(true), width, height));
         now.put("bombs", Bombs.draw(g, font, width, height, true));
@@ -35,8 +35,8 @@ public final class HudScreen extends Screen {
         if (anni != null) now.put("anni", anni);
         now.put("notice", Notice.draw(g, font, width, height, true));
         blocks = now;
-        String over = dragging != null ? dragging : at(g.mouseX(), g.mouseY());
-        blocks.forEach((id, b) -> g.outline(b[0] - 4, b[1] - 3, b[2] + 8, b[3] + 4,
+        String over = dragging != null ? dragging : at(mouseX, mouseY);
+        blocks.forEach((id, b) -> g.renderOutline(b[0] - 4, b[1] - 3, b[2] + 8, b[3] + 4,
                 id.equals(over) ? 0xFFFFFFFF : Store.state.hudPos.containsKey(id) ? Ui.GOLD : Ui.ON_EDGE));
         String hint = Lang.t("Drag each block to where you want it. Right-click: back to its old place.",
                 "Zieh jeden Block dorthin, wo du ihn haben willst. Rechtsklick: zurück an den alten Platz.");
@@ -50,7 +50,7 @@ public final class HudScreen extends Screen {
             Store.state.hudPos.clear();
             Store.changed();
         });
-        super.extractRenderState(g);
+        super.render(g, mouseX, mouseY, partialTick);
     }
 
     /** Der oberste Block unter der Maus oder null. */
@@ -65,10 +65,10 @@ public final class HudScreen extends Screen {
 
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean doubleClick) {
-        if (event.isLeftMouse() && frame.press(event.x(), event.y())) return true;
+        if (event.button() == 0 && frame.press(event.x(), event.y())) return true;
         String id = at(event.x(), event.y());
         if (id == null) return super.mouseClicked(event, doubleClick);
-        if (event.isRightMouse()) {
+        if (event.button() == 1) {
             if (Store.state.hudPos.remove(id) != null) Store.changed();
             return true;
         }

@@ -9,7 +9,8 @@ import com.wynntils.overlays.BombBellOverlay;
 import de.wynnpfad.Plates;
 import java.util.Map;
 import java.util.function.Supplier;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.DeltaTracker;
+import net.minecraft.client.gui.GuiGraphics;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Shadow;
@@ -45,7 +46,7 @@ public abstract class BombBellMixin {
     private Map<BombType, Supplier<Boolean>> bombTypeMap;
 
     @Inject(method = "render", at = @At("HEAD"), cancellable = true, require = 0)
-    private void wynnpfad$draw(GuiGraphicsExtractor g, Window window, CallbackInfo info) {
+    private void wynnpfad$draw(GuiGraphics g, DeltaTracker deltaTracker, Window window, CallbackInfo info) {
         if (Plates.bombs(g, (Overlay) (Object) this, fontScale.get(), groupBombs.get(), sortOrder.get(), maxBombs.get(),
                 alwaysShowCurrentWorld.get(), bombTypeMap)) info.cancel();
     }

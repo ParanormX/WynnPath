@@ -10,7 +10,7 @@ import com.wynntils.screens.activities.widgets.ContentBookActionWidget;
 import com.wynntils.screens.activities.widgets.ContentBookWidget;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.AbstractWidget;
 import net.minecraft.client.gui.components.events.GuiEventListener;
 import net.minecraft.client.gui.screens.Screen;
@@ -93,14 +93,12 @@ public final class Journal {
     }
 
     /** Zeichnet das Buch; false = Wynntils zeichnet selbst. */
-    public static boolean draw(GuiGraphicsExtractor g, Screen screen, View view) {
+    public static boolean draw(GuiGraphics g, Screen screen, int mx, int my, View view) {
         if (!Store.state.ownSkin || !ready()) return false;
         Font font = Minecraft.getInstance().font;
         Layout at = Layout.of(screen.width, screen.height);
         int x = at.x;
         int y = at.y;
-        int mx = g.mouseX();
-        int my = g.mouseY();
         Ui.panel(g, x, y, at.w, HEIGHT);
 
         // Kopf: Titel und Weg zum nächsten Level
@@ -114,7 +112,7 @@ public final class Journal {
 
         // Suche und die Knöpfe des Servers (Filter, Sortieren, Fortschritt, Gespräche)
         place(view.search, x + 8 + SEARCH_EDGE, y + 20, 235, 20);
-        view.search.extractRenderState(g);
+        view.search.render(g, mx, my, 0f);
         int bx = x + at.w - 8;
         List<ContentBookActionWidget> actions = new ArrayList<>(view.actions);
         for (int i = actions.size() - 1; i >= 0; i--) {
@@ -123,7 +121,7 @@ public final class Journal {
             place(action, bx + 2, y + 22, 16, 16);
             boolean hover = action.isMouseOver(mx, my);
             Ui.slot(g, bx, y + 20, 20, hover ? 0xFFFFFFFF : 0);
-            action.extractRenderState(g);
+            action.render(g, mx, my, 0f);
             if (hover) {
                 g.setTooltipForNextFrame(font, action.getTooltipLines().stream()
                         .map(net.minecraft.network.chat.Component::getVisualOrderText).toList(), mx, my);
@@ -140,7 +138,7 @@ public final class Journal {
             boolean hover = entry.isMouseOver(mx, my);
             if (hover) pointed = entry;
             entry(g, font, info(entry), ex, ey, at.col, hover);
-            if (view.tutorial) g.outline(ex, ey, at.col, ROW - 2, Ui.RED);
+            if (view.tutorial) g.renderOutline(ex, ey, at.col, ROW - 2, Ui.RED);
             if (!call(() -> matchField.getBoolean(entry), true)) g.fill(ex, ey, ex + at.col, ey + ROW - 2, 0xA0000000);
         }
 
@@ -159,7 +157,7 @@ public final class Journal {
         int sy = y + TOP;
         int sh = ROWS * ROW + 18;
         g.fill(at.side, sy, at.side + at.sideW, sy + sh, 0xFF1D1A21);
-        g.outline(at.side, sy, at.sideW, sh, 0xFF0B090D);
+        g.renderOutline(at.side, sy, at.sideW, sh, 0xFF0B090D);
         ActivityInfo shown = pointed != null ? info(pointed) : view.tracked;
         g.enableScissor(at.side + 1, sy + 1, at.side + at.sideW - 1, sy + sh - 1);
         if (shown == null) {
@@ -184,7 +182,7 @@ public final class Journal {
         widget.setHeight(h);
     }
 
-    private static void arrow(GuiGraphicsExtractor g, Font font, AbstractWidget button, boolean active, String label,
+    private static void arrow(GuiGraphics g, Font font, AbstractWidget button, boolean active, String label,
                               int x, int y, int w, int mx, int my) {
         place(button, x, y, w, 15);
         boolean hover = active && button.isMouseOver(mx, my);
@@ -195,7 +193,7 @@ public final class Journal {
         Ui.text(g, font, label, x + (w - font.width(label)) / 2, y + 3, active ? Ui.TEXT : 0xFF5E5867);
     }
 
-    private static void entry(GuiGraphicsExtractor g, Font font, ActivityInfo info, int x, int y, int w, boolean hover) {
+    private static void entry(GuiGraphics g, Font font, ActivityInfo info, int x, int y, int w, boolean hover) {
         if (info == null) return;
         MapIcons.Icon icon = WorldSigns.icon(info.type());
         boolean tracked = info.trackingState() == ActivityTrackingState.TRACKED;
@@ -216,7 +214,7 @@ public final class Journal {
         return level > 0 ? String.valueOf(level) : "";
     }
 
-    private static void details(GuiGraphicsExtractor g, Font font, ActivityInfo info, ContentBookWidget entry, int x, int y,
+    private static void details(GuiGraphics g, Font font, ActivityInfo info, ContentBookWidget entry, int x, int y,
                                 int w, int bottom) {
         MapIcons.Icon icon = WorldSigns.icon(info.type());
         MapIcons.draw(g, icon.image(), x, y + 1, 1f);
@@ -267,7 +265,7 @@ public final class Journal {
                 for (var line : reward.getValue()) {
                     for (var part : Ui.split(font, clean(line.getStringWithoutFormatting()), w)) {
                         if (cy + 10 > end) break;
-                        g.text(font, part, x, cy, c, true);
+                        g.drawString(font, part, x, cy, c, true);
                         cy += 10;
                     }
                 }
@@ -277,7 +275,7 @@ public final class Journal {
         if (info.description().isPresent()) {
             for (var part : Ui.split(font, clean(info.description().get().getStringWithoutFormatting()), w)) {
                 if (cy + 10 > end) break;
-                g.text(font, part, x, cy, Ui.MUTED, true);
+                g.drawString(font, part, x, cy, Ui.MUTED, true);
                 cy += 10;
             }
         }
@@ -286,7 +284,7 @@ public final class Journal {
         for (int i = 0; i < hints.size(); i++) Ui.text(g, font, Ui.cut(font, hints.get(i), w), x, end + 7 + i * 10, Ui.CYAN);
     }
 
-    private static int need(GuiGraphicsExtractor g, Font font, String text, boolean met, int x, int y, int w) {
+    private static int need(GuiGraphics g, Font font, String text, boolean met, int x, int y, int w) {
         return Ui.paragraph(g, font, (met ? "✔ " : "✘ ") + text, x, y, w, met ? Ui.GREEN : Ui.RED) + 1;
     }
 

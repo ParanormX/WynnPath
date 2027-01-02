@@ -41,7 +41,7 @@ public final class Classic {
         for (Component line : lines) {
             MutableComponent plain = Component.empty();
             StringBuilder all = new StringBuilder();
-            line.visitWithoutResult((style, text) -> {
+            line.visit((style, text) -> {
                 String clean = strip(text);
                 if (!clean.isEmpty()) {
                     Style s = style.getFont() == FontDescription.DEFAULT ? style : style.withFont(FontDescription.DEFAULT);

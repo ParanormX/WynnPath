@@ -6,7 +6,7 @@ import com.wynntils.core.persisted.config.Config;
 import com.wynntils.core.text.StyledText;
 import com.wynntils.utils.colors.CustomColor;
 import de.wynnpfad.Plates;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Shadow;
@@ -25,7 +25,7 @@ public abstract class TextPlateMixin {
     protected abstract CustomColor getRenderColor();
 
     @Inject(method = "renderTemplate", at = @At("HEAD"), cancellable = true, require = 0)
-    private void wynnpfad$draw(GuiGraphicsExtractor g, StyledText[] lines, float scale, CallbackInfo info) {
+    private void wynnpfad$draw(GuiGraphics g, StyledText[] lines, float scale, CallbackInfo info) {
         if (Plates.lines(g, (Overlay) (Object) this, lines, scale, fitText.get(), getRenderColor().asInt())) info.cancel();
     }
 }

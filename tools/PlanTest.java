@@ -507,6 +507,29 @@ public final class PlanTest {
             }
         }
         for (String name : file.items.keySet()) check(known.contains(name), "Unbekannt: " + name);
+        check(!file.icons.isEmpty(), "Icons-Liste leer");
+        for (String name : file.icons) check(file.own.contains(name), "Icon nicht in own: " + name);
+        boolean prevSkin = Store.state.ownSkin;
+        boolean prevIcons = Store.state.ownIcons;
+        try {
+            Store.state.ownSkin = true;
+            Store.state.ownIcons = false;
+            check(Skin.of(com.wynntils.utils.render.Texture.WYNNCRAFT_ICON) == null, "Wynncraft-Icon aus");
+            check(Skin.of(com.wynntils.utils.render.Texture.GEAR_ICONS) == null, "Gear-Icons aus");
+            check(Skin.of(com.wynntils.utils.render.Texture.FAST_TRAVEL) == null, "Karten-Icon aus");
+            check(Skin.of(com.wynntils.utils.render.Texture.BOSS_ALTAR) == null, "Boss-Altar-Icon aus");
+            check(Skin.of(com.wynntils.utils.render.Texture.LEADERBOARD_BADGES) == null, "Abzeichen aus");
+            check(Skin.of(com.wynntils.utils.render.Texture.CONFIG_BOOK_BACKGROUND) != null, "Fenster bleibt an");
+            Store.state.ownSkin = false;
+            Store.state.ownIcons = true;
+            check(Skin.of(com.wynntils.utils.render.Texture.WYNNCRAFT_ICON) != null, "Wynncraft-Icon an");
+            check(Skin.of(com.wynntils.utils.render.Texture.GEAR_ICONS) != null, "Gear-Icons an");
+            check(Skin.of(com.wynntils.utils.render.Texture.FAST_TRAVEL) != null, "Karten-Icon an");
+            check(Skin.of(com.wynntils.utils.render.Texture.CONFIG_BOOK_BACKGROUND) == null, "Fenster aus");
+        } finally {
+            Store.state.ownSkin = prevSkin;
+            Store.state.ownIcons = prevIcons;
+        }
         check(Skin.boxes(0, 100) == 0 && Skin.boxes(1, 100) == 1 && Skin.boxes(50, 100) == 3 && Skin.boxes(99, 100) == 5, "Kästchen");
     }
 }

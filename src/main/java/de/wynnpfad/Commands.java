@@ -3,7 +3,7 @@ package de.wynnpfad;
 import com.mojang.brigadier.arguments.StringArgumentType;
 import com.wynntils.utils.mc.McUtils;
 import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback;
-import net.fabricmc.fabric.api.client.command.v2.ClientCommands;
+import net.fabricmc.fabric.api.client.command.v2.ClientCommandManager;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.nbt.NbtOps;
 import net.minecraft.nbt.Tag;
@@ -36,23 +36,23 @@ public final class Commands {
         SCREENS.put("news", () -> News.screen(null));
         SCREENS.put("waypoints", () -> new MarkScreen(null));
         ClientCommandRegistrationCallback.EVENT.register((dispatcher, context) -> {
-            var root = ClientCommands.literal("wynnpath").executes(c -> open(News::hub));
-            SCREENS.forEach((name, screen) -> root.then(ClientCommands.literal(name).executes(c -> open(screen))));
-            root.then(ClientCommands.literal("player").then(ClientCommands.argument("name", StringArgumentType.word()).executes(c -> {
+            var root = ClientCommandManager.literal("wynnpath").executes(c -> open(News::hub));
+            SCREENS.forEach((name, screen) -> root.then(ClientCommandManager.literal(name).executes(c -> open(screen))));
+            root.then(ClientCommandManager.literal("player").then(ClientCommandManager.argument("name", StringArgumentType.word()).executes(c -> {
                 String name = StringArgumentType.getString(c, "name");
                 next = () -> HubScreen.openRecord(name);
                 return 1;
             })));
-            root.then(ClientCommands.literal("guild").then(ClientCommands.argument("name", StringArgumentType.greedyString()).executes(c -> {
+            root.then(ClientCommandManager.literal("guild").then(ClientCommandManager.argument("name", StringArgumentType.greedyString()).executes(c -> {
                 String name = StringArgumentType.getString(c, "name");
                 next = () -> HubScreen.openGuild(name);
                 return 1;
             })));
-            root.then(ClientCommands.literal("item").executes(c -> {
+            root.then(ClientCommandManager.literal("item").executes(c -> {
                 next = Commands::raw;
                 return 1;
             }));
-            root.then(ClientCommands.literal("help").executes(c -> {
+            root.then(ClientCommandManager.literal("help").executes(c -> {
                 Game.say("/wynnpath [" + String.join(" | ", SCREENS.keySet()) + " | player <name> | guild <name> | item]");
                 return 1;
             }));

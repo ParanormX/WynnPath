@@ -3,7 +3,7 @@ package de.wynnpfad;
 import com.wynntils.utils.colors.CustomColor;
 import com.wynntils.utils.render.RenderUtils;
 import com.wynntils.utils.render.Texture;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.resources.Identifier;
 import org.slf4j.LoggerFactory;
 
@@ -29,11 +29,11 @@ public final class Waypoint {
     }
 
     public static boolean isOurs(String waypointName) {
-        return name != null && name.equals(waypointName);
+        return Store.state.ownIcons && name != null && name.equals(waypointName);
     }
 
     public static Identifier identifier(Texture texture) {
-        if (texture != PLACEHOLDER) return texture.identifier();
+        if (!Store.state.ownIcons || texture != PLACEHOLDER) return texture.identifier();
         if (!logged) {
             logged = true;
             LoggerFactory.getLogger("wynnpath").info("WynnPath: eigenes Wegpunkt-Symbol aktiv");
@@ -42,16 +42,16 @@ public final class Waypoint {
     }
 
     public static int width(Texture texture) {
-        return texture == PLACEHOLDER ? SIZE : texture.width();
+        return Store.state.ownIcons && texture == PLACEHOLDER ? SIZE : texture.width();
     }
 
     public static int height(Texture texture) {
-        return texture == PLACEHOLDER ? SIZE : texture.height();
+        return Store.state.ownIcons && texture == PLACEHOLDER ? SIZE : texture.height();
     }
 
-    public static void draw(GuiGraphicsExtractor g, Texture texture, CustomColor color, float x, float y,
+    public static void draw(GuiGraphics g, Texture texture, CustomColor color, float x, float y,
                             float w, float h) {
-        if (texture == PLACEHOLDER) {
+        if (Store.state.ownIcons && texture == PLACEHOLDER) {
             RenderUtils.drawScalingTexturedRect(g, TEXTURE, color, x, y, w, h, SIZE, SIZE);
         } else {
             RenderUtils.drawScalingTexturedRect(g, texture, color, x, y, w, h);

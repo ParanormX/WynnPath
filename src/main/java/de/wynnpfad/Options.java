@@ -1,7 +1,7 @@
 package de.wynnpfad;
 
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 
 import java.lang.reflect.Field;
 import java.util.ArrayList;
@@ -56,6 +56,7 @@ public final class Options {
                 on("miniMap", "Small map in WynnPath style", "Kleine Karte im WynnPath-Stil"),
                 on("ownHud", "All on-screen displays in WynnPath style", "Alle Bildschirm-Anzeigen im WynnPath-Stil"),
                 on("ownSkin", "Wynntils windows, buttons and item marks in WynnPath style", "Wynntils-Fenster, Knöpfe und Item-Zeichen im WynnPath-Stil"),
+                on("ownIcons", "Override Wynntils and other mods' icons", "Symbole von Wynntils und anderen Mods überschreiben"),
                 steps("markRange", "Waypoint packs: visible up to", "Wegpunkt-Pakete: sichtbar bis", " m", 50, 100, 200, 400, 1000),
                 on("mapSpots", "Farm spots as symbols on the map", "Farm-Orte als Symbole auf der Karte"),
                 on("areas", "Coloured farm areas on the Wynntils map", "Bunte Farm-Flächen auf der Wynntils-Karte"),
@@ -200,7 +201,7 @@ public final class Options {
     }
 
     /** Zeichnet die Liste ab y und gibt die Höhe zurück. */
-    static int draw(GuiGraphicsExtractor g, Font font, Ui.Frame frame, int x, int y, int w) {
+    static int draw(GuiGraphics g, Font font, Ui.Frame frame, int x, int y, int w) {
         int start = y;
         for (Group group : GROUPS) {
             boolean head = false;

@@ -1,7 +1,7 @@
 package de.wynnpfad;
 
 import com.wynntils.utils.mc.McUtils;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.network.chat.Component;
@@ -46,14 +46,14 @@ public final class FeatScreen extends Screen {
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor g) {
+    public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
         g.fillGradient(0, 0, width, height, 0xF00D0C11, 0xF018151D);
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor g) {
-        super.extractRenderState(g);
-        frame.start(g.mouseX(), g.mouseY());
+    public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+        super.render(g, mouseX, mouseY, partialTick);
+        frame.start(mouseX, mouseY);
         Ui.panel(g, 0, 0, width, 27);
         int stars = 0;
         for (Feats.Feat f : Feats.ALL) stars += Feats.rank(Feats.value(f), f.steps());
@@ -94,13 +94,13 @@ public final class FeatScreen extends Screen {
         frame.drawTooltip(g, font);
     }
 
-    private void card(GuiGraphicsExtractor g, Feats.Feat f, int x, int y, int w) {
+    private void card(GuiGraphics g, Feats.Feat f, int x, int y, int w) {
         long value = Feats.value(f);
         int rank = Feats.rank(value, f.steps());
         int color = rank == 0 ? 0xFF5A5563 : Feats.COLORS[rank - 1];
         Ui.panel(g, x, y, w, 39);
-        if (fresh.contains(f.id())) g.outline(x, y, w, 39, color);
-        g.item(Ui.icon(f.icon()), x + 7, y + 7);
+        if (fresh.contains(f.id())) g.renderOutline(x, y, w, 39, color);
+        g.renderItem(Ui.icon(f.icon()), x + 7, y + 7);
         Ui.text(g, font, Ui.cut(font, Lang.t(f.en(), f.de()), w - 36), x + 28, y + 6, Ui.TEXT);
         boolean all = rank == f.steps().length;
         String goal = Lookup.count(value) + (all ? "" : " / " + Lookup.count(f.steps()[rank]));
@@ -126,7 +126,7 @@ public final class FeatScreen extends Screen {
 
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean twice) {
-        return event.isLeftMouse() && frame.press(event.x(), event.y()) || super.mouseClicked(event, twice);
+        return event.button() == 0 && frame.press(event.x(), event.y()) || super.mouseClicked(event, twice);
     }
 
     @Override
