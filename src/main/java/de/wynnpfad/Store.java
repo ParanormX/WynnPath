@@ -222,6 +222,8 @@ public final class Store {
         public boolean ownHud = true;
         /** Fenster, Knöpfe, Balken und Item-Zeichen von Wynntils mit unseren Bildern (siehe Skin). */
         public boolean ownSkin = true;
+        /** Symbole und Icons von Wynntils und anderen Mods überschreiben (siehe Skin, NameTagMixin, Waypoint). */
+        public boolean ownIcons = true;
         /** Fertige Käufe und Verkäufe laut Chat (siehe Trades); während der Abwesenheit verkauft. */
         public List<Trades.Deal> deals = new ArrayList<>();
         public int soldAway;

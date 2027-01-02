@@ -26,13 +26,19 @@ import java.util.Map;
  * Copyright (c) 2026 WynnPath.
  */
 public final class Skin {
-    /** Inhalt von skin.json: eigene Bilder und Item-Bilder aus Minecraft. */
+    /** Inhalt von skin.json: eigene Bilder, davon welche Symbole sind, und Item-Bilder aus Minecraft. */
     public static final class File {
         public List<String> own = List.of();
+        public List<String> icons = List.of();
         public Map<String, String> items = Map.of();
     }
 
-    private static final Identifier[] MINE = load();
+    private static final Identifier[] MINE = new Identifier[Texture.values().length];
+    private static final boolean[] ICON = new boolean[Texture.values().length];
+
+    static {
+        load();
+    }
 
     private Skin() {}
 
@@ -45,24 +51,32 @@ public final class Skin {
         }
     }
 
-    private static Identifier[] load() {
-        Identifier[] all = new Identifier[Texture.values().length];
+    private static void load() {
         File file = read();
+        java.util.Set<String> icons = new java.util.HashSet<>(file.icons);
         for (Texture texture : Texture.values()) {
             String item = file.items.get(texture.name());
             if (item != null) {
-                all[texture.ordinal()] = Identifier.withDefaultNamespace("textures/item/" + item + ".png");
+                MINE[texture.ordinal()] = Identifier.withDefaultNamespace("textures/item/" + item + ".png");
+                ICON[texture.ordinal()] = true;
             } else if (file.own.contains(texture.name())) {
-                all[texture.ordinal()] = Identifier.fromNamespaceAndPath("wynnpath",
+                MINE[texture.ordinal()] = Identifier.fromNamespaceAndPath("wynnpath",
                         "textures/skin/" + texture.name().toLowerCase(java.util.Locale.ROOT) + ".png");
+                ICON[texture.ordinal()] = icons.contains(texture.name());
             }
         }
-        return all;
     }
 
     /** Unser Bild anstelle dieser Grafik, null = die Grafik bleibt. */
     public static Identifier of(Texture texture) {
-        return Store.state.ownSkin ? MINE[texture.ordinal()] : null;
+        int i = texture.ordinal();
+        if (MINE[i] == null) return null;
+        return (ICON[i] ? Store.state.ownIcons : Store.state.ownSkin) ? MINE[i] : null;
+    }
+
+    /** Ob diese Grafik zu den Symbolen/Icons zählt (über {@link Store.State#ownIcons} schaltbar). */
+    public static boolean isIcon(Texture texture) {
+        return ICON[texture.ordinal()];
     }
 
     // ------------------------------------------------------------- Zeichen auf den Items

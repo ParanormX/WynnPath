@@ -17,13 +17,13 @@ public abstract class NameTagMixin {
             at = @At(value = "INVOKE", target = "Lnet/minecraft/network/chat/Component;literal(Ljava/lang/String;)"
                     + "Lnet/minecraft/network/chat/MutableComponent;"))
     private MutableComponent wynnpfad$sign(String text) {
-        return Component.literal(Store.state.ownSkin ? "◆" : text);
+        return Component.literal(Store.state.ownIcons ? "◆" : text);
     }
 
     @Redirect(method = "addAccountTypeNametag", require = 0,
             at = @At(value = "INVOKE", target = "Lnet/minecraft/network/chat/Style;withFont("
                     + "Lnet/minecraft/network/chat/FontDescription;)Lnet/minecraft/network/chat/Style;"))
     private Style wynnpfad$font(Style style, FontDescription font) {
-        return Store.state.ownSkin ? style : style.withFont(font);
+        return Store.state.ownIcons ? style : style.withFont(font);
     }
 }
